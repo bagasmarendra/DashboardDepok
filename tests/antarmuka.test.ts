@@ -45,9 +45,9 @@ describe('insight', () => {
     const baru = g.pada('penduduk', 2025)!;
     expect(baru.putus).toBe(true);
     expect(g.sebelum(baru)).toBeUndefined();
-    expect(g.sebanding('penduduk').map((o) => o.y)).toEqual([2022, 2023, 2024]);
+    expect(g.sebanding('penduduk').map((o) => o.y)).toEqual([2023, 2024]);
     const teks = insightTren(g.indikator('penduduk'), g.seri('penduduk'));
-    expect(teks).toContain('naik 2,37%');
+    expect(teks).toContain('naik 0,85%');
     expect(teks).toContain('tidak dibandingkan langsung');
   });
   it('menangani potongan deret yang lebih baru', () => {

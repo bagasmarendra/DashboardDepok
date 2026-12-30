@@ -41,6 +41,19 @@ export const kunciObs = (o: Observasi) =>
 /** Untuk indikator berdimensi, satu tahun data tidak boleh bercampur sumber (total bisa tidak konsisten). */
 const kunciGrup = (o: Observasi) => `${o.i}|${o.r}|${o.y}|${Object.keys(o.d ?? {}).sort().join(',')}|${o.d?.jenjang ?? ''}`;
 
+/** Putuskan deret pada data pertama setelah dasar perhitungannya berubah. Masukan sudah urut tahun. */
+export function tandaiPutus(urut: Observasi[], indikator: Indikator[]): Observasi[] {
+  const ind = new Map(indikator.map((i) => [i.id, i]));
+  const sebelum = new Map<string, number>();
+  return urut.map((o) => {
+    const deret = kunciObs({ ...o, y: 0 });
+    const lalu = sebelum.get(deret);
+    sebelum.set(deret, o.y);
+    const alasan = Object.entries(ind.get(o.i)?.putus ?? {}).findLast(([t]) => lalu !== undefined && lalu < Number(t) && o.y >= Number(t))?.[1];
+    return alasan ? { ...o, putus: true, n: o.n ?? alasan } : o;
+  });
+}
+
 /** Nilai API selalu menang atas kutipan; perbedaannya dicatat untuk audit. */
 export function gabung(
   indikator: Indikator[],
@@ -56,9 +69,10 @@ export function gabung(
     if (a && Math.abs(a.v - k.v) > Math.max(0.011, Math.abs(k.v) * 0.0005))
       selisih.push({ indikator: k.i, wilayah: k.r, tahun: k.y, api: a.v, kutipan: k.v });
   }
-  const observasi = [...api.observasi, ...kutipan.observasi.filter((k) => !grupApi.has(kunciGrup(k)))].sort(
+  const gabungan = [...api.observasi, ...kutipan.observasi.filter((k) => !grupApi.has(kunciGrup(k)))].sort(
     (a, b) => a.i.localeCompare(b.i) || a.r.localeCompare(b.r) || a.y - b.y,
   );
+  const observasi = tandaiPutus(gabungan, indikator);
   const semua = { ...kutipan.sumber, ...api.sumber };
   const terpakai = new Set(observasi.map((o) => o.s));
   return {

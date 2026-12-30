@@ -19,6 +19,8 @@ export interface Indikator {
   sifat: 'jumlah' | 'rasio';
   /** Rentang wajar; nilai di luar ini ditolak saat pengambilan data. */
   wajar: [number, number];
+  /** Tahun mulai berlakunya dasar perhitungan baru, beserta alasannya. Deret diputus di tahun itu. */
+  putus?: Record<string, string>;
   /** Catatan metodologi yang harus ikut tampil. */
   catatan?: string;
   /** Tabel resmi untuk dirujuk saat data belum tersedia. */

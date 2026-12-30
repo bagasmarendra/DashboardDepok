@@ -73,8 +73,9 @@ export function transformasi(
           const y = Number(rapikan(th.label).slice(0, 4));
           const v = typeof mentah === 'number' ? mentah : Number(String(mentah).replace(',', '.'));
           if (!Number.isFinite(v) || !Number.isInteger(y)) continue;
-          const nilai = Number((v * kali).toFixed(6));
           const [min, maks] = indikator.wajar;
+          const wajar = (n: number) => n >= min && n <= maks;
+          const nilai = aturan.satuanBisaKeliru && !wajar(v * kali) && wajar(v) ? v : Number((v * kali).toFixed(6));
           if (nilai < min || nilai > maks) {
             masalah.push(`${indikator.id} ${r} ${y}: nilai ${nilai} di luar rentang wajar (satuan BPS: "${satuan || 'kosong'}")`);
             continue;

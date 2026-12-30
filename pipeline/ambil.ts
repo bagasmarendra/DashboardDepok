@@ -36,22 +36,30 @@ export async function ambilSemua(
   let sukses = 0;
 
   const tahunIni = Number(sekarang.slice(0, 4));
-  // ID periode BPS adalah tahun dikurangi 1900; rentang mengambil semua tahun dalam satu permintaan.
-  const RENTANG = `${TAHUN_AWAL - 1900}:${tahunIni - 1900}`;
+  // ID periode BPS adalah tahun dikurangi 1900. BPS melayani paling banyak tiga tahun per permintaan.
+  const RENTANG: string[] = [];
+  for (let t = TAHUN_AWAL; t <= tahunIni; t += 3) RENTANG.push(`${t - 1900}:${Math.min(t + 2, tahunIni) - 1900}`);
 
   let rentangGagal = 0;
   /** Ambil seluruh tahun satu tabel; bila rentang tidak dilayani, ambil per tahun. */
   const ambilTabel = async (domain: string, varId: number): Promise<TabelDinamis[]> => {
-    // Bila BPS dua kali berturut-turut tidak melayani rentang, jangan dicoba lagi pada tabel lain.
+    // Bila BPS dua kali berturut-turut menolak rentang, jangan dicoba lagi pada tabel lain.
     if (rentangGagal < 2)
       try {
-        const t = await klien.data(domain, varId, RENTANG);
+        const hasil: TabelDinamis[] = [];
+        for (const th of RENTANG) {
+          const t = await klien.data(domain, varId, th).catch((e) => {
+            if (e instanceof BpsError && e.jenis === 'kosong') return null;
+            throw e;
+          });
+          if (t) hasil.push(t);
+        }
         rentangGagal = 0;
-        return [t];
+        if (hasil.length) return hasil;
       } catch (e) {
-        if (!(e instanceof BpsError) || !['kosong', 'ditolak', 'format'].includes(e.jenis)) throw e;
+        if (!(e instanceof BpsError) || !['ditolak', 'format'].includes(e.jenis)) throw e;
         rentangGagal++;
-        log(`      rentang ${RENTANG} tidak dilayani (${e.message}), diambil per tahun`);
+        log(`      rentang tahun tidak dilayani (${e.message}), diambil per tahun`);
       }
     const hasil: TabelDinamis[] = [];
     for (const p of await klien.periode(domain, varId)) {

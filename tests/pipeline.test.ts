@@ -6,7 +6,7 @@ import { describe, expect, it } from 'vitest';
 import { ambilSemua, pilihVariabel } from '../pipeline/ambil.ts';
 import { bacaIndikator, bacaJson, CACHE_KOSONG } from '../pipeline/berkas.ts';
 import { BpsClient, BpsError, type TabelDinamis } from '../pipeline/bps-client.ts';
-import { bukaKutipan, gabung, periksa, type BerkasKutipan } from '../pipeline/gabung.ts';
+import { bukaKutipan, gabung, periksa, tandaiPutus, type BerkasKutipan } from '../pipeline/gabung.ts';
 import { SUMBER_API } from '../pipeline/sources.ts';
 import { kodeWilayah, transformasi } from '../pipeline/transform.ts';
 
@@ -69,6 +69,15 @@ describe('transformasi', () => {
     const tanpaSatuan = transformasi(tabel(isi), 1, a, ind('penduduk'), '3200', 's');
     expect(tanpaSatuan.observasi).toEqual([]);
     expect(tanpaSatuan.masalah[0]).toContain('di luar rentang wajar');
+  });
+  it('membetulkan satuan BPS yang salah tulis hanya bila tidak ambigu', () => {
+    const a = { indikator: 'penduduk', baris: 'kabkota' as const, skala: [{ pola: /ribu/i, kali: 1000 }], satuanBisaKeliru: true };
+    const t = tabel({ varId: 1, unit: 'Ribu Jiwa', vervar: [{ val: 8, label: 'Kota Bogor' }, { val: 9, label: 'Kota Depok' }], datacontent: { '8101250': 1000.5, '9101250': 2123000 } });
+    expect(transformasi(t, 1, a, ind('penduduk'), '3200', 's').observasi.map((o) => o.v)).toEqual([1_000_500, 2_123_000]);
+  });
+  it('memutus deret ketika dasar perhitungan berubah', () => {
+    const o = (y: number) => ({ i: 'penduduk', r: '3276', y, v: 1, s: 's' });
+    expect(tandaiPutus([o(2018), o(2019), o(2022), o(2024), o(2025)], indikator).map((x) => !!x.putus)).toEqual([false, false, true, true, false]);
   });
   it('memisahkan umur dan jenis kelamin', () => {
     const t = tabel({ varId: 34, unit: 'Jiwa', vervar: [{ val: 1, label: '0-4' }, { val: 17, label: 'Jumlah' }], turvar: [{ val: 5, label: 'Laki-Laki' }, { val: 7, label: 'Jumlah' }], datacontent: { '13451250': 90000, '173451250': 1000000, '13471250': 170000 } });

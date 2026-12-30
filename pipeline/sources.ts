@@ -25,6 +25,12 @@ export interface AturanAmbil {
   tetap?: Partial<Record<Dimensi, string>>;
   /** Faktor pengali menurut satuan dari BPS. */
   skala?: { pola: RegExp; kali: number }[];
+  /**
+   * Satuan di tabel BPS kadang salah tulis (tertulis ribu, isinya sudah jiwa). Bila hasil kali di luar
+   * rentang wajar sedangkan nilai aslinya wajar, pakai nilai asli. Hanya untuk indikator yang kedua
+   * kemungkinannya tidak bisa tertukar.
+   */
+  satuanBisaKeliru?: boolean;
   /** Label periode, mis. "Agustus". */
   bulan?: string;
 }
@@ -37,7 +43,7 @@ export interface SumberApi {
 }
 
 const TOTAL = /^(jumlah|total|laki-laki\s*(\+|dan|&)\s*perempuan|kota depok)$/i;
-const JK = /^(laki-laki|perempuan)$/i;
+const JK = /^(laki\s*-\s*laki|perempuan)$/i;
 const UMUR = /^\d{1,2}\s*(-|–|\+)\s*\d{0,2}/;
 const KEC = /^(sawangan|bojongsari|pancoran mas|cipayung|sukmajaya|cilodong|cimanggis|tapos|beji|limo|cinere)$/i;
 const RIBU_JIWA = [{ pola: /ribu/i, kali: 1000 }];
@@ -143,7 +149,9 @@ export const SUMBER_API: SumberApi[] = [
   sekolah(148, /jumlah murid.*menengah kejuruan/i, 'murid', 'SMK'),
 
   // --- BPS Provinsi Jawa Barat: satu tabel berisi Depok dan kota pembanding
-  { domain: JABAR, varId: 36, judul: /jumlah penduduk menurut jenis kelamin/i, aturan: [kab('penduduk', { wajib: [/^(jumlah|total|laki-laki\s*(\+|dan)\s*perempuan)$/i], skala: RIBU_JIWA })] },
+  { domain: JABAR, varId: 36, judul: /jumlah penduduk menurut jenis kelamin/i, aturan: [kab('penduduk', { wajib: [/^(jumlah|total|laki-laki\s*(\+|dan)\s*perempuan)$/i], skala: RIBU_JIWA, satuanBisaKeliru: true })] },
+  { domain: JABAR, varId: 133, judul: /^jumlah penduduk menurut kabupaten.kota$/i, aturan: [kab('penduduk', { tolak: JK, skala: RIBU_JIWA, satuanBisaKeliru: true })] },
+  { domain: JABAR, varId: 411, judul: /^garis kemiskinan menurut kabupaten/i, aturan: [kab('garis_kemiskinan', { bulan: 'Maret' })] },
   { domain: JABAR, varId: 136, judul: /laju pertumbuhan penduduk/i, aturan: [kab('laju_penduduk')] },
   { domain: JABAR, varId: 245, judul: /kepadatan penduduk/i, aturan: [kab('kepadatan')] },
   { domain: JABAR, varId: 73, judul: /tingkat pengangguran terbuka/i, aturan: [kab('tpt', { bulan: 'Agustus' })] },
@@ -163,7 +171,17 @@ export const SUMBER_API: SumberApi[] = [
   // --- Kota Tangerang Selatan berada di Banten
   { domain: BANTEN, varId: 157, judul: /tingkat pengangguran terbuka/i, aturan: [kab('tpt', { bulan: 'Agustus' })] },
   { domain: BANTEN, varId: 145, judul: /jumlah penduduk miskin/i, aturan: [kab('miskin_jumlah', { skala: KE_RIBU, bulan: 'Maret' })] },
-  { domain: BANTEN, judul: /laju pertumbuhan (pdrb|ekonomi).*kabupaten/i, aturan: [kab('lpe')] },
+  { domain: BANTEN, varId: 313, judul: /^laju pertumbuhan pdrb adhk menurut kab/i, aturan: [kab('lpe')] },
+  { domain: BANTEN, varId: 311, judul: /^pdrb adhb menurut kabupaten/i, aturan: [kab('pdrb_adhb', { skala: KE_MILIAR })] },
+  { domain: BANTEN, varId: 312, judul: /^pdrb adhk menurut kabupaten/i, aturan: [kab('pdrb_adhk', { skala: KE_MILIAR })] },
+  { domain: BANTEN, varId: 235, judul: /^pdrb perkapita atas dasar harga konstan.*kabupaten/i, aturan: [kab('pdrb_kapita_adhk')] },
+  { domain: BANTEN, varId: 156, judul: /angkatan kerja \(tpak\) menurut kabupaten.kota di/i, aturan: [kab('tpak', { bulan: 'Agustus' })] },
+  { domain: BANTEN, varId: 519, judul: /^indeks pembangunan manusia.*long form/i, aturan: [kab('ipm', { tolak: JK })] },
+  { domain: BANTEN, varId: 520, judul: /^umur harapan hidup.*long form/i, aturan: [kab('uhh', { tolak: JK })] },
+  { domain: BANTEN, varId: 80, judul: /partisipasi sekolah.*kabupaten.kota dan kelompok umur/i, aturan: [kab('aps', { wajib: [UMUR], dimensi: { umur: UMUR } })] },
+  { domain: BANTEN, varId: 521, judul: /^jumlah penduduk menurut kabupaten.kota dan jenis kelamin/i, aturan: [kab('penduduk', { kolomPola: /^(jumlah|total|laki\s*-\s*laki\s*(\+|dan)\s*perempuan)$/i, skala: RIBU_JIWA, satuanBisaKeliru: true })] },
+  { domain: BANTEN, varId: 109, judul: /^kepadatan penduduk menurut kabupaten/i, aturan: [kab('kepadatan')] },
+  { domain: BANTEN, varId: 144, judul: /^laju pertumbuhan penduduk menurut kabupaten/i, aturan: [kab('laju_penduduk')] },
   { domain: PUSAT, varId: 621, judul: /persentase penduduk miskin.*kabupaten/i, aturan: [kab('miskin_persen', { bulan: 'Maret' })] },
 ];
 

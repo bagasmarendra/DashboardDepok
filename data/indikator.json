@@ -13,7 +13,11 @@
    100000,
    60000000
   ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MzMzIzI=/jumlah-penduduk-menurut-kecamatan-di-kota-depok.html"
+  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MzMzIzI=/jumlah-penduduk-menurut-kecamatan-di-kota-depok.html",
+  "putus": {
+   "2020": "BPS memperbarui dasar perhitungan penduduk setelah Sensus Penduduk 2020, sehingga angka sebelum dan sesudahnya tidak bisa dibandingkan langsung.",
+   "2023": "Angka sebelum tahun ini berasal dari tabel BPS dengan dasar proyeksi yang berbeda, sehingga tidak bisa dibandingkan langsung."
+  }
  },
  {
   "id": "laju_penduduk",
@@ -30,7 +34,11 @@
    15
   ],
   "catatan": "Laju resmi BPS dihitung dengan metodenya sendiri, jadi bisa berbeda dari selisih dua angka jumlah penduduk di grafik.",
-  "tabel": "https://jabar.bps.go.id/id/statistics-table/2/MTM2IzI=/laju-pertumbuhan-penduduk-menurut-kabupaten-kota.html"
+  "tabel": "https://jabar.bps.go.id/id/statistics-table/2/MTM2IzI=/laju-pertumbuhan-penduduk-menurut-kabupaten-kota.html",
+  "putus": {
+   "2020": "BPS memperbarui dasar perhitungan penduduk setelah Sensus Penduduk 2020, sehingga angka sebelum dan sesudahnya tidak bisa dibandingkan langsung.",
+   "2024": "Angka sebelum tahun ini berasal dari tabel BPS dengan dasar proyeksi yang berbeda, sehingga tidak bisa dibandingkan langsung."
+  }
  },
  {
   "id": "kepadatan",
@@ -46,7 +54,11 @@
    100,
    40000
   ],
-  "tabel": "https://jabar.bps.go.id/id/statistics-table/2/MjQ1IzI=/kepadatan-penduduk.html"
+  "tabel": "https://jabar.bps.go.id/id/statistics-table/2/MjQ1IzI=/kepadatan-penduduk.html",
+  "putus": {
+   "2020": "BPS memperbarui dasar perhitungan penduduk setelah Sensus Penduduk 2020, sehingga angka sebelum dan sesudahnya tidak bisa dibandingkan langsung.",
+   "2025": "Angka sebelum tahun ini berasal dari tabel BPS dengan dasar proyeksi yang berbeda, sehingga tidak bisa dibandingkan langsung."
+  }
  },
  {
   "id": "rasio_jk",
@@ -190,7 +202,10 @@
    3000,
    1000000
   ],
-  "tabel": "https://jabar.bps.go.id/id/statistics-table/2/NzA5IzI=/pdrb-per-kapita-atas-dasar-harga-konstan-menurut-kabupaten-kota.html"
+  "tabel": "https://jabar.bps.go.id/id/statistics-table/2/NzA5IzI=/pdrb-per-kapita-atas-dasar-harga-konstan-menurut-kabupaten-kota.html",
+  "putus": {
+   "2020": "BPS memperbarui dasar perhitungan penduduk setelah Sensus Penduduk 2020, sehingga angka sebelum dan sesudahnya tidak bisa dibandingkan langsung."
+  }
  },
  {
   "id": "pdrb_sektor",

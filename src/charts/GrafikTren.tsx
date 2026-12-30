@@ -111,7 +111,7 @@ export function GrafikTren({ indikator: i, seri, tahunAktif = null, onPilihTahun
       </div>
       <p className="mt-1 text-xs text-redup">
         {sumbu.domain[0] !== 0 && 'Sumbu tegak tidak mulai dari nol agar perubahannya terlihat. '}
-        {terputus && 'Garis terputus karena angkanya berasal dari tabel yang berbeda.'}
+        {terputus && 'Garis terputus karena dasar perhitungan atau tabel BPS-nya berbeda.'}
       </p>
     </div>
   );
