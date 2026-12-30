@@ -1,661 +1,661 @@
 [
- {
-  "id": "penduduk",
-  "kategori": "demografi",
-  "nama": "Jumlah penduduk",
-  "resmi": "Jumlah penduduk pertengahan tahun",
-  "definisi": "Banyaknya orang yang tinggal di wilayah ini, berdasarkan proyeksi BPS dari hasil Sensus Penduduk 2020.",
-  "satuan": "jiwa",
-  "desimal": 0,
-  "arah": "netral",
-  "sifat": "jumlah",
-  "wajar": [
-   100000,
-   60000000
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MzMzIzI=/jumlah-penduduk-menurut-kecamatan-di-kota-depok.html",
-  "putus": {
-   "2020": "BPS memperbarui dasar perhitungan penduduk setelah Sensus Penduduk 2020, sehingga angka sebelum dan sesudahnya tidak bisa dibandingkan langsung.",
-   "2023": "Angka sebelum tahun ini berasal dari tabel BPS dengan dasar proyeksi yang berbeda, sehingga tidak bisa dibandingkan langsung."
+  {
+    "id": "penduduk",
+    "kategori": "demografi",
+    "nama": "Jumlah penduduk",
+    "resmi": "Jumlah penduduk pertengahan tahun",
+    "definisi": "Banyaknya orang yang tinggal di wilayah ini, berdasarkan proyeksi BPS dari hasil Sensus Penduduk 2020.",
+    "satuan": "jiwa",
+    "desimal": 0,
+    "arah": "netral",
+    "sifat": "jumlah",
+    "wajar": [
+      100000,
+      60000000
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MzMzIzI=/jumlah-penduduk-menurut-kecamatan-di-kota-depok.html",
+    "putus": {
+      "2021": "BPS memperbarui dasar perhitungan penduduk setelah Sensus Penduduk 2020, sehingga angka sebelum dan sesudahnya tidak bisa dibandingkan langsung.",
+      "2023": "Angka sebelum tahun ini berasal dari tabel BPS dengan dasar proyeksi yang berbeda, sehingga tidak bisa dibandingkan langsung."
+    }
+  },
+  {
+    "id": "laju_penduduk",
+    "kategori": "demografi",
+    "nama": "Laju pertumbuhan penduduk",
+    "resmi": "Laju Pertumbuhan Penduduk per Tahun",
+    "definisi": "Seberapa cepat jumlah penduduk bertambah dalam setahun, dihitung langsung oleh BPS.",
+    "satuan": "%",
+    "desimal": 2,
+    "arah": "netral",
+    "sifat": "rasio",
+    "wajar": [
+      -10,
+      15
+    ],
+    "catatan": "Laju resmi BPS dihitung dengan metodenya sendiri, jadi bisa berbeda dari selisih dua angka jumlah penduduk di grafik.",
+    "tabel": "https://jabar.bps.go.id/id/statistics-table/2/MTM2IzI=/laju-pertumbuhan-penduduk-menurut-kabupaten-kota.html",
+    "putus": {
+      "2020": "BPS memperbarui dasar perhitungan penduduk setelah Sensus Penduduk 2020, sehingga angka sebelum dan sesudahnya tidak bisa dibandingkan langsung.",
+      "2024": "Angka sebelum tahun ini berasal dari tabel BPS dengan dasar proyeksi yang berbeda, sehingga tidak bisa dibandingkan langsung."
+    }
+  },
+  {
+    "id": "kepadatan",
+    "kategori": "demografi",
+    "nama": "Kepadatan penduduk",
+    "resmi": "Kepadatan Penduduk",
+    "definisi": "Rata-rata banyaknya orang yang tinggal di setiap satu kilometer persegi.",
+    "satuan": "jiwa/km²",
+    "desimal": 0,
+    "arah": "netral",
+    "sifat": "rasio",
+    "wajar": [
+      100,
+      40000
+    ],
+    "tabel": "https://jabar.bps.go.id/id/statistics-table/2/MjQ1IzI=/kepadatan-penduduk.html",
+    "putus": {
+      "2020": "BPS memperbarui dasar perhitungan penduduk setelah Sensus Penduduk 2020, sehingga angka sebelum dan sesudahnya tidak bisa dibandingkan langsung.",
+      "2025": "Angka sebelum tahun ini berasal dari tabel BPS dengan dasar proyeksi yang berbeda, sehingga tidak bisa dibandingkan langsung."
+    }
+  },
+  {
+    "id": "rasio_jk",
+    "kategori": "demografi",
+    "nama": "Rasio jenis kelamin",
+    "resmi": "Rasio Jenis Kelamin",
+    "definisi": "Banyaknya penduduk laki-laki untuk setiap 100 penduduk perempuan.",
+    "satuan": "laki-laki per 100 perempuan",
+    "desimal": 1,
+    "arah": "netral",
+    "sifat": "rasio",
+    "wajar": [
+      70,
+      130
+    ]
+  },
+  {
+    "id": "penduduk_jk",
+    "kategori": "demografi",
+    "nama": "Penduduk laki-laki dan perempuan",
+    "resmi": "Jumlah Penduduk Menurut Jenis Kelamin",
+    "definisi": "Pembagian jumlah penduduk antara laki-laki dan perempuan.",
+    "satuan": "jiwa",
+    "desimal": 0,
+    "arah": "netral",
+    "sifat": "jumlah",
+    "wajar": [
+      10000,
+      5000000
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MzMzIzI=/jumlah-penduduk-menurut-kecamatan-di-kota-depok.html"
+  },
+  {
+    "id": "penduduk_umur",
+    "kategori": "demografi",
+    "nama": "Penduduk menurut umur",
+    "resmi": "Jumlah Penduduk Menurut Kelompok Umur dan Jenis Kelamin",
+    "definisi": "Banyaknya penduduk di setiap kelompok umur lima tahunan.",
+    "satuan": "jiwa",
+    "desimal": 0,
+    "arah": "netral",
+    "sifat": "jumlah",
+    "wajar": [
+      100,
+      1000000
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NzgjMg==/proyeksi-penduduk-menurut-kelompok-umur--di-kota-depok.html"
+  },
+  {
+    "id": "penduduk_kecamatan",
+    "kategori": "demografi",
+    "nama": "Penduduk per kecamatan",
+    "resmi": "Jumlah Penduduk Menurut Kecamatan",
+    "definisi": "Banyaknya penduduk di masing-masing dari 11 kecamatan di Kota Depok.",
+    "satuan": "jiwa",
+    "desimal": 0,
+    "arah": "netral",
+    "sifat": "jumlah",
+    "wajar": [
+      10000,
+      1000000
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MzMzIzI=/jumlah-penduduk-menurut-kecamatan-di-kota-depok.html"
+  },
+  {
+    "id": "kepadatan_kecamatan",
+    "kategori": "demografi",
+    "nama": "Kepadatan per kecamatan",
+    "resmi": "Kepadatan Penduduk Menurut Kecamatan",
+    "definisi": "Rata-rata banyaknya orang per kilometer persegi di setiap kecamatan.",
+    "satuan": "jiwa/km²",
+    "desimal": 0,
+    "arah": "netral",
+    "sifat": "rasio",
+    "wajar": [
+      500,
+      50000
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MzM2IzI=/kepadatan-penduduk-menurut-kecamatan-di-kota-depok.html"
+  },
+  {
+    "id": "pdrb_adhb",
+    "kategori": "ekonomi",
+    "nama": "Ukuran ekonomi (harga berlaku)",
+    "resmi": "PDRB Atas Dasar Harga Berlaku (ADHB)",
+    "definisi": "Total nilai barang dan jasa yang dihasilkan di wilayah ini dalam setahun, dihitung dengan harga pada tahun itu.",
+    "satuan": "miliar rupiah",
+    "desimal": 2,
+    "arah": "naik",
+    "sifat": "jumlah",
+    "wajar": [
+      1000,
+      5000000
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NDIjMg==/pdrb-seri-2010-menurut-lapangan-usaha.html"
+  },
+  {
+    "id": "pdrb_adhk",
+    "kategori": "ekonomi",
+    "nama": "Ukuran ekonomi (harga tetap)",
+    "resmi": "PDRB Atas Dasar Harga Konstan 2010 (ADHK)",
+    "definisi": "Total nilai barang dan jasa dengan pengaruh kenaikan harga dihilangkan (memakai harga tahun 2010), sehingga perubahan antar tahun menggambarkan pertumbuhan yang sebenarnya.",
+    "satuan": "miliar rupiah",
+    "desimal": 2,
+    "arah": "naik",
+    "sifat": "jumlah",
+    "wajar": [
+      1000,
+      5000000
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NDIjMg==/pdrb-seri-2010-menurut-lapangan-usaha.html"
+  },
+  {
+    "id": "lpe",
+    "kategori": "ekonomi",
+    "nama": "Pertumbuhan ekonomi",
+    "resmi": "Laju Pertumbuhan PDRB Atas Dasar Harga Konstan",
+    "definisi": "Seberapa cepat perekonomian berkembang dibandingkan tahun sebelumnya.",
+    "satuan": "%",
+    "desimal": 2,
+    "arah": "naik",
+    "sifat": "rasio",
+    "wajar": [
+      -30,
+      30
+    ],
+    "catatan": "Angka tahun terbaru masih bersifat sementara menurut BPS dan dapat direvisi.",
+    "tabel": "https://jabar.bps.go.id/id/statistics-table/2/NDgjMg==/laju-pertumbuhan-pdrb-atas-dasar-harga-konstan-menurut-kabupaten-kota.html"
+  },
+  {
+    "id": "pdrb_kapita_adhk",
+    "kategori": "ekonomi",
+    "nama": "PDRB per kapita (harga tetap)",
+    "resmi": "PDRB per Kapita Atas Dasar Harga Konstan 2010",
+    "definisi": "Ukuran ekonomi dibagi jumlah penduduk, dengan pengaruh kenaikan harga dihilangkan. Ini bukan pendapatan yang diterima setiap orang.",
+    "satuan": "ribu rupiah",
+    "desimal": 0,
+    "arah": "naik",
+    "sifat": "rasio",
+    "wajar": [
+      3000,
+      1000000
+    ],
+    "tabel": "https://jabar.bps.go.id/id/statistics-table/2/NzA5IzI=/pdrb-per-kapita-atas-dasar-harga-konstan-menurut-kabupaten-kota.html",
+    "putus": {
+      "2020": "BPS memperbarui dasar perhitungan penduduk setelah Sensus Penduduk 2020, sehingga angka sebelum dan sesudahnya tidak bisa dibandingkan langsung."
+    }
+  },
+  {
+    "id": "pdrb_sektor",
+    "kategori": "ekonomi",
+    "nama": "Ekonomi menurut lapangan usaha",
+    "resmi": "PDRB Atas Dasar Harga Konstan 2010 Menurut Lapangan Usaha",
+    "definisi": "Nilai yang dihasilkan setiap bidang usaha, seperti industri, konstruksi, dan perdagangan.",
+    "satuan": "miliar rupiah",
+    "desimal": 2,
+    "arah": "netral",
+    "sifat": "jumlah",
+    "wajar": [
+      0,
+      1000000
+    ],
+    "catatan": "Porsi dihitung dari PDRB harga konstan 2010. BPS menggunakan harga berlaku untuk struktur ekonomi resmi, sehingga porsinya bisa sedikit berbeda.",
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NDIjMg==/pdrb-seri-2010-menurut-lapangan-usaha.html"
+  },
+  {
+    "id": "inflasi",
+    "kategori": "ekonomi",
+    "nama": "Inflasi",
+    "resmi": "Inflasi Tahunan (year-on-year) Desember",
+    "definisi": "Rata-rata kenaikan harga barang dan jasa pada Desember dibandingkan Desember tahun sebelumnya.",
+    "satuan": "%",
+    "desimal": 2,
+    "arah": "netral",
+    "sifat": "rasio",
+    "wajar": [
+      -10,
+      100
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NTcjMg==/indeks-harga-konsumen-ihk-.html"
+  },
+  {
+    "id": "miskin_persen",
+    "kategori": "sosial",
+    "nama": "Tingkat kemiskinan",
+    "resmi": "Persentase Penduduk Miskin (P0)",
+    "definisi": "Dari setiap 100 penduduk, berapa orang yang pengeluarannya di bawah garis kemiskinan.",
+    "satuan": "%",
+    "desimal": 2,
+    "arah": "turun",
+    "sifat": "rasio",
+    "wajar": [
+      0,
+      60
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MzMjMg==/angka-kemiskinan.html"
+  },
+  {
+    "id": "miskin_jumlah",
+    "kategori": "sosial",
+    "nama": "Jumlah penduduk miskin",
+    "resmi": "Jumlah Penduduk Miskin",
+    "definisi": "Banyaknya penduduk yang pengeluarannya di bawah garis kemiskinan.",
+    "satuan": "ribu jiwa",
+    "desimal": 2,
+    "arah": "turun",
+    "sifat": "jumlah",
+    "wajar": [
+      1,
+      6000
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MzMjMg==/angka-kemiskinan.html"
+  },
+  {
+    "id": "garis_kemiskinan",
+    "kategori": "sosial",
+    "nama": "Garis kemiskinan",
+    "resmi": "Garis Kemiskinan",
+    "definisi": "Batas pengeluaran minimum per orang per bulan untuk memenuhi kebutuhan dasar makanan dan bukan makanan.",
+    "satuan": "rupiah/orang/bulan",
+    "desimal": 0,
+    "arah": "netral",
+    "sifat": "rasio",
+    "wajar": [
+      100000,
+      3000000
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MzMjMg==/angka-kemiskinan.html"
+  },
+  {
+    "id": "ipm",
+    "kategori": "sosial",
+    "nama": "Indeks Pembangunan Manusia",
+    "resmi": "IPM (Umur Harapan Hidup hasil Long Form SP2020)",
+    "definisi": "Nilai 0–100 yang merangkum kesehatan, pendidikan, dan daya beli. Makin tinggi makin baik; 80 ke atas tergolong sangat tinggi.",
+    "satuan": "indeks",
+    "desimal": 2,
+    "arah": "naik",
+    "sifat": "rasio",
+    "wajar": [
+      30,
+      100
+    ],
+    "catatan": "Memakai angka harapan hidup hasil Long Form Sensus Penduduk 2020. Jangan dibandingkan dengan IPM berbasis SP2010.",
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NTIjMg==/indeks-pembangunan-manusia-ipm-kota-depok.html"
+  },
+  {
+    "id": "ipm_sp2010",
+    "kategori": "sosial",
+    "nama": "IPM (basis SP2010)",
+    "resmi": "IPM (Umur Harapan Hidup hasil SP2010)",
+    "definisi": "Nilai IPM dengan angka harapan hidup dari Sensus 2010. Disediakan karena tabel ini memuat semua kota pembanding dengan metode yang sama.",
+    "satuan": "indeks",
+    "desimal": 2,
+    "arah": "naik",
+    "sifat": "rasio",
+    "wajar": [
+      30,
+      100
+    ],
+    "catatan": "Metodenya berbeda dari IPM utama (Long Form SP2020), sehingga angkanya tidak boleh disambung menjadi satu tren.",
+    "tabel": "https://jabar.bps.go.id/id/statistics-table/2/MTIzIzI=/indeks-pembangunan-manusia-ipm-menurut-kabupaten-kota-umur-harapan-hidup-uhh-hasil-sp2010-.html"
+  },
+  {
+    "id": "uhh",
+    "kategori": "kesehatan",
+    "nama": "Umur harapan hidup",
+    "resmi": "Umur Harapan Hidup saat Lahir (Long Form SP2020)",
+    "definisi": "Perkiraan rata-rata berapa tahun seorang bayi yang baru lahir akan hidup.",
+    "satuan": "tahun",
+    "desimal": 2,
+    "arah": "naik",
+    "sifat": "rasio",
+    "wajar": [
+      40,
+      95
+    ],
+    "tabel": "https://jabar.bps.go.id/id/statistics-table/2/ODc1IzI=/umur-harapan-hidup-saat-lahir-uhh-hasil-long-form-sp2020.html"
+  },
+  {
+    "id": "rls",
+    "kategori": "pendidikan",
+    "nama": "Rata-rata lama sekolah",
+    "resmi": "Rata-rata Lama Sekolah (penduduk 25 tahun ke atas)",
+    "definisi": "Rata-rata berapa tahun orang dewasa pernah menempuh pendidikan formal. Sebagai patokan, 12 tahun setara tamat SMA.",
+    "satuan": "tahun",
+    "desimal": 2,
+    "arah": "naik",
+    "sifat": "rasio",
+    "wajar": [
+      1,
+      25
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NTIjMg==/indeks-pembangunan-manusia-ipm-kota-depok.html"
+  },
+  {
+    "id": "hls",
+    "kategori": "pendidikan",
+    "nama": "Harapan lama sekolah",
+    "resmi": "Harapan Lama Sekolah (penduduk 7 tahun ke atas)",
+    "definisi": "Perkiraan berapa tahun seorang anak akan bersekolah bila kondisinya seperti sekarang.",
+    "satuan": "tahun",
+    "desimal": 2,
+    "arah": "naik",
+    "sifat": "rasio",
+    "wajar": [
+      1,
+      25
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NTIjMg==/indeks-pembangunan-manusia-ipm-kota-depok.html"
+  },
+  {
+    "id": "pengeluaran",
+    "kategori": "sosial",
+    "nama": "Pengeluaran per orang yang disesuaikan",
+    "resmi": "Pengeluaran Riil per Kapita Disesuaikan",
+    "definisi": "Rata-rata pengeluaran per orang per tahun yang sudah disesuaikan agar daya belinya setara antar daerah.",
+    "satuan": "ribu rupiah/orang/tahun",
+    "desimal": 0,
+    "arah": "naik",
+    "sifat": "rasio",
+    "wajar": [
+      2000,
+      60000
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NTIjMg==/indeks-pembangunan-manusia-ipm-kota-depok.html"
+  },
+  {
+    "id": "aps",
+    "kategori": "pendidikan",
+    "nama": "Anak yang masih bersekolah",
+    "resmi": "Angka Partisipasi Sekolah (APS)",
+    "definisi": "Dari setiap 100 anak pada kelompok umur tertentu, berapa yang sedang bersekolah di jenjang apa pun.",
+    "satuan": "%",
+    "desimal": 2,
+    "arah": "naik",
+    "sifat": "rasio",
+    "wajar": [
+      0,
+      100
+    ],
+    "tabel": "https://jabar.bps.go.id/id/statistics-table/2/OTUyIzI=/angka-partispasi-sekolah-aps-menurut-kabupaten-kota.html"
+  },
+  {
+    "id": "apm",
+    "kategori": "pendidikan",
+    "nama": "Anak yang bersekolah sesuai umurnya",
+    "resmi": "Angka Partisipasi Murni (APM)",
+    "definisi": "Persentase anak yang bersekolah tepat di jenjang yang sesuai dengan kelompok usianya.",
+    "satuan": "%",
+    "desimal": 2,
+    "arah": "naik",
+    "sifat": "rasio",
+    "wajar": [
+      0,
+      100
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table?subject=521"
+  },
+  {
+    "id": "apk",
+    "kategori": "pendidikan",
+    "nama": "Murid dibanding penduduk usia sekolah",
+    "resmi": "Angka Partisipasi Kasar (APK)",
+    "definisi": "Jumlah murid di suatu jenjang, berapa pun umurnya, dibandingkan jumlah penduduk usia jenjang itu. Nilainya bisa lebih dari 100%.",
+    "satuan": "%",
+    "desimal": 2,
+    "arah": "naik",
+    "sifat": "rasio",
+    "wajar": [
+      0,
+      200
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table?subject=521"
+  },
+  {
+    "id": "rls_jk",
+    "kategori": "pendidikan",
+    "nama": "Lama sekolah laki-laki dan perempuan",
+    "resmi": "Rata-rata Lama Sekolah Menurut Jenis Kelamin",
+    "definisi": "Rata-rata tahun sekolah orang dewasa, dipisah antara laki-laki dan perempuan.",
+    "satuan": "tahun",
+    "desimal": 2,
+    "arah": "naik",
+    "sifat": "rasio",
+    "wajar": [
+      1,
+      25
+    ],
+    "tabel": "https://jabar.bps.go.id/id/statistics-table/2/MTg5IzI=/komponen-ipg-rata-rata-lama-sekolah-tahun.html"
+  },
+  {
+    "id": "sekolah",
+    "kategori": "pendidikan",
+    "nama": "Jumlah sekolah",
+    "resmi": "Jumlah Sekolah Menurut Jenjang",
+    "definisi": "Banyaknya sekolah pada setiap jenjang.",
+    "satuan": "unit",
+    "desimal": 0,
+    "arah": "netral",
+    "sifat": "jumlah",
+    "wajar": [
+      0,
+      5000
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MTI1IzI=/jumlah-sekolah-dasar-sd-menurut-kecamatan.html"
+  },
+  {
+    "id": "guru",
+    "kategori": "pendidikan",
+    "nama": "Jumlah guru",
+    "resmi": "Jumlah Guru Menurut Jenjang",
+    "definisi": "Banyaknya guru pada setiap jenjang.",
+    "satuan": "orang",
+    "desimal": 0,
+    "arah": "netral",
+    "sifat": "jumlah",
+    "wajar": [
+      0,
+      100000
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MTI1IzI=/jumlah-sekolah-dasar-sd-menurut-kecamatan.html"
+  },
+  {
+    "id": "murid",
+    "kategori": "pendidikan",
+    "nama": "Jumlah murid",
+    "resmi": "Jumlah Murid Menurut Jenjang",
+    "definisi": "Banyaknya murid pada setiap jenjang.",
+    "satuan": "orang",
+    "desimal": 0,
+    "arah": "netral",
+    "sifat": "jumlah",
+    "wajar": [
+      0,
+      1000000
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MTM5IzI=/jumlah-murid-sekolah-menengah-pertama-smp-menurut-kecamatan-di-kota-depok.html"
+  },
+  {
+    "id": "rs_umum",
+    "kategori": "kesehatan",
+    "nama": "Rumah sakit umum",
+    "resmi": "Jumlah Rumah Sakit Umum",
+    "definisi": "Banyaknya rumah sakit yang melayani berbagai jenis penyakit.",
+    "satuan": "unit",
+    "desimal": 0,
+    "arah": "netral",
+    "sifat": "jumlah",
+    "wajar": [
+      0,
+      200
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NzcjMg==/jumlah-rumah-sakit-umum-menurut-kecamatan.html"
+  },
+  {
+    "id": "rs_khusus",
+    "kategori": "kesehatan",
+    "nama": "Rumah sakit khusus",
+    "resmi": "Jumlah Rumah Sakit Khusus",
+    "definisi": "Banyaknya rumah sakit yang melayani bidang tertentu, misalnya rumah sakit ibu dan anak.",
+    "satuan": "unit",
+    "desimal": 0,
+    "arah": "netral",
+    "sifat": "jumlah",
+    "wajar": [
+      0,
+      200
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MTY2IzI=/jumlah-rumah-sakit-khusus-menurut-kecamatan-di-kota-depok.html"
+  },
+  {
+    "id": "puskesmas",
+    "kategori": "kesehatan",
+    "nama": "Puskesmas",
+    "resmi": "Jumlah Puskesmas",
+    "definisi": "Banyaknya pusat kesehatan masyarakat.",
+    "satuan": "unit",
+    "desimal": 0,
+    "arah": "netral",
+    "sifat": "jumlah",
+    "wajar": [
+      0,
+      200
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MTY3IzI=/jumlah-puskesmas-menurut-kecamatan-di-kota-depok.html"
+  },
+  {
+    "id": "nakes",
+    "kategori": "kesehatan",
+    "nama": "Tenaga kesehatan",
+    "resmi": "Jumlah Tenaga Kesehatan",
+    "definisi": "Banyaknya tenaga kesehatan seperti dokter, perawat, dan bidan.",
+    "satuan": "orang",
+    "desimal": 0,
+    "arah": "netral",
+    "sifat": "jumlah",
+    "wajar": [
+      0,
+      50000
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MTY1IzI=/jumlah-tenaga-kesehatan-menurut-kecamatan-di-kota-depok.html"
+  },
+  {
+    "id": "tpt",
+    "kategori": "kerja",
+    "nama": "Tingkat pengangguran",
+    "resmi": "Tingkat Pengangguran Terbuka (TPT)",
+    "definisi": "Dari setiap 100 orang yang siap bekerja, berapa yang belum mendapat pekerjaan.",
+    "satuan": "%",
+    "desimal": 2,
+    "arah": "turun",
+    "sifat": "rasio",
+    "wajar": [
+      0,
+      50
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NjYjMg==/tingkat-pengangguran-terbuka-tpt-kota-depok.html"
+  },
+  {
+    "id": "tpak",
+    "kategori": "kerja",
+    "nama": "Penduduk yang aktif di dunia kerja",
+    "resmi": "Tingkat Partisipasi Angkatan Kerja (TPAK)",
+    "definisi": "Dari setiap 100 penduduk usia 15 tahun ke atas, berapa yang bekerja atau sedang mencari kerja.",
+    "satuan": "%",
+    "desimal": 2,
+    "arah": "netral",
+    "sifat": "rasio",
+    "wajar": [
+      20,
+      100
+    ],
+    "tabel": "https://jabar.bps.go.id/id/statistics-table/2/ODkjMg==/tingkat-partisipasi-angkatan-kerja-menurut-kabupaten-kota.html"
+  },
+  {
+    "id": "tpt_pemuda",
+    "kategori": "kerja",
+    "nama": "Pengangguran usia muda",
+    "resmi": "TPT Pemuda (16–30 tahun)",
+    "definisi": "Dari setiap 100 anak muda yang siap bekerja, berapa yang belum mendapat pekerjaan.",
+    "satuan": "%",
+    "desimal": 2,
+    "arah": "turun",
+    "sifat": "rasio",
+    "wajar": [
+      0,
+      80
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/publication/2025/05/28/459a76c7411c9912e755bad9/profil-pemuda-kota-depok-2024.html"
+  },
+  {
+    "id": "angkatan_kerja",
+    "kategori": "kerja",
+    "nama": "Angkatan kerja",
+    "resmi": "Jumlah Angkatan kerja",
+    "definisi": "Penduduk usia 15 tahun ke atas yang bekerja atau sedang mencari kerja.",
+    "satuan": "orang",
+    "desimal": 0,
+    "arah": "netral",
+    "sifat": "jumlah",
+    "wajar": [
+      1000,
+      30000000
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table?subject=520"
+  },
+  {
+    "id": "bekerja",
+    "kategori": "kerja",
+    "nama": "Penduduk bekerja",
+    "resmi": "Jumlah Penduduk bekerja",
+    "definisi": "Penduduk usia 15 tahun ke atas yang bekerja.",
+    "satuan": "orang",
+    "desimal": 0,
+    "arah": "netral",
+    "sifat": "jumlah",
+    "wajar": [
+      1000,
+      30000000
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table?subject=520"
+  },
+  {
+    "id": "penganggur",
+    "kategori": "kerja",
+    "nama": "Penganggur",
+    "resmi": "Jumlah Penganggur",
+    "definisi": "Penduduk yang siap bekerja tetapi belum mendapat pekerjaan.",
+    "satuan": "orang",
+    "desimal": 0,
+    "arah": "netral",
+    "sifat": "jumlah",
+    "wajar": [
+      1000,
+      30000000
+    ],
+    "tabel": "https://depokkota.bps.go.id/id/statistics-table?subject=520"
   }
- },
- {
-  "id": "laju_penduduk",
-  "kategori": "demografi",
-  "nama": "Laju pertumbuhan penduduk",
-  "resmi": "Laju Pertumbuhan Penduduk per Tahun",
-  "definisi": "Seberapa cepat jumlah penduduk bertambah dalam setahun, dihitung langsung oleh BPS.",
-  "satuan": "%",
-  "desimal": 2,
-  "arah": "netral",
-  "sifat": "rasio",
-  "wajar": [
-   -10,
-   15
-  ],
-  "catatan": "Laju resmi BPS dihitung dengan metodenya sendiri, jadi bisa berbeda dari selisih dua angka jumlah penduduk di grafik.",
-  "tabel": "https://jabar.bps.go.id/id/statistics-table/2/MTM2IzI=/laju-pertumbuhan-penduduk-menurut-kabupaten-kota.html",
-  "putus": {
-   "2020": "BPS memperbarui dasar perhitungan penduduk setelah Sensus Penduduk 2020, sehingga angka sebelum dan sesudahnya tidak bisa dibandingkan langsung.",
-   "2024": "Angka sebelum tahun ini berasal dari tabel BPS dengan dasar proyeksi yang berbeda, sehingga tidak bisa dibandingkan langsung."
-  }
- },
- {
-  "id": "kepadatan",
-  "kategori": "demografi",
-  "nama": "Kepadatan penduduk",
-  "resmi": "Kepadatan Penduduk",
-  "definisi": "Rata-rata banyaknya orang yang tinggal di setiap satu kilometer persegi.",
-  "satuan": "jiwa/km²",
-  "desimal": 0,
-  "arah": "netral",
-  "sifat": "rasio",
-  "wajar": [
-   100,
-   40000
-  ],
-  "tabel": "https://jabar.bps.go.id/id/statistics-table/2/MjQ1IzI=/kepadatan-penduduk.html",
-  "putus": {
-   "2020": "BPS memperbarui dasar perhitungan penduduk setelah Sensus Penduduk 2020, sehingga angka sebelum dan sesudahnya tidak bisa dibandingkan langsung.",
-   "2025": "Angka sebelum tahun ini berasal dari tabel BPS dengan dasar proyeksi yang berbeda, sehingga tidak bisa dibandingkan langsung."
-  }
- },
- {
-  "id": "rasio_jk",
-  "kategori": "demografi",
-  "nama": "Rasio jenis kelamin",
-  "resmi": "Rasio Jenis Kelamin",
-  "definisi": "Banyaknya penduduk laki-laki untuk setiap 100 penduduk perempuan.",
-  "satuan": "laki-laki per 100 perempuan",
-  "desimal": 1,
-  "arah": "netral",
-  "sifat": "rasio",
-  "wajar": [
-   70,
-   130
-  ]
- },
- {
-  "id": "penduduk_jk",
-  "kategori": "demografi",
-  "nama": "Penduduk laki-laki dan perempuan",
-  "resmi": "Jumlah Penduduk Menurut Jenis Kelamin",
-  "definisi": "Pembagian jumlah penduduk antara laki-laki dan perempuan.",
-  "satuan": "jiwa",
-  "desimal": 0,
-  "arah": "netral",
-  "sifat": "jumlah",
-  "wajar": [
-   10000,
-   5000000
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MzMzIzI=/jumlah-penduduk-menurut-kecamatan-di-kota-depok.html"
- },
- {
-  "id": "penduduk_umur",
-  "kategori": "demografi",
-  "nama": "Penduduk menurut umur",
-  "resmi": "Jumlah Penduduk Menurut Kelompok Umur dan Jenis Kelamin",
-  "definisi": "Banyaknya penduduk di setiap kelompok umur lima tahunan.",
-  "satuan": "jiwa",
-  "desimal": 0,
-  "arah": "netral",
-  "sifat": "jumlah",
-  "wajar": [
-   100,
-   1000000
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NzgjMg==/proyeksi-penduduk-menurut-kelompok-umur--di-kota-depok.html"
- },
- {
-  "id": "penduduk_kecamatan",
-  "kategori": "demografi",
-  "nama": "Penduduk per kecamatan",
-  "resmi": "Jumlah Penduduk Menurut Kecamatan",
-  "definisi": "Banyaknya penduduk di masing-masing dari 11 kecamatan di Kota Depok.",
-  "satuan": "jiwa",
-  "desimal": 0,
-  "arah": "netral",
-  "sifat": "jumlah",
-  "wajar": [
-   10000,
-   1000000
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MzMzIzI=/jumlah-penduduk-menurut-kecamatan-di-kota-depok.html"
- },
- {
-  "id": "kepadatan_kecamatan",
-  "kategori": "demografi",
-  "nama": "Kepadatan per kecamatan",
-  "resmi": "Kepadatan Penduduk Menurut Kecamatan",
-  "definisi": "Rata-rata banyaknya orang per kilometer persegi di setiap kecamatan.",
-  "satuan": "jiwa/km²",
-  "desimal": 0,
-  "arah": "netral",
-  "sifat": "rasio",
-  "wajar": [
-   500,
-   50000
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MzM2IzI=/kepadatan-penduduk-menurut-kecamatan-di-kota-depok.html"
- },
- {
-  "id": "pdrb_adhb",
-  "kategori": "ekonomi",
-  "nama": "Ukuran ekonomi (harga berlaku)",
-  "resmi": "PDRB Atas Dasar Harga Berlaku (ADHB)",
-  "definisi": "Total nilai barang dan jasa yang dihasilkan di wilayah ini dalam setahun, dihitung dengan harga pada tahun itu.",
-  "satuan": "miliar rupiah",
-  "desimal": 2,
-  "arah": "naik",
-  "sifat": "jumlah",
-  "wajar": [
-   1000,
-   5000000
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NDIjMg==/pdrb-seri-2010-menurut-lapangan-usaha.html"
- },
- {
-  "id": "pdrb_adhk",
-  "kategori": "ekonomi",
-  "nama": "Ukuran ekonomi (harga tetap)",
-  "resmi": "PDRB Atas Dasar Harga Konstan 2010 (ADHK)",
-  "definisi": "Total nilai barang dan jasa dengan pengaruh kenaikan harga dihilangkan (memakai harga tahun 2010), sehingga perubahan antar tahun menggambarkan pertumbuhan yang sebenarnya.",
-  "satuan": "miliar rupiah",
-  "desimal": 2,
-  "arah": "naik",
-  "sifat": "jumlah",
-  "wajar": [
-   1000,
-   5000000
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NDIjMg==/pdrb-seri-2010-menurut-lapangan-usaha.html"
- },
- {
-  "id": "lpe",
-  "kategori": "ekonomi",
-  "nama": "Pertumbuhan ekonomi",
-  "resmi": "Laju Pertumbuhan PDRB Atas Dasar Harga Konstan",
-  "definisi": "Seberapa cepat perekonomian berkembang dibandingkan tahun sebelumnya.",
-  "satuan": "%",
-  "desimal": 2,
-  "arah": "naik",
-  "sifat": "rasio",
-  "wajar": [
-   -30,
-   30
-  ],
-  "catatan": "Angka tahun terbaru masih bersifat sementara menurut BPS dan dapat direvisi.",
-  "tabel": "https://jabar.bps.go.id/id/statistics-table/2/NDgjMg==/laju-pertumbuhan-pdrb-atas-dasar-harga-konstan-menurut-kabupaten-kota.html"
- },
- {
-  "id": "pdrb_kapita_adhk",
-  "kategori": "ekonomi",
-  "nama": "PDRB per kapita (harga tetap)",
-  "resmi": "PDRB per Kapita Atas Dasar Harga Konstan 2010",
-  "definisi": "Ukuran ekonomi dibagi jumlah penduduk, dengan pengaruh kenaikan harga dihilangkan. Ini bukan pendapatan yang diterima setiap orang.",
-  "satuan": "ribu rupiah",
-  "desimal": 0,
-  "arah": "naik",
-  "sifat": "rasio",
-  "wajar": [
-   3000,
-   1000000
-  ],
-  "tabel": "https://jabar.bps.go.id/id/statistics-table/2/NzA5IzI=/pdrb-per-kapita-atas-dasar-harga-konstan-menurut-kabupaten-kota.html",
-  "putus": {
-   "2020": "BPS memperbarui dasar perhitungan penduduk setelah Sensus Penduduk 2020, sehingga angka sebelum dan sesudahnya tidak bisa dibandingkan langsung."
-  }
- },
- {
-  "id": "pdrb_sektor",
-  "kategori": "ekonomi",
-  "nama": "Ekonomi menurut lapangan usaha",
-  "resmi": "PDRB Atas Dasar Harga Konstan 2010 Menurut Lapangan Usaha",
-  "definisi": "Nilai yang dihasilkan setiap bidang usaha, seperti industri, konstruksi, dan perdagangan.",
-  "satuan": "miliar rupiah",
-  "desimal": 2,
-  "arah": "netral",
-  "sifat": "jumlah",
-  "wajar": [
-   0,
-   1000000
-  ],
-  "catatan": "Porsi dihitung dari PDRB harga konstan 2010. BPS menggunakan harga berlaku untuk struktur ekonomi resmi, sehingga porsinya bisa sedikit berbeda.",
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NDIjMg==/pdrb-seri-2010-menurut-lapangan-usaha.html"
- },
- {
-  "id": "inflasi",
-  "kategori": "ekonomi",
-  "nama": "Inflasi",
-  "resmi": "Inflasi Tahunan (year-on-year) Desember",
-  "definisi": "Rata-rata kenaikan harga barang dan jasa pada Desember dibandingkan Desember tahun sebelumnya.",
-  "satuan": "%",
-  "desimal": 2,
-  "arah": "netral",
-  "sifat": "rasio",
-  "wajar": [
-   -10,
-   100
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NTcjMg==/indeks-harga-konsumen-ihk-.html"
- },
- {
-  "id": "miskin_persen",
-  "kategori": "sosial",
-  "nama": "Tingkat kemiskinan",
-  "resmi": "Persentase Penduduk Miskin (P0)",
-  "definisi": "Dari setiap 100 penduduk, berapa orang yang pengeluarannya di bawah garis kemiskinan.",
-  "satuan": "%",
-  "desimal": 2,
-  "arah": "turun",
-  "sifat": "rasio",
-  "wajar": [
-   0,
-   60
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MzMjMg==/angka-kemiskinan.html"
- },
- {
-  "id": "miskin_jumlah",
-  "kategori": "sosial",
-  "nama": "Jumlah penduduk miskin",
-  "resmi": "Jumlah Penduduk Miskin",
-  "definisi": "Banyaknya penduduk yang pengeluarannya di bawah garis kemiskinan.",
-  "satuan": "ribu jiwa",
-  "desimal": 2,
-  "arah": "turun",
-  "sifat": "jumlah",
-  "wajar": [
-   1,
-   6000
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MzMjMg==/angka-kemiskinan.html"
- },
- {
-  "id": "garis_kemiskinan",
-  "kategori": "sosial",
-  "nama": "Garis kemiskinan",
-  "resmi": "Garis Kemiskinan",
-  "definisi": "Batas pengeluaran minimum per orang per bulan untuk memenuhi kebutuhan dasar makanan dan bukan makanan.",
-  "satuan": "rupiah/orang/bulan",
-  "desimal": 0,
-  "arah": "netral",
-  "sifat": "rasio",
-  "wajar": [
-   100000,
-   3000000
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MzMjMg==/angka-kemiskinan.html"
- },
- {
-  "id": "ipm",
-  "kategori": "sosial",
-  "nama": "Indeks Pembangunan Manusia",
-  "resmi": "IPM (Umur Harapan Hidup hasil Long Form SP2020)",
-  "definisi": "Nilai 0–100 yang merangkum kesehatan, pendidikan, dan daya beli. Makin tinggi makin baik; 80 ke atas tergolong sangat tinggi.",
-  "satuan": "indeks",
-  "desimal": 2,
-  "arah": "naik",
-  "sifat": "rasio",
-  "wajar": [
-   30,
-   100
-  ],
-  "catatan": "Memakai angka harapan hidup hasil Long Form Sensus Penduduk 2020. Jangan dibandingkan dengan IPM berbasis SP2010.",
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NTIjMg==/indeks-pembangunan-manusia-ipm-kota-depok.html"
- },
- {
-  "id": "ipm_sp2010",
-  "kategori": "sosial",
-  "nama": "IPM (basis SP2010)",
-  "resmi": "IPM (Umur Harapan Hidup hasil SP2010)",
-  "definisi": "Nilai IPM dengan angka harapan hidup dari Sensus 2010. Disediakan karena tabel ini memuat semua kota pembanding dengan metode yang sama.",
-  "satuan": "indeks",
-  "desimal": 2,
-  "arah": "naik",
-  "sifat": "rasio",
-  "wajar": [
-   30,
-   100
-  ],
-  "catatan": "Metodenya berbeda dari IPM utama (Long Form SP2020), sehingga angkanya tidak boleh disambung menjadi satu tren.",
-  "tabel": "https://jabar.bps.go.id/id/statistics-table/2/MTIzIzI=/indeks-pembangunan-manusia-ipm-menurut-kabupaten-kota-umur-harapan-hidup-uhh-hasil-sp2010-.html"
- },
- {
-  "id": "uhh",
-  "kategori": "kesehatan",
-  "nama": "Umur harapan hidup",
-  "resmi": "Umur Harapan Hidup saat Lahir (Long Form SP2020)",
-  "definisi": "Perkiraan rata-rata berapa tahun seorang bayi yang baru lahir akan hidup.",
-  "satuan": "tahun",
-  "desimal": 2,
-  "arah": "naik",
-  "sifat": "rasio",
-  "wajar": [
-   40,
-   95
-  ],
-  "tabel": "https://jabar.bps.go.id/id/statistics-table/2/ODc1IzI=/umur-harapan-hidup-saat-lahir-uhh-hasil-long-form-sp2020.html"
- },
- {
-  "id": "rls",
-  "kategori": "pendidikan",
-  "nama": "Rata-rata lama sekolah",
-  "resmi": "Rata-rata Lama Sekolah (penduduk 25 tahun ke atas)",
-  "definisi": "Rata-rata berapa tahun orang dewasa pernah menempuh pendidikan formal. Sebagai patokan, 12 tahun setara tamat SMA.",
-  "satuan": "tahun",
-  "desimal": 2,
-  "arah": "naik",
-  "sifat": "rasio",
-  "wajar": [
-   1,
-   25
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NTIjMg==/indeks-pembangunan-manusia-ipm-kota-depok.html"
- },
- {
-  "id": "hls",
-  "kategori": "pendidikan",
-  "nama": "Harapan lama sekolah",
-  "resmi": "Harapan Lama Sekolah (penduduk 7 tahun ke atas)",
-  "definisi": "Perkiraan berapa tahun seorang anak akan bersekolah bila kondisinya seperti sekarang.",
-  "satuan": "tahun",
-  "desimal": 2,
-  "arah": "naik",
-  "sifat": "rasio",
-  "wajar": [
-   1,
-   25
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NTIjMg==/indeks-pembangunan-manusia-ipm-kota-depok.html"
- },
- {
-  "id": "pengeluaran",
-  "kategori": "sosial",
-  "nama": "Pengeluaran per orang yang disesuaikan",
-  "resmi": "Pengeluaran Riil per Kapita Disesuaikan",
-  "definisi": "Rata-rata pengeluaran per orang per tahun yang sudah disesuaikan agar daya belinya setara antar daerah.",
-  "satuan": "ribu rupiah/orang/tahun",
-  "desimal": 0,
-  "arah": "naik",
-  "sifat": "rasio",
-  "wajar": [
-   2000,
-   60000
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NTIjMg==/indeks-pembangunan-manusia-ipm-kota-depok.html"
- },
- {
-  "id": "aps",
-  "kategori": "pendidikan",
-  "nama": "Anak yang masih bersekolah",
-  "resmi": "Angka Partisipasi Sekolah (APS)",
-  "definisi": "Dari setiap 100 anak pada kelompok umur tertentu, berapa yang sedang bersekolah di jenjang apa pun.",
-  "satuan": "%",
-  "desimal": 2,
-  "arah": "naik",
-  "sifat": "rasio",
-  "wajar": [
-   0,
-   100
-  ],
-  "tabel": "https://jabar.bps.go.id/id/statistics-table/2/OTUyIzI=/angka-partispasi-sekolah-aps-menurut-kabupaten-kota.html"
- },
- {
-  "id": "apm",
-  "kategori": "pendidikan",
-  "nama": "Anak yang bersekolah sesuai umurnya",
-  "resmi": "Angka Partisipasi Murni (APM)",
-  "definisi": "Persentase anak yang bersekolah tepat di jenjang yang sesuai dengan kelompok usianya.",
-  "satuan": "%",
-  "desimal": 2,
-  "arah": "naik",
-  "sifat": "rasio",
-  "wajar": [
-   0,
-   100
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table?subject=521"
- },
- {
-  "id": "apk",
-  "kategori": "pendidikan",
-  "nama": "Murid dibanding penduduk usia sekolah",
-  "resmi": "Angka Partisipasi Kasar (APK)",
-  "definisi": "Jumlah murid di suatu jenjang, berapa pun umurnya, dibandingkan jumlah penduduk usia jenjang itu. Nilainya bisa lebih dari 100%.",
-  "satuan": "%",
-  "desimal": 2,
-  "arah": "naik",
-  "sifat": "rasio",
-  "wajar": [
-   0,
-   200
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table?subject=521"
- },
- {
-  "id": "rls_jk",
-  "kategori": "pendidikan",
-  "nama": "Lama sekolah laki-laki dan perempuan",
-  "resmi": "Rata-rata Lama Sekolah Menurut Jenis Kelamin",
-  "definisi": "Rata-rata tahun sekolah orang dewasa, dipisah antara laki-laki dan perempuan.",
-  "satuan": "tahun",
-  "desimal": 2,
-  "arah": "naik",
-  "sifat": "rasio",
-  "wajar": [
-   1,
-   25
-  ],
-  "tabel": "https://jabar.bps.go.id/id/statistics-table/2/MTg5IzI=/komponen-ipg-rata-rata-lama-sekolah-tahun.html"
- },
- {
-  "id": "sekolah",
-  "kategori": "pendidikan",
-  "nama": "Jumlah sekolah",
-  "resmi": "Jumlah Sekolah Menurut Jenjang",
-  "definisi": "Banyaknya sekolah pada setiap jenjang.",
-  "satuan": "unit",
-  "desimal": 0,
-  "arah": "netral",
-  "sifat": "jumlah",
-  "wajar": [
-   0,
-   5000
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MTI1IzI=/jumlah-sekolah-dasar-sd-menurut-kecamatan.html"
- },
- {
-  "id": "guru",
-  "kategori": "pendidikan",
-  "nama": "Jumlah guru",
-  "resmi": "Jumlah Guru Menurut Jenjang",
-  "definisi": "Banyaknya guru pada setiap jenjang.",
-  "satuan": "orang",
-  "desimal": 0,
-  "arah": "netral",
-  "sifat": "jumlah",
-  "wajar": [
-   0,
-   100000
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MTI1IzI=/jumlah-sekolah-dasar-sd-menurut-kecamatan.html"
- },
- {
-  "id": "murid",
-  "kategori": "pendidikan",
-  "nama": "Jumlah murid",
-  "resmi": "Jumlah Murid Menurut Jenjang",
-  "definisi": "Banyaknya murid pada setiap jenjang.",
-  "satuan": "orang",
-  "desimal": 0,
-  "arah": "netral",
-  "sifat": "jumlah",
-  "wajar": [
-   0,
-   1000000
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MTM5IzI=/jumlah-murid-sekolah-menengah-pertama-smp-menurut-kecamatan-di-kota-depok.html"
- },
- {
-  "id": "rs_umum",
-  "kategori": "kesehatan",
-  "nama": "Rumah sakit umum",
-  "resmi": "Jumlah Rumah Sakit Umum",
-  "definisi": "Banyaknya rumah sakit yang melayani berbagai jenis penyakit.",
-  "satuan": "unit",
-  "desimal": 0,
-  "arah": "netral",
-  "sifat": "jumlah",
-  "wajar": [
-   0,
-   200
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NzcjMg==/jumlah-rumah-sakit-umum-menurut-kecamatan.html"
- },
- {
-  "id": "rs_khusus",
-  "kategori": "kesehatan",
-  "nama": "Rumah sakit khusus",
-  "resmi": "Jumlah Rumah Sakit Khusus",
-  "definisi": "Banyaknya rumah sakit yang melayani bidang tertentu, misalnya rumah sakit ibu dan anak.",
-  "satuan": "unit",
-  "desimal": 0,
-  "arah": "netral",
-  "sifat": "jumlah",
-  "wajar": [
-   0,
-   200
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MTY2IzI=/jumlah-rumah-sakit-khusus-menurut-kecamatan-di-kota-depok.html"
- },
- {
-  "id": "puskesmas",
-  "kategori": "kesehatan",
-  "nama": "Puskesmas",
-  "resmi": "Jumlah Puskesmas",
-  "definisi": "Banyaknya pusat kesehatan masyarakat.",
-  "satuan": "unit",
-  "desimal": 0,
-  "arah": "netral",
-  "sifat": "jumlah",
-  "wajar": [
-   0,
-   200
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MTY3IzI=/jumlah-puskesmas-menurut-kecamatan-di-kota-depok.html"
- },
- {
-  "id": "nakes",
-  "kategori": "kesehatan",
-  "nama": "Tenaga kesehatan",
-  "resmi": "Jumlah Tenaga Kesehatan",
-  "definisi": "Banyaknya tenaga kesehatan seperti dokter, perawat, dan bidan.",
-  "satuan": "orang",
-  "desimal": 0,
-  "arah": "netral",
-  "sifat": "jumlah",
-  "wajar": [
-   0,
-   50000
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/MTY1IzI=/jumlah-tenaga-kesehatan-menurut-kecamatan-di-kota-depok.html"
- },
- {
-  "id": "tpt",
-  "kategori": "kerja",
-  "nama": "Tingkat pengangguran",
-  "resmi": "Tingkat Pengangguran Terbuka (TPT)",
-  "definisi": "Dari setiap 100 orang yang siap bekerja, berapa yang belum mendapat pekerjaan.",
-  "satuan": "%",
-  "desimal": 2,
-  "arah": "turun",
-  "sifat": "rasio",
-  "wajar": [
-   0,
-   50
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table/2/NjYjMg==/tingkat-pengangguran-terbuka-tpt-kota-depok.html"
- },
- {
-  "id": "tpak",
-  "kategori": "kerja",
-  "nama": "Penduduk yang aktif di dunia kerja",
-  "resmi": "Tingkat Partisipasi Angkatan Kerja (TPAK)",
-  "definisi": "Dari setiap 100 penduduk usia 15 tahun ke atas, berapa yang bekerja atau sedang mencari kerja.",
-  "satuan": "%",
-  "desimal": 2,
-  "arah": "netral",
-  "sifat": "rasio",
-  "wajar": [
-   20,
-   100
-  ],
-  "tabel": "https://jabar.bps.go.id/id/statistics-table/2/ODkjMg==/tingkat-partisipasi-angkatan-kerja-menurut-kabupaten-kota.html"
- },
- {
-  "id": "tpt_pemuda",
-  "kategori": "kerja",
-  "nama": "Pengangguran usia muda",
-  "resmi": "TPT Pemuda (16–30 tahun)",
-  "definisi": "Dari setiap 100 anak muda yang siap bekerja, berapa yang belum mendapat pekerjaan.",
-  "satuan": "%",
-  "desimal": 2,
-  "arah": "turun",
-  "sifat": "rasio",
-  "wajar": [
-   0,
-   80
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/publication/2025/05/28/459a76c7411c9912e755bad9/profil-pemuda-kota-depok-2024.html"
- },
- {
-  "id": "angkatan_kerja",
-  "kategori": "kerja",
-  "nama": "Angkatan kerja",
-  "resmi": "Jumlah Angkatan kerja",
-  "definisi": "Penduduk usia 15 tahun ke atas yang bekerja atau sedang mencari kerja.",
-  "satuan": "orang",
-  "desimal": 0,
-  "arah": "netral",
-  "sifat": "jumlah",
-  "wajar": [
-   1000,
-   30000000
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table?subject=520"
- },
- {
-  "id": "bekerja",
-  "kategori": "kerja",
-  "nama": "Penduduk bekerja",
-  "resmi": "Jumlah Penduduk bekerja",
-  "definisi": "Penduduk usia 15 tahun ke atas yang bekerja.",
-  "satuan": "orang",
-  "desimal": 0,
-  "arah": "netral",
-  "sifat": "jumlah",
-  "wajar": [
-   1000,
-   30000000
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table?subject=520"
- },
- {
-  "id": "penganggur",
-  "kategori": "kerja",
-  "nama": "Penganggur",
-  "resmi": "Jumlah Penganggur",
-  "definisi": "Penduduk yang siap bekerja tetapi belum mendapat pekerjaan.",
-  "satuan": "orang",
-  "desimal": 0,
-  "arah": "netral",
-  "sifat": "jumlah",
-  "wajar": [
-   1000,
-   30000000
-  ],
-  "tabel": "https://depokkota.bps.go.id/id/statistics-table?subject=520"
- }
 ]

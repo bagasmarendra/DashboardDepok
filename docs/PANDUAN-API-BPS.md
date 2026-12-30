@@ -8,7 +8,7 @@
 2. Di repository GitHub, buka **Settings → Secrets and variables → Actions → New repository secret**.
 3. Isi nama `BPS_API_KEY`, tempel kunci sebagai nilainya, lalu simpan.
 4. Buka **Actions → Perbarui data dan deploy → Run workflow**.
-5. Setelah selesai, buka halaman **Tentang Data**. Statusnya harus "API BPS terhubung" atau "terhubung sebagian". Pengambilan memakan waktu sekitar 20 menit karena BPS membatasi jumlah permintaan.
+5. Setelah selesai, buka halaman **Tentang Data**. Statusnya harus "API BPS terhubung" atau "terhubung sebagian". Pengambilan memakan waktu sekitar 10 menit karena BPS membatasi jumlah permintaan.
 
 Jangan menulis kunci di kode, di issue, atau di berkas `.env` yang ikut ter-commit. Berkas `.env` sudah dikecualikan oleh `.gitignore`. Bila kunci pernah bocor, buat kunci baru di situs BPS.
 
