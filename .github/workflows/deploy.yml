@@ -20,7 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     permissions:
-      contents: write # menyimpan data BPS terbaru ke repository
+      contents: write # menyimpan data BPS terbaru dan hasil build
+      pages: write # meminta GitHub Pages memuat ulang gh-pages
     steps:
       - uses: actions/checkout@v5
 
@@ -57,21 +58,24 @@ jobs:
             git push
           fi
 
-      - uses: actions/upload-pages-artifact@v4
+      # GitHub Pages membaca branch gh-pages (Settings → Pages → Deploy from a branch).
+      - name: Terbitkan situs
         if: github.ref == 'refs/heads/main'
-        with:
-          path: dist
-
-  deploy:
-    if: github.ref == 'refs/heads/main'
-    needs: bangun
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
-    steps:
-      - id: deploy
-        uses: actions/deploy-pages@v4
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch origin gh-pages
+          git worktree add --force ../situs FETCH_HEAD
+          cd ../situs
+          git rm -rq .
+          cp -r "$GITHUB_WORKSPACE/dist/." .
+          touch .nojekyll
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Situs tidak berubah."
+          else
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -qm "Terbitkan dari ${GITHUB_SHA::7}"
+            git push origin HEAD:gh-pages
+            gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "Pages akan memuat gh-pages dengan sendirinya."
+          fi
