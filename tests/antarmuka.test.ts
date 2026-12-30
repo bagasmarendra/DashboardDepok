@@ -54,6 +54,11 @@ describe('insight', () => {
     const teks = insightTren(g.indikator('tpt'), [obs('tpt', 2021, 9), obs('tpt', 2022, 8, { putus: true }), obs('tpt', 2023, 7)]);
     expect(teks).toContain('dari 8,00% pada 2022 menjadi 7,00% pada 2023');
   });
+  it('tidak menyebut naik turun bila deret tidak pernah berbalik', () => {
+    const teks = insightTren(g.indikator('rs_umum'), [obs('rs_umum', 2022, 22), obs('rs_umum', 2023, 23), obs('rs_umum', 2024, 23), obs('rs_umum', 2025, 24)]);
+    expect(teks).toContain('cenderung naik');
+    expect(teks).not.toContain('naik turun');
+  });
   it('nilai sama mendapat peringkat sama', () => {
     const d = [obs('uhh', 2025, 76.61, { r: '3275' }), obs('uhh', 2025, 76.3, { r: '3273' }), obs('uhh', 2025, 76.3), obs('uhh', 2025, 76.25, { r: '3271' })];
     expect(insightBanding(g, g.indikator('uhh'), d, DEPOK)).toContain('tertinggi ke-2 (bersama kota lain');

@@ -16,8 +16,8 @@ export default function Kesehatan() {
     return (
       <KartuGrafik
         judul={judul} deskripsi={deskripsi} id={id} daftar={d} tahun={tahun}
-        insight={d.length ? `Pada ${d[0]!.y} ada ${d.reduce((n, o) => n + o.v, 0)} unit yang tersebar di ${ada.length} dari ${d.length} kecamatan, terbanyak di ${d[0]!.d!.kecamatan} (${d[0]!.v} unit).` : undefined}
-        catatan={d.length > ada.length ? 'Kecamatan yang tidak memiliki fasilitas ini tidak digambar, tetapi tetap ada di tabel.' : undefined}
+        insight={d.length ? `Pada ${d[0]!.y} ada ${d.reduce((n, o) => n + o.v, 0)} unit yang tersebar di ${ada.length} dari 11 kecamatan, terbanyak di ${d[0]!.d!.kecamatan} (${d[0]!.v} unit).` : undefined}
+        catatan={ada.length < 11 && ada.length ? 'Kecamatan yang tidak memiliki fasilitas ini tidak digambar.' : undefined}
       >
         <GrafikBatang indikator={g.indikator(id)} data={ada.map((o) => ({ nama: o.d!.kecamatan!, o }))} lebarLabel={104} />
       </KartuGrafik>

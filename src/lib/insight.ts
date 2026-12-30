@@ -30,7 +30,7 @@ export function perubahan(i: Indikator, awal: number, akhir: number): Perubahan 
 export function insightTren(i: Indikator, semua: Observasi[], wilayah = 'Kota Depok'): string {
   const potongan = Gudang.potong(semua);
   if (potongan.length > 1) {
-    const seri = potongan.reduce((m, x) => (x.length >= m.length ? x : m));
+    const seri = potongan.findLast((x) => x.length > 1) ?? potongan.at(-1)!; // potongan terbaru yang punya tren
     const baru = semua.at(-1)!;
     if (seri.includes(baru)) return insightTren(i, seri.map((o, k) => (k ? o : { ...o, putus: false })), wilayah);
     return `${insightTren(i, seri, wilayah)} Angka ${baru.y} (${teksNilai(i, baru.v)}) berasal dari tabel berbeda, jadi tidak dibandingkan langsung.`;
@@ -43,9 +43,10 @@ export function insightTren(i: Indikator, semua: Observasi[], wilayah = 'Kota De
   const p = perubahan(i, a.v, z.v);
   const langkah = seri.slice(1).map((o, k) => Math.sign(o.v - seri[k]!.v));
   const searah = langkah.every((l) => l === langkah[0]);
+  const berlawanan = langkah.some((l) => l === -Math.sign(z.v - a.v));
   const ujung = `dari ${teksNilai(i, a.v)} pada ${a.y} menjadi ${teksNilai(i, z.v)} pada ${z.y}`;
   if (p.arah === 'tetap' || p.kecil) return `${i.nama} ${wilayah} hampir tidak berubah, ${ujung}.`;
-  const pola = seri.length === 2 ? p.arah : searah ? `${p.arah} pada setiap data yang tersedia` : `sempat naik turun, tetapi secara keseluruhan ${p.arah}`;
+  const pola = seri.length === 2 ? p.arah : searah ? `${p.arah} pada setiap data yang tersedia` : !berlawanan ? `cenderung ${p.arah}` : `sempat naik turun, tetapi secara keseluruhan ${p.arah}`;
   const nilai = p.makna === 'baik' ? ' Artinya kondisinya membaik.' : p.makna === 'buruk' ? ' Artinya kondisinya kurang baik dibanding awal periode.' : '';
   return `${i.nama} ${wilayah} ${pola}, ${ujung} (${p.teks}).${nilai}`;
 }
