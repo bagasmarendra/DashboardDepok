@@ -37,7 +37,7 @@ npm run dev
 
 ## Menerbitkan ke GitHub Pages
 
-1. Buka **Settings → Pages**, lalu pilih **Source: GitHub Actions**.
+1. Buka **Settings → Pages**, pilih **Source: Deploy from a branch**, lalu branch **gh-pages** dan folder **/ (root)**. Workflow mengisi branch itu secara otomatis.
 2. Pasang kunci API sebagai secret `BPS_API_KEY`. Langkahnya ada di [docs/PANDUAN-API-BPS.md](docs/PANDUAN-API-BPS.md).
 3. Setiap push ke `main` akan menguji, mem-build, dan menerbitkan situs. Data diperbarui otomatis setiap Senin pagi, atau kapan saja lewat **Actions → Perbarui data dan deploy → Run workflow**.
 
