@@ -61,6 +61,8 @@ export function transformasi(
           const mentah = tabel.datacontent[`${ver.val}${varId}${tur.val}${th.val}${tt.val}`];
           if (mentah === undefined || mentah === null || mentah === '') continue;
           const label = [ver.label, tur.label, tt.label].map(rapikan);
+          if (aturan.barisPola && !aturan.barisPola.test(label[0]!)) continue;
+          if (aturan.kolomPola && !aturan.kolomPola.test(label[1]!)) continue;
           if (aturan.wajib && !aturan.wajib.every((p) => label.some((l) => p.test(l)))) continue;
           if (aturan.tolak && label.some((l) => aturan.tolak!.test(l))) continue;
           if (/semester|triwulan|februari/i.test(label[2]!)) continue;

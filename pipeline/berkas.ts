@@ -10,3 +10,4 @@ export const bacaIndikator = () => bacaJson<Indikator[]>('data/indikator.json');
 
 export const CACHE_KOSONG: CacheApi = { status: { status: 'belum-dikonfigurasi', masalah: [] }, sumber: {}, observasi: [] };
 export const bacaCache = (): CacheApi => (existsSync(jalur('data/api-bps.json')) ? bacaJson<CacheApi>('data/api-bps.json') : CACHE_KOSONG);
+export const bacaKatalog = (): Record<string, string[]> => (existsSync(jalur('data/katalog-variabel.json')) ? bacaJson('data/katalog-variabel.json') : {});

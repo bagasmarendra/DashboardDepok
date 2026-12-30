@@ -1,6 +1,6 @@
 /** CLI: ambil data dari WebAPI BPS → data/api-bps.json. Dipanggil GitHub Actions atau `npm run data:fetch`. */
 import { ambilSemua } from './ambil.ts';
-import { bacaCache, bacaIndikator, tulisJson } from './berkas.ts';
+import { bacaCache, bacaIndikator, bacaKatalog, tulisJson } from './berkas.ts';
 import { BpsClient } from './bps-client.ts';
 import { SUMBER_API } from './sources.ts';
 
@@ -14,7 +14,7 @@ const { cache, katalog } = await ambilSemua(new BpsClient({ apiKey }), SUMBER_AP
 tulisJson('data/api-bps.json', cache);
 if (Object.keys(katalog).length) {
   // Daftar semua tabel yang tersedia, untuk memudahkan penambahan indikator baru.
-  tulisJson('data/katalog-variabel.json', Object.fromEntries(Object.entries(katalog).map(([d, v]) => [d, v.map((x) => `${x.var_id} | ${x.title} | ${x.unit ?? ''}`)])));
+  tulisJson('data/katalog-variabel.json', { ...bacaKatalog(), ...Object.fromEntries(Object.entries(katalog).map(([d, v]) => [d, v.map((x) => `${x.var_id} | ${x.title} | ${x.unit ?? ''}`)])) });
 }
 console.log(`\n${cache.status.pesan}. ${cache.observasi.length} nilai tersimpan.`);
 if (cache.status.status === 'gagal') {

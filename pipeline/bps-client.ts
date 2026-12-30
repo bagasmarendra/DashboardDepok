@@ -35,7 +35,7 @@ export interface InfoVariabel {
 }
 
 export class BpsError extends Error {
-  readonly jenis: 'kunci' | 'jaringan' | 'ditolak' | 'kosong' | 'format';
+  readonly jenis: 'kunci' | 'jaringan' | 'ditolak' | 'kosong' | 'format' | 'batas';
   constructor(jenis: BpsError['jenis'], pesan: string) {
     super(pesan);
     this.jenis = jenis;
@@ -46,6 +46,8 @@ export interface OpsiKlien {
   apiKey: string;
   fetchImpl?: typeof fetch;
   jedaMs?: number;
+  /** Lama menunggu setelah BPS menjawab "terlalu banyak permintaan" (HTTP 429). */
+  jedaBatasMs?: number;
   percobaan?: number;
   timeoutMs?: number;
 }
@@ -57,7 +59,7 @@ export class BpsClient {
   private antrean: Promise<unknown> = Promise.resolve();
 
   constructor(opsi: OpsiKlien) {
-    this.o = { fetchImpl: fetch, jedaMs: 250, percobaan: 3, timeoutMs: 30_000, ...opsi };
+    this.o = { fetchImpl: fetch, jedaMs: 1500, jedaBatasMs: 65_000, percobaan: 3, timeoutMs: 30_000, ...opsi };
   }
 
   /** Hapus kunci dari teks apa pun sebelum masuk log. */
@@ -82,6 +84,12 @@ export class BpsClient {
           headers: { Accept: 'application/json' },
           signal: AbortSignal.timeout(this.o.timeoutMs),
         });
+        if (res.status === 429) {
+          await res.body?.cancel();
+          const tungguMs = Math.min(Number(res.headers.get('retry-after')) * 1000 || this.o.jedaBatasMs, 300_000);
+          if (this.o.percobaan > ke) await tunggu(tungguMs);
+          throw new BpsError('batas', `HTTP 429: batas jumlah permintaan BPS terlampaui (${segmen})`);
+        }
         const teks = await res.text();
         let isi: unknown;
         try {
@@ -105,7 +113,7 @@ export class BpsClient {
         terakhir = e instanceof BpsError ? e : new BpsError('jaringan', this.samarkan(`${(e as Error).message} (${segmen})`));
         // Kunci salah atau data kosong tidak akan berubah dengan mencoba lagi.
         if (terakhir.jenis === 'kunci' || terakhir.jenis === 'kosong') break;
-        if (ke < this.o.percobaan) await tunggu(1000 * 2 ** (ke - 1));
+        if (terakhir.jenis !== 'batas' && ke < this.o.percobaan) await tunggu(1000 * 2 ** (ke - 1));
       }
     }
     throw terakhir!;
@@ -129,14 +137,14 @@ export class BpsClient {
   }
 
   variabel(domain: string): Promise<InfoVariabel[]> {
-    return this.daftar<InfoVariabel>(`list/model/var/domain/${domain}`);
+    return this.daftar<InfoVariabel>(`list/model/var/domain/${domain}`, { perpage: 1000 });
   }
 
   periode(domain: string, varId: number): Promise<{ th_id: number; th: string }[]> {
     return this.daftar(`list/model/th/domain/${domain}`, { var: varId });
   }
 
-  async data(domain: string, varId: number, thId: number): Promise<TabelDinamis> {
+  async data(domain: string, varId: number, thId: number | string): Promise<TabelDinamis> {
     const r = await this.get<TabelDinamis>(`list/model/data/domain/${domain}/var/${varId}/th/${thId}`);
     if (r['data-availability'] && r['data-availability'] !== 'available') {
       throw new BpsError('kosong', `Data tidak tersedia (domain ${domain}, var ${varId}, th ${thId})`);

@@ -11,6 +11,10 @@ export interface AturanAmbil {
   indikator: string;
   /** Setiap pola harus cocok dengan salah satu label baris/turunan/periode sel. */
   wajib?: RegExp[];
+  /** Pola khusus label baris (vervar). */
+  barisPola?: RegExp;
+  /** Pola khusus label kolom (turvar). */
+  kolomPola?: RegExp;
   /** Sel yang labelnya cocok dibuang. */
   tolak?: RegExp;
   /** "kota": satu nilai untuk domain; "kabkota": baris adalah kabupaten/kota. */
@@ -48,7 +52,9 @@ const BANTEN = '3600';
 const PUSAT = '0000';
 
 const kab = (indikator: string, lain: Partial<AturanAmbil> = {}): AturanAmbil => ({ indikator, baris: 'kabkota', ...lain });
-const jenjang = (indikator: string, j: string): AturanAmbil => ({ indikator, baris: 'kota', wajib: [/^(kota depok|depok|jumlah|total)$/i], tetap: { jenjang: j } });
+const KOTA = /^((kota )?depok|jumlah|total)$/i;
+const jenjang = (indikator: string, j: string, kolomPola = /^(jumlah|total|tidak ada)$/i): AturanAmbil => ({ indikator, baris: 'kota', barisPola: KOTA, kolomPola, tetap: { jenjang: j } });
+const sekolah = (varId: number, judul: RegExp, indikator: string, j: string): SumberApi => ({ domain: DEPOK, varId, judul, aturan: [jenjang(indikator, j)] });
 
 export const SUMBER_API: SumberApi[] = [
   // --- BPS Kota Depok
@@ -86,13 +92,6 @@ export const SUMBER_API: SumberApi[] = [
     ],
   },
   {
-    domain: DEPOK, varId: 42, judul: /pdrb.*lapangan usaha/i,
-    aturan: [
-      { indikator: 'pdrb_adhb', baris: 'kota', wajib: [/^(pdrb|produk domestik regional bruto|jumlah|total)\b/i, /berlaku/i], tolak: /tanpa|distribusi/i, skala: KE_MILIAR },
-      { indikator: 'pdrb_adhk', baris: 'kota', wajib: [/^(pdrb|produk domestik regional bruto|jumlah|total)\b/i, /konstan/i], tolak: /tanpa|laju/i, skala: KE_MILIAR },
-    ],
-  },
-  {
     domain: DEPOK, varId: 77, judul: /rumah sakit umum/i,
     aturan: [{ indikator: 'rs_umum', baris: 'kota', wajib: [/^(kota )?depok$|^jumlah$|^total$/i] }],
   },
@@ -114,8 +113,25 @@ export const SUMBER_API: SumberApi[] = [
     domain: DEPOK, varId: 165, judul: /tenaga kesehatan/i,
     aturan: [{ indikator: 'nakes', baris: 'kota', wajib: [/^(kota )?depok$/i, /^(jumlah|total)$/i] }],
   },
-  { domain: DEPOK, varId: 125, judul: /jumlah sekolah.*sekolah dasar/i, aturan: [jenjang('sekolah', 'SD')] },
-  { domain: DEPOK, varId: 139, judul: /jumlah murid.*menengah pertama/i, aturan: [jenjang('murid', 'SMP')] },
+  { domain: DEPOK, varId: 177, judul: /garis kemiskinan, jumlah/i, aturan: [{ indikator: 'garis_kemiskinan', baris: 'kota', wajib: [/garis kemiskinan/i], bulan: 'Maret' }] },
+  { domain: DEPOK, varId: 132, judul: /angka partisipasi murni.*kasar/i, aturan: [] },
+  { domain: DEPOK, varId: 701, judul: /15 tahun ke atas menurut jenis kegiatan/i, aturan: [] },
+  { domain: DEPOK, varId: 211, judul: /inflasi tahun ke tahun/i, aturan: [] },
+  sekolah(120, /jumlah sekolah.*taman kanak/i, 'sekolah', 'TK'),
+  sekolah(121, /jumlah guru.*taman kanak/i, 'guru', 'TK'),
+  sekolah(122, /jumlah murid.*taman kanak/i, 'murid', 'TK'),
+  sekolah(125, /jumlah sekolah.*sekolah dasar/i, 'sekolah', 'SD'),
+  sekolah(126, /jumlah guru sekolah dasar/i, 'guru', 'SD'),
+  sekolah(127, /jumlah murid sekolah dasar/i, 'murid', 'SD'),
+  sekolah(137, /jumlah sekolah.*menengah pertama/i, 'sekolah', 'SMP'),
+  sekolah(138, /jumlah guru.*menengah pertama/i, 'guru', 'SMP'),
+  sekolah(139, /jumlah murid.*menengah pertama/i, 'murid', 'SMP'),
+  sekolah(143, /jumlah sekolah.*menengah atas/i, 'sekolah', 'SMA'),
+  sekolah(144, /jumlah guru.*menengah atas/i, 'guru', 'SMA'),
+  sekolah(145, /jumlah murid.*menengah atas/i, 'murid', 'SMA'),
+  sekolah(146, /jumlah sekolah.*menengah kejuruan/i, 'sekolah', 'SMK'),
+  sekolah(147, /jumlah guru.*menengah kejuruan/i, 'guru', 'SMK'),
+  sekolah(148, /jumlah murid.*menengah kejuruan/i, 'murid', 'SMK'),
 
   // --- BPS Provinsi Jawa Barat: satu tabel berisi Depok dan kota pembanding
   { domain: JABAR, varId: 36, judul: /jumlah penduduk menurut jenis kelamin/i, aturan: [kab('penduduk', { wajib: [/^(jumlah|total|laki-laki\s*(\+|dan)\s*perempuan)$/i], skala: RIBU_JIWA })] },

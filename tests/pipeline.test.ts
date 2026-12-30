@@ -91,7 +91,7 @@ describe('pemilihan variabel', () => {
 
 describe('klien dan pengambilan', () => {
   const balas = (status: number, isi: string) => (async () => new Response(isi, { status })) as unknown as typeof fetch;
-  const klien = (f: typeof fetch) => new BpsClient({ apiKey: 'RAHASIA', fetchImpl: f, jedaMs: 0, percobaan: 1 });
+  const klien = (f: typeof fetch) => new BpsClient({ apiKey: 'RAHASIA', fetchImpl: f, jedaMs: 0, jedaBatasMs: 0, percobaan: 1 });
 
   it('mengenali halaman blokir dan tidak membocorkan kunci', async () => {
     const e = await klien(balas(403, '<html>Just a moment</html>')).variabel('3276').catch((x) => x);
@@ -115,7 +115,7 @@ describe('klien dan pengambilan', () => {
       return new Response(JSON.stringify({ status: 'OK', 'data-availability': 'available', data: [{ page, pages: 2 }, [{ var_id: page, title: `T${page}` }]] }));
     }) as unknown as typeof fetch;
     expect((await klien(f).variabel('3276')).map((v) => v.var_id)).toEqual([1, 2]);
-    expect(alamat[1]).toBe('https://webapi.bps.go.id/v1/api/list/model/var/domain/3276/key/RAHASIA?lang=ind&page=2');
+    expect(alamat[1]).toBe('https://webapi.bps.go.id/v1/api/list/model/var/domain/3276/key/RAHASIA?lang=ind&perpage=1000&page=2');
   });
 
   it('menolak daftar bila server mengabaikan nomor halaman', async () => {

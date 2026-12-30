@@ -1,5 +1,5 @@
 import type { CacheApi, Indikator, Observasi, StatusApi, Sumber } from '../src/types/data.ts';
-import { BpsError, type BpsClient, type InfoVariabel } from './bps-client.ts';
+import { BpsError, type BpsClient, type InfoVariabel, type TabelDinamis } from './bps-client.ts';
 import { kunciObs } from './gabung.ts';
 import { NAMA_DOMAIN, type SumberApi } from './sources.ts';
 import { rapikan, transformasi } from './transform.ts';
@@ -35,30 +35,59 @@ export async function ambilSemua(
   const sumber: Record<string, Sumber> = {};
   let sukses = 0;
 
-  for (const s of daftarSumber) {
-    const nama = `${s.domain}/${s.varId ?? '?'} ${s.aturan.map((a) => a.indikator).join(', ')}`;
-    if (gagalDomain.has(s.domain)) continue;
+  const tahunIni = Number(sekarang.slice(0, 4));
+  // ID periode BPS adalah tahun dikurangi 1900; rentang mengambil semua tahun dalam satu permintaan.
+  const RENTANG = `${TAHUN_AWAL - 1900}:${tahunIni - 1900}`;
+
+  /** Ambil seluruh tahun satu tabel; bila rentang tidak dilayani, ambil per tahun. */
+  const ambilTabel = async (domain: string, varId: number): Promise<TabelDinamis[]> => {
     try {
-      katalog[s.domain] ??= await klien.variabel(s.domain).catch((e) => {
-        gagalDomain.add(s.domain);
+      return [await klien.data(domain, varId, RENTANG)];
+    } catch (e) {
+      if (!(e instanceof BpsError) || !['kosong', 'ditolak', 'format'].includes(e.jenis)) throw e;
+    }
+    const hasil: TabelDinamis[] = [];
+    for (const p of await klien.periode(domain, varId)) {
+      if (Number(String(p.th).slice(0, 4)) < TAHUN_AWAL) continue;
+      try {
+        hasil.push(await klien.data(domain, varId, Number(p.th_id)));
+      } catch (e) {
+        if (!(e instanceof BpsError && e.jenis === 'kosong')) throw e;
+      }
+    }
+    return hasil;
+  };
+
+  /** Tabel dengan ID tercatat diterima hanya bila judulnya cocok; selain itu dicari lewat daftar variabel. */
+  const cariTabel = async (s: SumberApi): Promise<{ varId: number; judul: string; tabel: TabelDinamis[] }> => {
+    if (s.varId !== undefined) {
+      const tabel = await ambilTabel(s.domain, s.varId).catch((e) => {
+        if (e instanceof BpsError && e.jenis === 'kosong') return [];
         throw e;
       });
-      const v = pilihVariabel(katalog[s.domain]!, s);
-      const varId = Number(v.var_id);
+      const judul = rapikan(tabel[0]?.var?.[0]?.label);
+      if (tabel.length && s.judul.test(judul)) return { varId: s.varId, judul, tabel };
+      if (judul) log(`      var ${s.domain}/${s.varId} ternyata berjudul "${judul}"`);
+    }
+    if (gagalDomain.has(s.domain)) throw new BpsError('ditolak', `Daftar tabel domain ${s.domain} tidak bisa dibuka`);
+    katalog[s.domain] ??= await klien.variabel(s.domain).catch((e) => {
+      gagalDomain.add(s.domain);
+      throw e;
+    });
+    const v = pilihVariabel(katalog[s.domain]!, s);
+    const varId = Number(v.var_id);
+    return { varId, judul: rapikan(v.title), tabel: await ambilTabel(s.domain, varId) };
+  };
+
+  for (const s of daftarSumber) {
+    const nama = `${s.domain}/${s.varId ?? '?'} ${s.aturan.map((a) => a.indikator).join(', ')}`;
+    try {
+      const { varId, judul, tabel } = await cariTabel(s);
       const id = `api-${s.domain}-${varId}`;
-      const periode = (await klien.periode(s.domain, varId)).filter((p) => Number(String(p.th).slice(0, 4)) >= TAHUN_AWAL);
       let dapat = 0;
-      let contohLabel = '';
-      for (const p of periode) {
-        let t;
-        try {
-          t = await klien.data(s.domain, varId, Number(p.th_id));
-        } catch (e) {
-          if (e instanceof BpsError && e.jenis === 'kosong') continue;
-          throw e;
-        }
-        const contoh = (x: { label: string }[] = []) => x.slice(0, 6).map((i) => rapikan(i.label)).join(', ');
-        contohLabel = `baris: ${contoh(t.vervar)}; turunan: ${contoh(t.turvar)}; periode: ${contoh(t.turtahun)}`;
+      const daftar = (x: { label: string }[] = [], n = 14) => x.slice(0, n).map((i) => rapikan(i.label)).join(', ') + (x.length > n ? `, … (${x.length})` : '');
+      const bentuk = tabel.map((t) => `baris: ${daftar(t.vervar)}; kolom: ${daftar(t.turvar)}; tahun: ${daftar(t.tahun)}; periode: ${daftar(t.turtahun)}; satuan: ${rapikan(t.var?.[0]?.unit)}`).at(-1);
+      for (const t of tabel)
         for (const a of s.aturan) {
           const h = transformasi(t, varId, a, ind.get(a.indikator)!, s.domain, id);
           for (const m of h.masalah) masalah.push({ sumber: nama, pesan: m });
@@ -69,21 +98,23 @@ export async function ambilSemua(
             dapat++;
           }
         }
-        const { nama: penerbit, situs } = NAMA_DOMAIN[s.domain]!;
+      const { nama: penerbit, situs } = NAMA_DOMAIN[s.domain]!;
+      const diperbarui = tabel.map((t) => t.last_update ?? '').sort().at(-1);
+      if (dapat)
         sumber[id] = {
-          id, jenis: 'api', penerbit, diakses: sekarang, judul: rapikan(v.title),
+          id, jenis: 'api', penerbit, diakses: sekarang, judul,
           url: `${situs}/id/statistics-table/2/${Buffer.from(`${varId}#2`).toString('base64')}/tabel.html`,
-          ...(t.last_update ? { diperbarui: t.last_update } : {}),
+          ...(diperbarui ? { diperbarui } : {}),
         };
-      }
       if (dapat) sukses++;
-      else masalah.push({ sumber: nama, pesan: `Tabel terbaca, tetapi tidak ada baris yang cocok dengan aturan di pipeline/sources.ts (${contohLabel || 'tanpa periode sejak ' + TAHUN_AWAL})` });
-      log(`${dapat ? 'ok   ' : 'kosong'} ${nama}: ${dapat} nilai`);
+      else masalah.push({ sumber: nama, pesan: `Tabel terbaca, tetapi tidak ada baris yang cocok dengan aturan di pipeline/sources.ts (${bentuk ?? 'tanpa data sejak ' + TAHUN_AWAL})` });
+      log(`${dapat ? 'ok    ' : 'kosong'} ${nama}: ${dapat} nilai dari var ${varId} "${judul}"\n      ${bentuk ?? 'tanpa data'}`);
     } catch (e) {
       const pesan = (e as Error).message;
       masalah.push({ sumber: nama, pesan });
-      log(`gagal ${nama}: ${pesan}`);
-      if (e instanceof BpsError && e.jenis === 'kunci') break;
+      log(`gagal  ${nama}: ${pesan}`);
+      // Kunci salah atau kuota habis tidak akan membaik pada tabel berikutnya.
+      if (e instanceof BpsError && (e.jenis === 'kunci' || e.jenis === 'batas')) break;
     }
   }
 
