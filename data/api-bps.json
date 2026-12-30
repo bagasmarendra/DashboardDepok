@@ -1,15 +1,15 @@
 {
  "status": {
   "status": "sebagian",
-  "percobaanTerakhir": "2026-12-30T17:21:27.791Z",
+  "percobaanTerakhir": "2026-12-30T17:27:29.294Z",
   "masalah": [
    {
     "sumber": "3276/33 miskin_persen, miskin_jumlah, garis_kemiskinan",
-    "pesan": "HTTP 429: Request rate limit exceeded. (list/model/data/domain/3276/var/33/th/120)"
+    "pesan": "HTTP 429: Request rate limit exceeded. (list/model/data/domain/3276/var/33/th/116)"
    },
    {
     "sumber": "3276/52 ipm, uhh, hls, rls, pengeluaran",
-    "pesan": "HTTP 429: Request rate limit exceeded. (list/model/data/domain/3276/var/52/th/125)"
+    "pesan": "HTTP 429: Request rate limit exceeded. (list/model/data/domain/3276/var/52/th/126)"
    },
    {
     "sumber": "3276/42 pdrb_adhb, pdrb_adhk",
@@ -404,7 +404,7 @@
     "pesan": "HTTP 429: Request rate limit exceeded. (list/model/var/domain/0000)"
    }
   ],
-  "suksesTerakhir": "2026-12-30T17:21:27.791Z",
+  "suksesTerakhir": "2026-12-30T17:27:29.294Z",
   "pesan": "6 dari 32 tabel berhasil diambil"
  },
  "sumber": {
@@ -412,7 +412,7 @@
    "id": "api-3276-333",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:21:27.791Z",
+   "diakses": "2026-12-30T17:27:29.294Z",
    "judul": "Jumlah Penduduk Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzMzIzI=/tabel.html",
    "diperbarui": "2026-02-27 12:52:14"
@@ -421,7 +421,7 @@
    "id": "api-3276-336",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:21:27.791Z",
+   "diakses": "2026-12-30T17:27:29.294Z",
    "judul": "Kepadatan Penduduk Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzM2IzI=/tabel.html",
    "diperbarui": "2026-02-27 01:02:08"
@@ -430,7 +430,7 @@
    "id": "api-3276-34",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:21:27.791Z",
+   "diakses": "2026-12-30T17:27:29.294Z",
    "judul": "Jumlah Penduduk Menurut Kelompok Umur dan Jenis Kelamin di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzQjMg==/tabel.html",
    "diperbarui": "2026-02-27 01:09:33"
@@ -439,10 +439,64 @@
    "id": "api-3276-33",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:21:27.791Z",
+   "diakses": "2026-12-30T17:27:29.294Z",
    "judul": "Angka Kemiskinan",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzMjMg==/tabel.html",
    "diperbarui": "2023-12-20 04:01:22"
+  },
+  "api-3276-77": {
+   "id": "api-3276-77",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:27:29.294Z",
+   "judul": "Jumlah Rumah Sakit Umum menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/NzcjMg==/tabel.html",
+   "diperbarui": "2026-02-28 02:22:37"
+  },
+  "api-3276-166": {
+   "id": "api-3276-166",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:27:29.294Z",
+   "judul": "Jumlah Rumah Sakit Khusus Menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY2IzI=/tabel.html",
+   "diperbarui": "2026-02-28 02:26:10"
+  },
+  "api-3276-167": {
+   "id": "api-3276-167",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:27:29.294Z",
+   "judul": "Jumlah Puskesmas Menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY3IzI=/tabel.html",
+   "diperbarui": "2026-02-28 02:35:15"
+  },
+  "api-3276-165": {
+   "id": "api-3276-165",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:27:29.294Z",
+   "judul": "Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY1IzI=/tabel.html",
+   "diperbarui": "2026-02-28 02:21:06"
+  },
+  "api-3276-125": {
+   "id": "api-3276-125",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:27:29.294Z",
+   "judul": "Jumlah Sekolah, Sekolah Dasar (SD) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTI1IzI=/tabel.html",
+   "diperbarui": "2025-03-01 12:34:04"
+  },
+  "api-3276-139": {
+   "id": "api-3276-139",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:27:29.294Z",
+   "judul": "Jumlah Murid Sekolah Menengah Pertama (SMP) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTM5IzI=/tabel.html",
+   "diperbarui": "2025-03-01 12:50:47"
   },
   "api-3276-52": {
    "id": "api-3276-52",
@@ -452,60 +506,6 @@
    "judul": "Indeks Pembangunan Manusia (IPM) Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/NTIjMg==/tabel.html",
    "diperbarui": "2026-11-05 14:06:53"
-  },
-  "api-3276-77": {
-   "id": "api-3276-77",
-   "jenis": "api",
-   "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:21:27.791Z",
-   "judul": "Jumlah Rumah Sakit Umum menurut Kecamatan di Kota Depok",
-   "url": "https://depokkota.bps.go.id/id/statistics-table/2/NzcjMg==/tabel.html",
-   "diperbarui": "2026-02-28 02:22:37"
-  },
-  "api-3276-166": {
-   "id": "api-3276-166",
-   "jenis": "api",
-   "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:21:27.791Z",
-   "judul": "Jumlah Rumah Sakit Khusus Menurut Kecamatan di Kota Depok",
-   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY2IzI=/tabel.html",
-   "diperbarui": "2026-02-28 02:26:10"
-  },
-  "api-3276-167": {
-   "id": "api-3276-167",
-   "jenis": "api",
-   "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:21:27.791Z",
-   "judul": "Jumlah Puskesmas Menurut Kecamatan di Kota Depok",
-   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY3IzI=/tabel.html",
-   "diperbarui": "2026-02-28 02:35:15"
-  },
-  "api-3276-165": {
-   "id": "api-3276-165",
-   "jenis": "api",
-   "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:21:27.791Z",
-   "judul": "Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Depok",
-   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY1IzI=/tabel.html",
-   "diperbarui": "2026-02-28 02:21:06"
-  },
-  "api-3276-125": {
-   "id": "api-3276-125",
-   "jenis": "api",
-   "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:21:27.791Z",
-   "judul": "Jumlah Sekolah, Sekolah Dasar (SD) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan",
-   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTI1IzI=/tabel.html",
-   "diperbarui": "2025-03-01 12:34:04"
-  },
-  "api-3276-139": {
-   "id": "api-3276-139",
-   "jenis": "api",
-   "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:21:27.791Z",
-   "judul": "Jumlah Murid Sekolah Menengah Pertama (SMP) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
-   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTM5IzI=/tabel.html",
-   "diperbarui": "2025-03-01 12:50:47"
   }
  },
  "observasi": [
@@ -4742,32 +4742,100 @@
    "p": "Maret 2021"
   },
   {
-   "i": "uhh",
+   "i": "miskin_persen",
    "r": "3276",
-   "y": 2026,
-   "v": 76.62,
-   "s": "api-3276-52"
+   "y": 2020,
+   "v": 2.45,
+   "s": "api-3276-33",
+   "p": "Maret 2020"
   },
   {
-   "i": "hls",
+   "i": "miskin_jumlah",
    "r": "3276",
-   "y": 2026,
-   "v": 14.22,
-   "s": "api-3276-52"
+   "y": 2020,
+   "v": 60.43,
+   "s": "api-3276-33",
+   "p": "Maret 2020"
   },
   {
-   "i": "rls",
+   "i": "garis_kemiskinan",
    "r": "3276",
-   "y": 2026,
-   "v": 12.16,
-   "s": "api-3276-52"
+   "y": 2020,
+   "v": 688194,
+   "s": "api-3276-33",
+   "p": "Maret 2020"
   },
   {
-   "i": "pengeluaran",
+   "i": "miskin_persen",
    "r": "3276",
-   "y": 2026,
-   "v": 17764,
-   "s": "api-3276-52"
+   "y": 2019,
+   "v": 2.07,
+   "s": "api-3276-33",
+   "p": "Maret 2019"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3276",
+   "y": 2019,
+   "v": 49.35,
+   "s": "api-3276-33",
+   "p": "Maret 2019"
+  },
+  {
+   "i": "garis_kemiskinan",
+   "r": "3276",
+   "y": 2019,
+   "v": 644860,
+   "s": "api-3276-33",
+   "p": "Maret 2019"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3276",
+   "y": 2018,
+   "v": 2.14,
+   "s": "api-3276-33",
+   "p": "Maret 2018"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3276",
+   "y": 2018,
+   "v": 49.39,
+   "s": "api-3276-33",
+   "p": "Maret 2018"
+  },
+  {
+   "i": "garis_kemiskinan",
+   "r": "3276",
+   "y": 2018,
+   "v": 615255,
+   "s": "api-3276-33",
+   "p": "Maret 2018"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3276",
+   "y": 2017,
+   "v": 2.34,
+   "s": "api-3276-33",
+   "p": "Maret 2017"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3276",
+   "y": 2017,
+   "v": 52.34,
+   "s": "api-3276-33",
+   "p": "Maret 2017"
+  },
+  {
+   "i": "garis_kemiskinan",
+   "r": "3276",
+   "y": 2017,
+   "v": 556470,
+   "s": "api-3276-33",
+   "p": "Maret 2017"
   },
   {
    "i": "rs_umum",
@@ -5178,6 +5246,34 @@
    "d": {
     "kecamatan": "Cinere"
    }
+  },
+  {
+   "i": "uhh",
+   "r": "3276",
+   "y": 2026,
+   "v": 76.62,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "hls",
+   "r": "3276",
+   "y": 2026,
+   "v": 14.22,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "rls",
+   "r": "3276",
+   "y": 2026,
+   "v": 12.16,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "pengeluaran",
+   "r": "3276",
+   "y": 2026,
+   "v": 17764,
+   "s": "api-3276-52"
   }
  ]
 }
