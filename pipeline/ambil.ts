@@ -39,13 +39,20 @@ export async function ambilSemua(
   // ID periode BPS adalah tahun dikurangi 1900; rentang mengambil semua tahun dalam satu permintaan.
   const RENTANG = `${TAHUN_AWAL - 1900}:${tahunIni - 1900}`;
 
+  let rentangGagal = 0;
   /** Ambil seluruh tahun satu tabel; bila rentang tidak dilayani, ambil per tahun. */
   const ambilTabel = async (domain: string, varId: number): Promise<TabelDinamis[]> => {
-    try {
-      return [await klien.data(domain, varId, RENTANG)];
-    } catch (e) {
-      if (!(e instanceof BpsError) || !['kosong', 'ditolak', 'format'].includes(e.jenis)) throw e;
-    }
+    // Bila BPS dua kali berturut-turut tidak melayani rentang, jangan dicoba lagi pada tabel lain.
+    if (rentangGagal < 2)
+      try {
+        const t = await klien.data(domain, varId, RENTANG);
+        rentangGagal = 0;
+        return [t];
+      } catch (e) {
+        if (!(e instanceof BpsError) || !['kosong', 'ditolak', 'format'].includes(e.jenis)) throw e;
+        rentangGagal++;
+        log(`      rentang ${RENTANG} tidak dilayani (${e.message}), diambil per tahun`);
+      }
     const hasil: TabelDinamis[] = [];
     for (const p of await klien.periode(domain, varId)) {
       if (Number(String(p.th).slice(0, 4)) < TAHUN_AWAL) continue;

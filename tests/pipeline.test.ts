@@ -129,6 +129,20 @@ describe('klien dan pengambilan', () => {
     expect((await klien(f).data('3276', 1, 125).catch((x) => x)).jenis).toBe('kosong');
   });
 
+  it('menunggu lalu mencoba lagi saat batas permintaan (429) tercapai', async () => {
+    let ke = 0;
+    const f = (async () => (++ke === 1 ? new Response('Request rate limit exceeded.', { status: 429 }) : new Response(JSON.stringify({ status: 'OK', data: [{ page: 1, pages: 1 }, [{ var_id: 1, title: 'T' }]] })))) as unknown as typeof fetch;
+    const k = new BpsClient({ apiKey: 'RAHASIA', fetchImpl: f, jedaMs: 0, jedaBatasMs: 0, percobaan: 2 });
+    expect(await k.variabel('3276')).toHaveLength(1);
+    expect((await klien(balas(429, 'Request rate limit exceeded.')).variabel('3276').catch((x) => x)).jenis).toBe('batas');
+  });
+
+  it('memakai baris total kota, bukan total tiap kecamatan', () => {
+    const s = SUMBER_API.find((x) => x.varId === 125)!;
+    const t = tabel({ varId: 125, vervar: [{ val: 1, label: 'Beji' }, { val: 12, label: 'Kota Depok' }], turvar: [{ val: 5, label: 'Negeri' }, { val: 7, label: 'Jumlah' }], datacontent: { '112571250': 40, '1212551250': 200, '1212571250': 420 } });
+    expect(transformasi(t, 125, s.aturan[0]!, ind('sekolah'), '3276', 's').observasi.map((o) => [o.d, o.v])).toEqual([[{ jenjang: 'SD' }, 420]]);
+  });
+
   it('mempertahankan data valid sebelumnya ketika API gagal', async () => {
     const lama = { status: { status: 'berhasil' as const, suksesTerakhir: '2026-01-01', masalah: [] }, sumber: { x: { id: 'x', judul: 'x', url: 'https://bps.go.id', penerbit: 'BPS', jenis: 'api' as const, diakses: '2026-01-01' } }, observasi: [{ i: 'tpt', r: '3276', y: 2025, v: 6.5, s: 'x' }] };
     const { cache } = await ambilSemua(klien(balas(503, 'down')), SUMBER_API, indikator, lama, '2026-02-01');

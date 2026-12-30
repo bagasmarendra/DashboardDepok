@@ -52,8 +52,11 @@ const BANTEN = '3600';
 const PUSAT = '0000';
 
 const kab = (indikator: string, lain: Partial<AturanAmbil> = {}): AturanAmbil => ({ indikator, baris: 'kabkota', ...lain });
+const PROFESI = /^(dokter|perawat|bidan|farmasi|kesehatan|tenaga|ahli)/i;
 const KOTA = /^((kota )?depok|jumlah|total)$/i;
 const jenjang = (indikator: string, j: string, kolomPola = /^(jumlah|total|tidak ada)$/i): AturanAmbil => ({ indikator, baris: 'kota', barisPola: KOTA, kolomPola, tetap: { jenjang: j } });
+const partisipasi = (indikator: string, kolomPola: RegExp): AturanAmbil[] =>
+  ([['SD', /^sd/i], ['SMP', /^smp/i], ['SMA', /^sma/i]] as const).map(([j, barisPola]) => ({ indikator, baris: 'kota', barisPola, kolomPola, tetap: { jenjang: `${j} sederajat` } }));
 const sekolah = (varId: number, judul: RegExp, indikator: string, j: string): SumberApi => ({ domain: DEPOK, varId, judul, aturan: [jenjang(indikator, j)] });
 
 export const SUMBER_API: SumberApi[] = [
@@ -111,12 +114,18 @@ export const SUMBER_API: SumberApi[] = [
   },
   {
     domain: DEPOK, varId: 165, judul: /tenaga kesehatan/i,
-    aturan: [{ indikator: 'nakes', baris: 'kota', wajib: [/^(kota )?depok$/i, /^(jumlah|total)$/i] }],
+    aturan: [{ indikator: 'nakes', baris: 'kota', barisPola: KOTA, kolomPola: PROFESI, dimensi: { profesi: PROFESI } }],
   },
   { domain: DEPOK, varId: 177, judul: /garis kemiskinan, jumlah/i, aturan: [{ indikator: 'garis_kemiskinan', baris: 'kota', wajib: [/garis kemiskinan/i], bulan: 'Maret' }] },
-  { domain: DEPOK, varId: 132, judul: /angka partisipasi murni.*kasar/i, aturan: [] },
-  { domain: DEPOK, varId: 701, judul: /15 tahun ke atas menurut jenis kegiatan/i, aturan: [] },
-  { domain: DEPOK, varId: 211, judul: /inflasi tahun ke tahun/i, aturan: [] },
+  { domain: DEPOK, varId: 132, judul: /angka partisipasi murni.*kasar/i, aturan: [...partisipasi('apm', /murni/i), ...partisipasi('apk', /kasar/i)] },
+  { domain: DEPOK, varId: 701, judul: /15 tahun ke atas menurut jenis kegiatan/i,
+    aturan: [
+      { indikator: 'angkatan_kerja', baris: 'kota', barisPola: /^(i\.\s*)?angkatan kerja$/i, kolomPola: TOTAL },
+      { indikator: 'bekerja', baris: 'kota', barisPola: /^(1\.\s*)?bekerja$/i, kolomPola: TOTAL },
+      { indikator: 'penganggur', baris: 'kota', barisPola: /^(2\.\s*)?pengangguran terbuka$/i, kolomPola: TOTAL },
+    ],
+  },
+  { domain: DEPOK, varId: 211, judul: /inflasi tahun ke tahun/i, aturan: [{ indikator: 'inflasi', baris: 'kota', barisPola: /^umum$/i, kolomPola: /^desember$/i, bulan: 'Desember' }] },
   sekolah(120, /jumlah sekolah.*taman kanak/i, 'sekolah', 'TK'),
   sekolah(121, /jumlah guru.*taman kanak/i, 'guru', 'TK'),
   sekolah(122, /jumlah murid.*taman kanak/i, 'murid', 'TK'),
@@ -143,7 +152,7 @@ export const SUMBER_API: SumberApi[] = [
   { domain: JABAR, varId: 83, judul: /jumlah penduduk miskin/i, aturan: [kab('miskin_jumlah', { skala: KE_RIBU, bulan: 'Maret' })] },
   { domain: JABAR, varId: 48, judul: /laju pertumbuhan pdrb/i, aturan: [kab('lpe')] },
   { domain: JABAR, varId: 101, judul: /pdrb atas dasar harga konstan/i, aturan: [kab('pdrb_adhk', { skala: KE_MILIAR })] },
-  { domain: JABAR, judul: /pdrb atas dasar harga berlaku menurut kabupaten/i, aturan: [kab('pdrb_adhb', { skala: KE_MILIAR })] },
+  { domain: JABAR, varId: 110, judul: /\] pdrb atas dasar harga berlaku menurut kabupaten/i, aturan: [kab('pdrb_adhb', { skala: KE_MILIAR })] },
   { domain: JABAR, varId: 709, judul: /pdrb per kapita atas dasar harga konstan/i, aturan: [kab('pdrb_kapita_adhk')] },
   { domain: JABAR, varId: 123, judul: /indeks pembangunan manusia.*sp2010/i, aturan: [kab('ipm_sp2010')] },
   { domain: JABAR, judul: /indeks pembangunan manusia(?!.*(jenis kelamin|sp2010)).*(lf|long form)/i, aturan: [kab('ipm')] },

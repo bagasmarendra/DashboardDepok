@@ -38,7 +38,7 @@ export interface Sumber {
   diperbarui?: string;
 }
 
-export type Dimensi = 'jk' | 'umur' | 'kecamatan' | 'sektor' | 'jenjang' | 'status';
+export type Dimensi = 'jk' | 'umur' | 'kecamatan' | 'sektor' | 'jenjang' | 'status' | 'profesi';
 
 export interface Observasi {
   /** id indikator */

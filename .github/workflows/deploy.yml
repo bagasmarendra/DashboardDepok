@@ -46,7 +46,7 @@ jobs:
 
       # Data baru disimpan hanya setelah tes dan build berhasil.
       - name: Simpan data terbaru
-        if: github.event_name != 'push' && github.ref == 'refs/heads/main'
+        if: github.event_name != 'push'
         run: |
           git add data
           if git diff --cached --quiet; then
@@ -55,6 +55,7 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m "data: perbarui dari API BPS"
+            git pull --rebase origin "$GITHUB_REF_NAME"
             git push
           fi
 

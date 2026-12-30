@@ -6,7 +6,8 @@ import { GrafikBatang } from '../charts/GrafikBatang.tsx';
 import { useGudang, useTahun } from '../context/DataContext.tsx';
 import { angka } from '../lib/format.ts';
 
-const JENJANG: Record<string, string> = { RA: 'RA (setara TK)', SD: 'SD' };
+const JENJANG: Record<string, string> = { RA: 'RA (setara TK)' };
+const URUTAN = ['TK', 'RA', 'SD', 'SMP', 'SMA', 'SMK'];
 
 export default function Pendidikan() {
   const g = useGudang();
@@ -14,7 +15,7 @@ export default function Pendidikan() {
   const [ukuran, setUkuran] = useState<'murid' | 'sekolah' | 'guru'>('murid');
   const aps = g.rinci('aps', ['umur'], tahun).toSorted((a, b) => parseInt(a.d!.umur!) - parseInt(b.d!.umur!));
   const rls = g.rinci('rls_jk', ['jk'], tahun);
-  const sekolah = g.rinci(ukuran, ['jenjang'], tahun);
+  const sekolah = g.rinci(ukuran, ['jenjang'], tahun).toSorted((a, b) => URUTAN.indexOf(a.d!.jenjang!) - URUTAN.indexOf(b.d!.jenjang!));
   const rasio = (j: string) => {
     const [m, u] = (['murid', 'guru'] as const).map((id) => g.rinci(id, ['jenjang'], tahun).find((o) => o.d!.jenjang === j)?.v);
     return m && u ? m / u : undefined;
@@ -53,9 +54,9 @@ export default function Pendidikan() {
           ))}
         </div>
         <KartuGrafik
-          judul={`${g.indikator(ukuran).nama} menurut jenjang`} deskripsi="Sekolah Dasar di bawah kementerian pendidikan dan Raudatul Athfal di bawah Kementerian Agama." id={ukuran} daftar={sekolah} tahun={tahun}
+          judul={`${g.indikator(ukuran).nama} menurut jenjang`} deskripsi="Sekolah negeri dan swasta di bawah kementerian pendidikan. RA berada di bawah Kementerian Agama." id={ukuran} daftar={sekolah} tahun={tahun}
           insight={sd ? `Di jenjang SD, satu guru rata-rata mengajar sekitar ${angka(sd)} murid.` : undefined}
-          catatan="Jenjang SMP, SMA, SMK, dan madrasah lain belum ditampilkan karena angkanya belum terverifikasi dari tabel BPS."
+          catatan="Madrasah (MI, MTs, MA) tidak termasuk dalam angka SD, SMP, dan SMA."
         >
           <GrafikBatang indikator={g.indikator(ukuran)} data={sekolah.map((o) => ({ nama: JENJANG[o.d!.jenjang!] ?? o.d!.jenjang!, o }))} lebarLabel={112} />
         </KartuGrafik>

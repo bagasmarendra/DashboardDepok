@@ -2,7 +2,7 @@ import { useGudang } from '../context/DataContext.tsx';
 import { angka, periode } from '../lib/format.ts';
 import type { Dimensi, Observasi } from '../types/data.ts';
 
-const NAMA_DIM: Record<Dimensi, string> = { jk: 'Jenis kelamin', umur: 'Kelompok umur', kecamatan: 'Kecamatan', sektor: 'Lapangan usaha', jenjang: 'Jenjang', status: 'Status' };
+const NAMA_DIM: Record<Dimensi, string> = { jk: 'Jenis kelamin', profesi: 'Profesi', umur: 'Kelompok umur', kecamatan: 'Kecamatan', sektor: 'Lapangan usaha', jenjang: 'Jenjang', status: 'Status' };
 
 /** Angka asli dari BPS, tanpa pembulatan tampilan. */
 export function TabelData({ daftar }: { daftar: Observasi[] }) {
