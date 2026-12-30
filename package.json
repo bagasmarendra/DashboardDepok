@@ -1,0 +1,38 @@
+{
+  "name": "depok-data-center",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Depok Data Center: dashboard statistik interaktif Kota Depok berbasis data resmi BPS",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run data:build && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "data:fetch": "node --env-file-if-exists=.env pipeline/fetch.ts",
+    "data:build": "node pipeline/build-dataset.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/plus-jakarta-sans": "^6.0.2",
+    "lucide-react": "^1.97.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

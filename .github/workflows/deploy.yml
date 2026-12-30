@@ -1,0 +1,77 @@
+name: Perbarui data dan deploy
+
+on:
+  push:
+    branches: [main, 'claude/**']
+  schedule:
+    # Setiap Senin pukul 05.17 WIB.
+    - cron: '17 22 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  bangun:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write # menyimpan data BPS terbaru ke repository
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Ambil data terbaru dari API BPS
+        if: github.event_name != 'push'
+        env:
+          BPS_API_KEY: ${{ secrets.BPS_API_KEY }}
+        run: npm run data:fetch
+
+      - name: Tes
+        run: npm test
+
+      - name: Build
+        run: npm run build
+
+      # Data baru disimpan hanya setelah tes dan build berhasil.
+      - name: Simpan data terbaru
+        if: github.event_name != 'push' && github.ref == 'refs/heads/main'
+        run: |
+          git add data
+          if git diff --cached --quiet; then
+            echo "Tidak ada perubahan data."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "data: perbarui dari API BPS"
+            git push
+          fi
+
+      - uses: actions/upload-pages-artifact@v4
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: dist
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: bangun
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

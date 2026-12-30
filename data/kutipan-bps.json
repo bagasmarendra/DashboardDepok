@@ -1,0 +1,947 @@
+{
+ "diakses": "2026-12-30",
+ "sumber": {
+  "jabar-penduduk-2025": {
+   "judul": "Penduduk, Laju Pertumbuhan, Kepadatan, dan Rasio Jenis Kelamin Menurut Kabupaten/Kota di Provinsi Jawa Barat, 2025",
+   "url": "https://jabar.bps.go.id/id/statistics-table/3/V1ZSbFRUY3lTbFpEYTNsVWNGcDZjek53YkhsNFFUMDkjMw==/jumlah-penduduk--laju-pertumbuhan-penduduk--distribusi-persentase-penduduk--kepadatan-penduduk--rasio-jenis-kelamin-penduduk-menurut-kabupaten-kota-di-provinsi-jawa-barat--2025.html?year=2025",
+   "penerbit": "BPS Provinsi Jawa Barat"
+  },
+  "jabar-penduduk-2024": {
+   "judul": "Penduduk, Laju Pertumbuhan, Kepadatan, dan Rasio Jenis Kelamin Menurut Kabupaten/Kota di Provinsi Jawa Barat, 2024",
+   "url": "https://jabar.bps.go.id/en/statistics-table/3/V1ZSbFRUY3lTbFpEYTNsVWNGcDZjek53YkhsNFFUMDkjMw==/penduduk--laju-pertumbuhan-penduduk--distribusi-persentase-penduduk--kepadatan-penduduk--rasio-jenis-kelamin-penduduk-menurut-kabupaten-kota-di-provinsi-jawa-barat--2024.html?year=2024",
+   "penerbit": "BPS Provinsi Jawa Barat"
+  },
+  "bandungkab-penduduk-2022": {
+   "judul": "Jumlah Penduduk Menurut Kabupaten/Kota di Provinsi Jawa Barat (ribu), 2022",
+   "url": "https://bandungkab.bps.go.id/en/statistics-table/1/MTg0IzE=/total-population-by-regency-in-west-java-province--thousand---2022.html",
+   "penerbit": "BPS Kabupaten Bandung"
+  },
+  "bandungkab-penduduk-2023": {
+   "judul": "Jumlah Penduduk Menurut Kabupaten/Kota di Provinsi Jawa Barat (ribu), 2023",
+   "url": "https://bandungkab.bps.go.id/en/statistics-table/1/MTgzIzE=/total-population-by-regency-in-west-java-province--thousand---2023.html",
+   "penerbit": "BPS Kabupaten Bandung"
+  },
+  "bandungkab-penduduk-2024": {
+   "judul": "Jumlah Penduduk Menurut Kabupaten/Kota di Provinsi Jawa Barat (ribu), 2024",
+   "url": "https://bandungkab.bps.go.id/en/statistics-table/1/MTgyIzE=/total-population-by-regency-in-west-java-province--thousand---2024.html",
+   "penerbit": "BPS Kabupaten Bandung"
+  },
+  "depok-umur-jk": {
+   "judul": "Jumlah Penduduk Menurut Kelompok Umur dan Jenis Kelamin di Kota Depok, 2025",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzQjMg==/jumlah-penduduk-menurut-kelompok-umur-dan-jenis-kelamin-di-kota-depok.html",
+   "penerbit": "BPS Kota Depok"
+  },
+  "depok-proyeksi-umur": {
+   "judul": "Proyeksi Penduduk Menurut Kelompok Umur di Kota Depok, 2023",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/NzgjMg==/proyeksi-penduduk-menurut-kelompok-umur--di-kota-depok.html",
+   "penerbit": "BPS Kota Depok",
+   "diperbarui": "2025-03-01"
+  },
+  "depok-kecamatan-2018": {
+   "judul": "Jumlah Penduduk Menurut Kecamatan dan Jenis Kelamin, 2018",
+   "url": "https://depokkota.bps.go.id/en/statistics-table/1/NTYjMQ==/jumlah-penduduk-menurut-kecamatan-dan-jenis-kelamin-jiwa-2018.html",
+   "penerbit": "BPS Kota Depok"
+  },
+  "tangsel-pub-2025": {
+   "judul": "Kota Tangerang Selatan Dalam Angka 2025",
+   "url": "https://tangselkota.bps.go.id/en/publication/2025/02/28/13e0aa740827923d8160f671/kota-tangerang-selatan-dalam-angka-2025.html",
+   "penerbit": "BPS Kota Tangerang Selatan"
+  },
+  "jabar-pdrb-adhb-2025": {
+   "judul": "PDRB Atas Dasar Harga Berlaku Menurut Kabupaten/Kota di Provinsi Jawa Barat (miliar rupiah), 2025",
+   "url": "https://jabar.bps.go.id/en/statistics-table/3/WkdVMWRYVnBkMnBvVEhKSVkyWXhNblZtTjJSbmR6MDkjMw==/produk-domestik-regional-bruto-atas-dasar-harga-berlaku-menurut-kabupaten-kota-di-provinsi-jawa-barat--miliar-rupiah---2022.html",
+   "penerbit": "BPS Provinsi Jawa Barat",
+   "diperbarui": "2026-03-10"
+  },
+  "jabar-pdrb-kapita": {
+   "judul": "PDRB per Kapita Atas Dasar Harga Konstan Menurut Kabupaten/Kota Provinsi Jawa Barat (ribu rupiah), 2025",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/NzA5IzI=/pdrb-per-kapita-atas-dasar-harga-konstan-menurut-kabupaten-kota-ribu-rupiah-.html",
+   "penerbit": "BPS Provinsi Jawa Barat"
+  },
+  "jabar-lpe": {
+   "judul": "Laju Pertumbuhan PDRB Atas Dasar Harga Konstan Menurut Kabupaten/Kota Provinsi Jawa Barat, 2025",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/NDgjMg==/laju-pdrb-atas-",
+   "penerbit": "BPS Provinsi Jawa Barat"
+  },
+  "jabar-brs-ekonomi-2024": {
+   "judul": "Ekonomi Jawa Barat 2024 Tumbuh 4,95 Persen (C-to-C)",
+   "url": "https://jabar.bps.go.id/en/pressrelease/2025/02/05/1185/ekonomi-jawa-barat-2024-tumbuh-4-95-persen--c-to-c-.html",
+   "penerbit": "BPS Provinsi Jawa Barat"
+  },
+  "depok-pdrb-sektor-2023": {
+   "judul": "PDRB Atas Dasar Harga Konstan 2010 Menurut Lapangan Usaha di Kota Depok (miliar rupiah), 2023",
+   "url": "https://depokkota.bps.go.id/en/statistics-table/3/VWtsTFNuRlpabk16TWxKaVNXcE1PRXhKT0RJclFUMDkjMw==/produk-domestik-regional-bruto-atas-dasar-harga-konstan-2010-menurut-lapangan-usaha-di-kota-depok--miliar-rupiah---2023.html?year=2023",
+   "penerbit": "BPS Kota Depok"
+  },
+  "depok-inflasi-des-2025": {
+   "judul": "Desember 2025: Inflasi Year on Year Kota Depok sebesar 2,51 Persen",
+   "url": "https://depokkota.bps.go.id/en/pressrelease/2026/01/05/242/desember-2025-inflasi-year-on-year--y-on-y--kota-depok-sebesar-2-51-persen-.html",
+   "penerbit": "BPS Kota Depok"
+  },
+  "depok-makro": {
+   "judul": "Indikator Makro Terkini Kota Depok (halaman BPS Kota Depok)",
+   "url": "https://depokkota.bps.go.id/en/publication/2024/08/29/3e6de7a407e837462e8b8104/profil-ketenagakerjaan-kota-depok-hasil-sakernas-agustus-2023.html",
+   "penerbit": "BPS Kota Depok"
+  },
+  "depok-kda-2026": {
+   "judul": "Kota Depok Dalam Angka 2026",
+   "url": "https://depokkota.bps.go.id/id/publication/2026/02/27/e6d256a31e64efcfb44c1dea/kota-depok-dalam-angka-2026.html",
+   "penerbit": "BPS Kota Depok"
+  },
+  "jabar-miskin-2025": {
+   "judul": "Jumlah dan Persentase Penduduk Miskin Menurut Kabupaten/Kota di Provinsi Jawa Barat, 2025",
+   "url": "https://jabar.bps.go.id/id/statistics-table/3/UkVkWGJVZFNWakl6VWxKVFQwWjVWeTlSZDNabVFUMDkjMyMzMjAw/jumlah-dan-persentase-penduduk-miskin-menurut-kabupaten-kota-di-provinsi-jawa-barat.html",
+   "penerbit": "BPS Provinsi Jawa Barat"
+  },
+  "jabar-brs-miskin-2024": {
+   "judul": "Persentase Penduduk Miskin Jawa Barat Maret 2024 Turun Menjadi 7,46 Persen",
+   "url": "https://jabar.bps.go.id/id/pressrelease/2024/07/01/1159/persentase-penduduk-miskin-jawa-barat-maret-2024-turun-menjadi-7-46-persen.html",
+   "penerbit": "BPS Provinsi Jawa Barat"
+  },
+  "jabar-miskin-persen-2026": {
+   "judul": "Persentase Penduduk Miskin Menurut Kabupaten/Kota di Jawa Barat, 2026",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/OTE5IzI=/persentase-penduduk-miskin-menurut-kabupaten-kota-di-jawa-barat.html",
+   "penerbit": "BPS Provinsi Jawa Barat"
+  },
+  "jabar-miskin-jumlah-2026": {
+   "judul": "Jumlah Penduduk Miskin Menurut Kabupaten/Kota (ribu jiwa), 2026",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/ODMjMg==/jumlah-penduduk-miskin.html",
+   "penerbit": "BPS Provinsi Jawa Barat"
+  },
+  "bps-miskin-kab-2026": {
+   "judul": "Persentase Penduduk Miskin (P0) Menurut Kabupaten/Kota, 2026",
+   "url": "https://www.bps.go.id/id/statistics-table/2/NjIxIzI=/persentase-penduduk-miskin-p0-menurut-kabupaten-kota.html",
+   "penerbit": "BPS Republik Indonesia"
+  },
+  "bps-miskin-jumlah-2025": {
+   "judul": "Jumlah Penduduk Miskin (ribu jiwa) Menurut Kabupaten/Kota, 2025",
+   "url": "https://www.bps.go.id/en/statistics-table/2/NjE5IzI=/jumlah-penduduk-miskin--ribu-jiwa--menurut-kabupaten-kota-.html",
+   "penerbit": "BPS Republik Indonesia"
+  },
+  "banten-miskin-jumlah-2026": {
+   "judul": "Jumlah Penduduk Miskin Menurut Kabupaten/Kota di Provinsi Banten (ribu jiwa), 2026",
+   "url": "https://banten.bps.go.id/id/statistics-table/2/MTQ1IzI=/jumlah-penduduk-miskin-menurut-kabupaten-kota-di-provinsi-banten.html",
+   "penerbit": "BPS Provinsi Banten",
+   "diperbarui": "2026-10-14"
+  },
+  "depok-ipm": {
+   "judul": "Indeks Pembangunan Manusia (IPM) Kota Depok, 2024",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/NTIjMg==/indeks-pembangunan-manusia-ipm-kota-depok.html",
+   "penerbit": "BPS Kota Depok"
+  },
+  "bandungkab-ipm-2023": {
+   "judul": "Indeks Pembangunan Manusia Menurut Kabupaten/Kota di Provinsi Jawa Barat, 2023",
+   "url": "https://bandungkab.bps.go.id/en/statistics-table/1/MjUxIzE=/indeks-pembangunan-manusia-menurut-kabupaten-kota-di-provinsi-jawa-barat-2023.html",
+   "penerbit": "BPS Kabupaten Bandung"
+  },
+  "jabar-ipm-2023": {
+   "judul": "Indeks Pembangunan Manusia Provinsi Jawa Barat 2023",
+   "url": "https://jabar.bps.go.id/en/publication/2024/06/14/a2e7a86a8939c40c9d932c73/indeks-pembangunan-manusia-provinsi-jawa-barat-2023.html",
+   "penerbit": "BPS Provinsi Jawa Barat"
+  },
+  "jabar-brs-ipm-2025": {
+   "judul": "IPM Jawa Barat Tahun 2025 Mencapai 75,90",
+   "url": "https://jabar.bps.go.id/en/pressrelease/2025/11/05/1248/indeks-pembangunan-manusia--ipm--jawa-barat-tahun-2025-mencapai-75-90--meningkat-0-98-poin-atau-1-31-persen-dibandingkan-tahun-sebelumnya-yang-sebesar-74-92-.html",
+   "penerbit": "BPS Provinsi Jawa Barat"
+  },
+  "jabar-brs-ipm-2024": {
+   "judul": "IPM Jawa Barat Tahun 2024 adalah sebesar 74,92",
+   "url": "https://jabar.bps.go.id/en/pressrelease/2024/12/02/1163/indeks-pembangunan-manusia--ipm--jawa-barat-tahun-2024-adalah-sebesar-74-92.html",
+   "penerbit": "BPS Provinsi Jawa Barat"
+  },
+  "bogor-ipm-2025": {
+   "judul": "Indeks Pembangunan Manusia (IPM) Kota Bogor Tahun 2025",
+   "url": "https://bogorkota.bps.go.id/id/news/2025/11/11/539/indeks-pembangunan-manusia-ipm-kota-bogor-tahun-2025.html",
+   "penerbit": "BPS Kota Bogor"
+  },
+  "jabar-ipm-sp2010": {
+   "judul": "IPM Menurut Kabupaten/Kota (Umur Harapan Hidup Hasil SP2010), 2024",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/MTIzIzI=/indeks-pembangunan-manusia-ipm-menurut-kabupaten-kota-umur-harapan-hidup-uhh-hasil-sp2010-.html",
+   "penerbit": "BPS Provinsi Jawa Barat"
+  },
+  "jabar-uhh-2025": {
+   "judul": "Umur Harapan Hidup saat Lahir Hasil Long Form SP2020, 2025",
+   "url": "https://jabar.bps.go.id/en/statistics-table/2/ODc1IzI=/umur-harapan-hidup-saat-lahir-uhh-hasil-long-form-sp2020.html",
+   "penerbit": "BPS Provinsi Jawa Barat"
+  },
+  "jabar-rls-jk-2025": {
+   "judul": "[Komponen IPG] Rata-rata Lama Sekolah (tahun), 2025",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/MTg5IzI=/komponen-ipg-rata-rata-lama-sekolah-tahun.html",
+   "penerbit": "BPS Provinsi Jawa Barat",
+   "diperbarui": "2026-03-13"
+  },
+  "jabar-aps-2025": {
+   "judul": "Angka Partisipasi Sekolah (APS) Menurut Kabupaten/Kota, 2025",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/OTUyIzI=/angka-partispasi-sekolah--aps--menurut-kabupaten-kota.html",
+   "penerbit": "BPS Provinsi Jawa Barat",
+   "diperbarui": "2025-11-06"
+  },
+  "depok-sd-2023": {
+   "judul": "Jumlah Sekolah, Guru, dan Murid Sekolah Dasar (SD) Menurut Kecamatan di Kota Depok, 2023/2024",
+   "url": "https://depokkota.bps.go.id/en/statistics-table/3/VWtKTmFFbDZaSFJWWVhOYU16WmhaRzlCYlM5Wlp6MDkjMw==/jumlah-sekolah--guru--dan-murid-sekolah-dasar--sd--di-bawah-kementerian-pendidikan--kebudayaan--riset--dan-teknologi-menurut-kecamatan-di-kota-depok--2023.html?year=2023",
+   "penerbit": "BPS Kota Depok"
+  },
+  "depok-ra-2023": {
+   "judul": "Jumlah Sekolah, Guru, dan Murid Raudatul Athfal (RA) Menurut Kecamatan di Kota Depok, 2023/2024",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/3/U21OeFduRnplbWN2Y1VrdmRuZFViVEpHYzJSUWR6MDkjMw==/jumlah-sekolah--guru--dan-murid-raudatul-athfal--ra--di-bawah-kementerian-agama-menurut-kecamatan-di-kota-depok--2023.html?year=2023",
+   "penerbit": "BPS Kota Depok"
+  },
+  "depok-rs-khusus-2025": {
+   "judul": "Jumlah Rumah Sakit Khusus Menurut Kecamatan di Kota Depok, 2025",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY2IzI=/jumlah-rumah-sakit-khusus-menurut-kecamatan-di-kota-depok.html",
+   "penerbit": "BPS Kota Depok",
+   "diperbarui": "2026-02-28"
+  },
+  "jabar-tpt-2023": {
+   "judul": "Tingkat Pengangguran Terbuka Menurut Kabupaten/Kota di Provinsi Jawa Barat (Agustus), 2023",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/ODM3IzI=/tingkat-pengangguran-terbuka-menurut-kabupaten-kota-di-provinsi-jawa-barat-agustus-persen.html",
+   "penerbit": "BPS Provinsi Jawa Barat"
+  },
+  "jabar-brs-tpt-2023": {
+   "judul": "TPT Jawa Barat Agustus 2023 sebesar 7,44 Persen",
+   "url": "https://jabar.bps.go.id/en/pressrelease/2023/11/06/1095/tingkat-pengangguran-terbuka--tpt--di-jawa-barat-pada-bulan-agustus-2023-sebesar-7-44-persen.html",
+   "penerbit": "BPS Provinsi Jawa Barat"
+  },
+  "sumedang-tpt-2024": {
+   "judul": "Tingkat Pengangguran Terbuka Menurut Kabupaten/Kota (%), 2024",
+   "url": "https://sumedangkab.bps.go.id/id/statistics-table/1/NzIyIzE=/tingkat-pengangguran-terbuka-menurut-kabupaten-kota-----tahun-2024-.html",
+   "penerbit": "BPS Kabupaten Sumedang"
+  },
+  "jabar-tpt-2025": {
+   "judul": "Unemployment Rate by Regency/Municipality, 2025",
+   "url": "https://jabar.bps.go.id/en/statistics-table/2/NzMjMg==/tingkat-pengangguran-terbuka-%20kabupaten-kota.html",
+   "penerbit": "BPS Provinsi Jawa Barat"
+  },
+  "jabar-brs-tpt-2025": {
+   "judul": "TPT Agustus 2025 di Jawa Barat sebesar 6,77 Persen",
+   "url": "https://jabar.bps.go.id/en/pressrelease/2025/11/05/1242/tingkat-pengangguran-terbuka--tpt--agustus-2025-di-jawa-barat-sebesar-6-77-persen.html",
+   "penerbit": "BPS Provinsi Jawa Barat"
+  },
+  "jabar-tpt-2026": {
+   "judul": "Tingkat Pengangguran Terbuka Kabupaten/Kota (persen), 2026",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/NzMjMg==/tingkat-pengangguran-terbuka-kabupaten-kota.html",
+   "penerbit": "BPS Provinsi Jawa Barat"
+  },
+  "jabar-tpak-2026": {
+   "judul": "Tingkat Partisipasi Angkatan Kerja Menurut Kabupaten/Kota, 2026",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/ODkjMg==/tingkat-partisipasi-angkatan-kerja-menurut-kabupaten-kota.html",
+   "penerbit": "BPS Provinsi Jawa Barat"
+  },
+  "depok-pemuda-2024": {
+   "judul": "Profil Pemuda Kota Depok 2024",
+   "url": "https://depokkota.bps.go.id/en/publication/2025/05/28/459a76c7411c9912e755bad9/profil-pemuda-kota-depok-2024.html",
+   "penerbit": "BPS Kota Depok"
+  }
+ },
+ "data": [
+  {
+   "i": "penduduk",
+   "s": "bandungkab-penduduk-2022",
+   "y": 2022,
+   "v": {
+    "3276": 2113620,
+    "3271": 1060940,
+    "3273": 2484150,
+    "3275": 2598070,
+    "3200": 49306780
+   }
+  },
+  {
+   "i": "penduduk",
+   "s": "bandungkab-penduduk-2023",
+   "y": 2023,
+   "v": {
+    "3276": 2145400,
+    "3271": 1070720,
+    "3273": 2506600,
+    "3275": 2627210
+   }
+  },
+  {
+   "i": "penduduk",
+   "s": "bandungkab-penduduk-2024",
+   "y": 2024,
+   "v": {
+    "3276": 2163640,
+    "3271": 1078350,
+    "3273": 2528160,
+    "3275": 2644060
+   }
+  },
+  {
+   "i": "penduduk",
+   "s": "tangsel-pub-2025",
+   "y": 2024,
+   "v": {
+    "3674": 1399496
+   }
+  },
+  {
+   "i": "penduduk",
+   "s": "depok-umur-jk",
+   "y": 2025,
+   "v": {
+    "3276": 2167961
+   },
+   "putus": true,
+   "n": "Angka 2025 dikutip dari tabel BPS yang berbeda dari 2022–2024. Kenaikannya terlihat jauh lebih kecil daripada laju resmi 1,12%, sehingga mungkin memakai dasar proyeksi yang tidak sama."
+  },
+  {
+   "i": "penduduk",
+   "s": "jabar-penduduk-2025",
+   "y": 2025,
+   "v": {
+    "3271": 1083800,
+    "3273": 2548800,
+    "3275": 2648300,
+    "3200": 50759000
+   },
+   "putus": true,
+   "n": "Angka 2025 dikutip dari tabel BPS yang berbeda dari 2022–2024. Kenaikannya terlihat jauh lebih kecil daripada laju resmi 1,12%, sehingga mungkin memakai dasar proyeksi yang tidak sama."
+  },
+  {
+   "i": "penduduk_jk",
+   "s": "depok-umur-jk",
+   "y": 2025,
+   "dim": "jk",
+   "v": {
+    "Laki-laki": 1089830,
+    "Perempuan": 1078131
+   }
+  },
+  {
+   "i": "laju_penduduk",
+   "s": "jabar-penduduk-2024",
+   "y": 2024,
+   "v": {
+    "3276": 1.37
+   }
+  },
+  {
+   "i": "laju_penduduk",
+   "s": "jabar-penduduk-2025",
+   "y": 2025,
+   "v": {
+    "3276": 1.12,
+    "3271": 0.81,
+    "3273": 0.89,
+    "3275": 0.85,
+    "3200": 1.06
+   }
+  },
+  {
+   "i": "kepadatan",
+   "s": "jabar-penduduk-2025",
+   "y": 2025,
+   "v": {
+    "3276": 10845,
+    "3271": 9731,
+    "3273": 15300,
+    "3275": 12431,
+    "3200": 1370
+   }
+  },
+  {
+   "i": "rasio_jk",
+   "s": "jabar-penduduk-2025",
+   "y": 2025,
+   "v": {
+    "3276": 101.1,
+    "3271": 102.4,
+    "3273": 100.6,
+    "3275": 100.7,
+    "3200": 102.4
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "s": "depok-proyeksi-umur",
+   "y": 2023,
+   "dim": "umur|jk",
+   "v": {
+    "0–4|Laki-laki": 86500,
+    "0–4|Perempuan": 82540,
+    "5–9|Laki-laki": 83970,
+    "5–9|Perempuan": 80410,
+    "10–14|Laki-laki": 86590,
+    "10–14|Perempuan": 82320,
+    "15–19|Laki-laki": 89560,
+    "15–19|Perempuan": 83690,
+    "20–24|Laki-laki": 83100,
+    "20–24|Perempuan": 79830,
+    "25–29|Laki-laki": 82430,
+    "25–29|Perempuan": 81620,
+    "30–34|Laki-laki": 86290,
+    "30–34|Perempuan": 88170,
+    "35–39|Laki-laki": 87890,
+    "35–39|Perempuan": 89300,
+    "40–44|Laki-laki": 87510,
+    "40–44|Perempuan": 86060,
+    "45–49|Laki-laki": 83020,
+    "45–49|Perempuan": 80200,
+    "50–54|Laki-laki": 70570,
+    "50–54|Perempuan": 68670,
+    "55–59|Laki-laki": 56630,
+    "55–59|Perempuan": 56360,
+    "60–64|Laki-laki": 40940,
+    "60–64|Perempuan": 42460,
+    "65–69|Laki-laki": 27530,
+    "65–69|Perempuan": 29740,
+    "70–74|Laki-laki": 16630,
+    "70–74|Perempuan": 18750,
+    "75+|Laki-laki": 11400,
+    "75+|Perempuan": 14750
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "s": "depok-kecamatan-2018",
+   "y": 2018,
+   "dim": "kecamatan",
+   "v": {
+    "Sawangan": 165631,
+    "Bojongsari": 133682,
+    "Pancoran Mas": 282167,
+    "Cipayung": 171457,
+    "Sukmajaya": 311379,
+    "Cilodong": 167565,
+    "Cimanggis": 324343,
+    "Tapos": 289809,
+    "Beji": 222372,
+    "Limo": 117890,
+    "Cinere": 144038
+   },
+   "n": "Data 2018 memakai proyeksi lama (dasar Sensus 2010) dengan total 2,33 juta jiwa, lebih tinggi daripada hasil Sensus 2020. Gunakan untuk melihat perbandingan antarkecamatan, bukan untuk dibandingkan dengan jumlah penduduk terbaru."
+  },
+  {
+   "i": "pdrb_adhb",
+   "s": "jabar-pdrb-adhb-2025",
+   "y": 2025,
+   "n": "Angka sangat sementara (bertanda ** di tabel BPS).",
+   "v": {
+    "3276": 101213.64,
+    "3271": 65786.05,
+    "3273": 403970.71,
+    "3275": 139070.61
+   }
+  },
+  {
+   "i": "pdrb_adhk",
+   "s": "depok-pdrb-sektor-2023",
+   "y": 2023,
+   "v": {
+    "3276": 55221.82
+   }
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "s": "jabar-pdrb-kapita",
+   "y": 2025,
+   "v": {
+    "3276": 28342
+   }
+  },
+  {
+   "i": "lpe",
+   "s": "depok-makro",
+   "y": 2024,
+   "n": "Halaman BPS tidak menuliskan tahunnya. Tahun 2024 disimpulkan karena angka ini tampil bersama TPT 6,27% dan IPM 83,05 yang tercatat sebagai data 2024, dan cocok dengan perhitungan PDRB 2023 ke 2025.",
+   "v": {
+    "3276": 5.47
+   }
+  },
+  {
+   "i": "lpe",
+   "s": "jabar-lpe",
+   "y": 2025,
+   "v": {
+    "3276": 5.5,
+    "3271": 5.45,
+    "3275": 5.39,
+    "3273": 5.29,
+    "3200": 5.32
+   }
+  },
+  {
+   "i": "lpe",
+   "s": "jabar-brs-ekonomi-2024",
+   "y": 2024,
+   "v": {
+    "3200": 4.95
+   }
+  },
+  {
+   "i": "lpe",
+   "s": "jabar-brs-ekonomi-2024",
+   "y": 2023,
+   "v": {
+    "3200": 5.0
+   }
+  },
+  {
+   "i": "pdrb_sektor",
+   "s": "depok-pdrb-sektor-2023",
+   "y": 2023,
+   "dim": "sektor",
+   "v": {
+    "Industri pengolahan": 15787.53,
+    "Konstruksi": 12029.27,
+    "Perdagangan dan reparasi kendaraan": 11327.43,
+    "Jasa lainnya": 2350.78,
+    "Informasi dan komunikasi": 2173.49,
+    "Jasa keuangan dan asuransi": 2156.37,
+    "Transportasi dan pergudangan": 1975.93,
+    "Akomodasi dan makan minum": 1965.19,
+    "Jasa pendidikan": 1629.27,
+    "Real estat": 1143.41,
+    "Administrasi pemerintahan": 1112.66,
+    "Jasa kesehatan dan kegiatan sosial": 655.08,
+    "Pertanian, kehutanan, dan perikanan": 593.03,
+    "Listrik dan gas": 155.55,
+    "Jasa perusahaan": 118.01,
+    "Air, sampah, dan limbah": 48.83
+   }
+  },
+  {
+   "i": "inflasi",
+   "s": "depok-inflasi-des-2025",
+   "y": 2025,
+   "p": "Desember 2025",
+   "v": {
+    "3276": 2.51
+   }
+  },
+  {
+   "i": "miskin_persen",
+   "s": "depok-makro",
+   "y": 2024,
+   "p": "Maret 2024",
+   "n": "Halaman BPS tidak menuliskan tahunnya. Tahun 2024 disimpulkan karena angka ini tampil bersama TPT 6,27% dan IPM 83,05 yang tercatat sebagai data 2024.",
+   "v": {
+    "3276": 2.34
+   }
+  },
+  {
+   "i": "miskin_persen",
+   "s": "jabar-brs-miskin-2024",
+   "y": 2024,
+   "p": "Maret 2024",
+   "v": {
+    "3200": 7.46
+   }
+  },
+  {
+   "i": "miskin_persen",
+   "s": "jabar-miskin-2025",
+   "y": 2025,
+   "p": "Maret 2025",
+   "v": {
+    "3276": 2.31,
+    "3271": 5.89,
+    "3273": 3.78,
+    "3275": 3.96,
+    "3200": 7.02
+   }
+  },
+  {
+   "i": "miskin_persen",
+   "s": "jabar-miskin-persen-2026",
+   "y": 2026,
+   "p": "Maret 2026",
+   "v": {
+    "3276": 2.01,
+    "3271": 5.41,
+    "3273": 3.67,
+    "3275": 3.77
+   }
+  },
+  {
+   "i": "miskin_persen",
+   "s": "bps-miskin-kab-2026",
+   "y": 2026,
+   "p": "Maret 2026",
+   "v": {
+    "3674": 2.26
+   }
+  },
+  {
+   "i": "miskin_jumlah",
+   "s": "jabar-miskin-2025",
+   "y": 2025,
+   "p": "Maret 2025",
+   "v": {
+    "3276": 63.45,
+    "3271": 67.16,
+    "3273": 99.12,
+    "3275": 129.54
+   }
+  },
+  {
+   "i": "miskin_jumlah",
+   "s": "bps-miskin-jumlah-2025",
+   "y": 2025,
+   "p": "Maret 2025",
+   "v": {
+    "3674": 44.61
+   }
+  },
+  {
+   "i": "miskin_jumlah",
+   "s": "jabar-miskin-jumlah-2026",
+   "y": 2026,
+   "p": "Maret 2026",
+   "v": {
+    "3276": 56.7,
+    "3271": 62.2,
+    "3273": 96.4,
+    "3275": 125.4
+   }
+  },
+  {
+   "i": "miskin_jumlah",
+   "s": "banten-miskin-jumlah-2026",
+   "y": 2026,
+   "p": "Maret 2026",
+   "v": {
+    "3674": 42.92
+   }
+  },
+  {
+   "i": "garis_kemiskinan",
+   "s": "jabar-miskin-2025",
+   "y": 2025,
+   "p": "Maret 2025",
+   "v": {
+    "3276": 884633,
+    "3271": 730079,
+    "3273": 644417,
+    "3275": 864601
+   }
+  },
+  {
+   "i": "ipm",
+   "s": "bandungkab-ipm-2023",
+   "y": 2023,
+   "v": {
+    "3276": 82.53,
+    "3273": 83.29,
+    "3275": 83.06,
+    "3271": 78.36
+   }
+  },
+  {
+   "i": "ipm",
+   "s": "jabar-ipm-2023",
+   "y": 2023,
+   "v": {
+    "3200": 74.24
+   }
+  },
+  {
+   "i": "ipm",
+   "s": "depok-ipm",
+   "y": 2024,
+   "v": {
+    "3276": 83.05
+   }
+  },
+  {
+   "i": "ipm",
+   "s": "jabar-brs-ipm-2024",
+   "y": 2024,
+   "v": {
+    "3200": 74.92
+   }
+  },
+  {
+   "i": "ipm",
+   "s": "depok-kda-2026",
+   "y": 2025,
+   "v": {
+    "3276": 84.04
+   }
+  },
+  {
+   "i": "ipm",
+   "s": "jabar-brs-ipm-2025",
+   "y": 2025,
+   "v": {
+    "3200": 75.9
+   }
+  },
+  {
+   "i": "ipm",
+   "s": "bogor-ipm-2025",
+   "y": 2025,
+   "v": {
+    "3271": 79.75
+   }
+  },
+  {
+   "i": "ipm_sp2010",
+   "s": "jabar-ipm-sp2010",
+   "y": 2024,
+   "v": {
+    "3276": 82.91,
+    "3275": 83.54,
+    "3273": 83.52,
+    "3271": 78.52,
+    "3200": 74.43
+   }
+  },
+  {
+   "i": "uhh",
+   "s": "depok-ipm",
+   "y": 2024,
+   "v": {
+    "3276": 75.82
+   }
+  },
+  {
+   "i": "uhh",
+   "s": "jabar-uhh-2025",
+   "y": 2025,
+   "v": {
+    "3276": 76.3,
+    "3273": 76.3,
+    "3275": 76.61,
+    "3271": 76.25,
+    "3200": 75.53
+   }
+  },
+  {
+   "i": "rls",
+   "s": "depok-ipm",
+   "y": 2024,
+   "v": {
+    "3276": 11.59
+   }
+  },
+  {
+   "i": "hls",
+   "s": "depok-ipm",
+   "y": 2024,
+   "v": {
+    "3276": 14.11
+   }
+  },
+  {
+   "i": "hls",
+   "s": "jabar-brs-ipm-2024",
+   "y": 2024,
+   "v": {
+    "3200": 12.8
+   }
+  },
+  {
+   "i": "pengeluaran",
+   "s": "depok-ipm",
+   "y": 2024,
+   "v": {
+    "3276": 16640
+   }
+  },
+  {
+   "i": "rls_jk",
+   "s": "jabar-rls-jk-2025",
+   "y": 2025,
+   "dim": "jk",
+   "v": {
+    "Laki-laki": 12.2,
+    "Perempuan": 11.47
+   }
+  },
+  {
+   "i": "aps",
+   "s": "jabar-aps-2025",
+   "y": 2025,
+   "dim": "umur",
+   "v": {
+    "7–12 tahun": 99.11,
+    "13–15 tahun": 98.51,
+    "16–18 tahun": 84.72,
+    "19–23 tahun": 39.34
+   }
+  },
+  {
+   "i": "sekolah",
+   "s": "depok-sd-2023",
+   "y": 2023,
+   "p": "2023/2024",
+   "dim": "jenjang",
+   "v": {
+    "SD": 422
+   }
+  },
+  {
+   "i": "sekolah",
+   "s": "depok-ra-2023",
+   "y": 2023,
+   "p": "2023/2024",
+   "dim": "jenjang",
+   "v": {
+    "RA": 211
+   }
+  },
+  {
+   "i": "guru",
+   "s": "depok-sd-2023",
+   "y": 2023,
+   "p": "2023/2024",
+   "dim": "jenjang",
+   "v": {
+    "SD": 8081
+   }
+  },
+  {
+   "i": "guru",
+   "s": "depok-ra-2023",
+   "y": 2023,
+   "p": "2023/2024",
+   "dim": "jenjang",
+   "v": {
+    "RA": 1003
+   }
+  },
+  {
+   "i": "murid",
+   "s": "depok-sd-2023",
+   "y": 2023,
+   "p": "2023/2024",
+   "dim": "jenjang",
+   "v": {
+    "SD": 159398
+   }
+  },
+  {
+   "i": "murid",
+   "s": "depok-ra-2023",
+   "y": 2023,
+   "p": "2023/2024",
+   "dim": "jenjang",
+   "v": {
+    "RA": 8320
+   }
+  },
+  {
+   "i": "rs_khusus",
+   "s": "depok-rs-khusus-2025",
+   "y": 2025,
+   "v": {
+    "3276": 4
+   }
+  },
+  {
+   "i": "rs_khusus",
+   "s": "depok-rs-khusus-2025",
+   "y": 2025,
+   "dim": "kecamatan",
+   "v": {
+    "Cimanggis": 2,
+    "Pancoran Mas": 1,
+    "Cinere": 1,
+    "Sawangan": 0,
+    "Bojongsari": 0,
+    "Cipayung": 0,
+    "Sukmajaya": 0,
+    "Cilodong": 0,
+    "Tapos": 0,
+    "Beji": 0,
+    "Limo": 0
+   }
+  },
+  {
+   "i": "tpt",
+   "s": "jabar-tpt-2023",
+   "y": 2023,
+   "p": "Agustus 2023",
+   "v": {
+    "3276": 6.97
+   }
+  },
+  {
+   "i": "tpt",
+   "s": "jabar-brs-tpt-2023",
+   "y": 2023,
+   "p": "Agustus 2023",
+   "v": {
+    "3200": 7.44
+   }
+  },
+  {
+   "i": "tpt",
+   "s": "sumedang-tpt-2024",
+   "y": 2024,
+   "p": "Agustus 2024",
+   "v": {
+    "3276": 6.27,
+    "3271": 8.13,
+    "3273": 7.4,
+    "3275": 7.82,
+    "3200": 6.75
+   }
+  },
+  {
+   "i": "tpt",
+   "s": "jabar-tpt-2025",
+   "y": 2025,
+   "p": "Agustus 2025",
+   "v": {
+    "3276": 6.52,
+    "3271": 7.95,
+    "3273": 7.22,
+    "3275": 7.33
+   }
+  },
+  {
+   "i": "tpt",
+   "s": "jabar-brs-tpt-2025",
+   "y": 2025,
+   "p": "Agustus 2025",
+   "v": {
+    "3200": 6.77
+   }
+  },
+  {
+   "i": "tpt",
+   "s": "jabar-tpt-2026",
+   "y": 2026,
+   "p": "Agustus 2026",
+   "v": {
+    "3276": 6.48,
+    "3271": 7.9,
+    "3273": 7.16,
+    "3275": 7.12,
+    "3200": 6.67
+   }
+  },
+  {
+   "i": "tpak",
+   "s": "depok-kda-2026",
+   "y": 2025,
+   "p": "Agustus 2025",
+   "v": {
+    "3276": 62.0
+   }
+  },
+  {
+   "i": "tpak",
+   "s": "jabar-tpak-2026",
+   "y": 2026,
+   "p": "Agustus 2026",
+   "v": {
+    "3276": 63.34,
+    "3200": 66.78
+   }
+  },
+  {
+   "i": "tpt_pemuda",
+   "s": "depok-pemuda-2024",
+   "y": 2024,
+   "p": "Agustus 2024",
+   "v": {
+    "3276": 14.18
+   }
+  }
+ ]
+}

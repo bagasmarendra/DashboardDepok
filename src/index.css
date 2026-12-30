@@ -1,0 +1,49 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans Variable', system-ui, sans-serif;
+  --color-navy-950: #071a33;
+  --color-navy-900: #0a2342;
+  --color-navy-800: #10305a;
+  --color-navy-700: #17427a;
+  --color-biru: #1f6fd1;
+  --color-biru-tua: #1757ac;
+  --color-langit: #8cc8f5;
+  --color-langit-50: #edf5fd;
+  --color-langit-100: #dcebfa;
+  --color-latar: #f3f7fb;
+  --color-garis: #d9e5f1;
+  --color-tinta: #12263f;
+  --color-redup: #52647a;
+  --color-belimbing: #f5b91e;
+  --color-baik: #0b6e36;
+  --color-buruk: #a8321f;
+}
+
+@layer base {
+  html { color-scheme: light; scroll-padding-top: 5rem; }
+  body { @apply bg-latar text-tinta font-sans antialiased; }
+  button, select, summary, [role='button'] { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--color-biru); outline-offset: 2px; border-radius: 4px; }
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  dialog::backdrop { background: rgb(7 26 51 / 0.55); }
+}
+
+@layer components {
+  .kartu { @apply rounded-2xl border border-garis bg-white; }
+  .tombol { @apply inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-[13px] font-semibold text-biru-tua transition-colors hover:bg-langit-50; }
+}
+
+/* Sorotan fokus bawaan Recharts mengganggu saat diklik. */
+.recharts-wrapper :focus:not(:focus-visible) { outline: none; }
+
+@keyframes masuk { from { opacity: 0; transform: translateY(6px); } }
+@media (prefers-reduced-motion: no-preference) {
+  .masuk { animation: masuk 260ms ease-out; }
+}
+@media print {
+  .tanpa-cetak { display: none !important; }
+  .kartu { break-inside: avoid; }
+}
