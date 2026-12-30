@@ -1,418 +1,62 @@
 {
  "status": {
   "status": "sebagian",
-  "percobaanTerakhir": "2026-12-30T17:27:29.294Z",
+  "percobaanTerakhir": "2026-12-30T17:57:20.561Z",
   "masalah": [
    {
-    "sumber": "3276/33 miskin_persen, miskin_jumlah, garis_kemiskinan",
-    "pesan": "HTTP 429: Request rate limit exceeded. (list/model/data/domain/3276/var/33/th/116)"
-   },
-   {
-    "sumber": "3276/52 ipm, uhh, hls, rls, pengeluaran",
-    "pesan": "HTTP 429: Request rate limit exceeded. (list/model/data/domain/3276/var/52/th/126)"
-   },
-   {
-    "sumber": "3276/42 pdrb_adhb, pdrb_adhk",
-    "pesan": "Ada 15 tabel yang mirip, tentukan varId secara manual (45: Laju Indeks harga Implisit PDRB Menurut Lapangan Usaha; 59: Laju Indeks Implisit PDRB Kota Depok Menurut Lapangan Usaha; 83: PDRB Triwulanan Menurut Lapangan Usaha; 88: Distribusi PDRB Triwulanan Menurut Lapangan Usaha; 89: Laju Pertumbuhan (q-to-q) PDRB Triwulanan Menurut Lapangan Usaha)"
-   },
-   {
-    "sumber": "3276/165 nakes",
-    "pesan": "Tabel terbaca, tetapi tidak ada baris yang cocok dengan aturan di pipeline/sources.ts (baris: Sawangan, Bojongsari, Pancoran Mas, Cipayung, Sukmajaya, Cilodong; turunan: Dokter, Dokter Spesialis, Dokter Gigi, Dokter Gigi Spesialis, Perawat, Bidan; periode: Tahun)"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Sawangan / Jumlah / Tahun\" dan \"Bojongsari / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Bojongsari / Jumlah / Tahun\" dan \"Pancoran Mas / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Pancoran Mas / Jumlah / Tahun\" dan \"Cipayung / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Cipayung / Jumlah / Tahun\" dan \"Sukmajaya / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Sukmajaya / Jumlah / Tahun\" dan \"Cilodong / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Cilodong / Jumlah / Tahun\" dan \"Cimanggis / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Cimanggis / Jumlah / Tahun\" dan \"Tapos / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Tapos / Jumlah / Tahun\" dan \"Beji / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Beji / Jumlah / Tahun\" dan \"Limo / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Limo / Jumlah / Tahun\" dan \"Cinere / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Cinere / Jumlah / Tahun\" dan \"Kota Depok / Negeri / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Kota Depok / Negeri / Tahun\" dan \"Kota Depok / Swasta / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Kota Depok / Swasta / Tahun\" dan \"Kota Depok / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Sawangan / Jumlah / Tahun\" dan \"Bojongsari / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Bojongsari / Jumlah / Tahun\" dan \"Pancoran Mas / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Pancoran Mas / Jumlah / Tahun\" dan \"Cipayung / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Cipayung / Jumlah / Tahun\" dan \"Sukmajaya / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Sukmajaya / Jumlah / Tahun\" dan \"Cilodong / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Cilodong / Jumlah / Tahun\" dan \"Cimanggis / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Cimanggis / Jumlah / Tahun\" dan \"Tapos / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Tapos / Jumlah / Tahun\" dan \"Beji / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Beji / Jumlah / Tahun\" dan \"Limo / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Limo / Jumlah / Tahun\" dan \"Cinere / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Cinere / Jumlah / Tahun\" dan \"Kota Depok / Negeri / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Kota Depok / Negeri / Tahun\" dan \"Kota Depok / Swasta / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Kota Depok / Swasta / Tahun\" dan \"Kota Depok / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Sawangan / Jumlah / Tahun\" dan \"Bojongsari / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Bojongsari / Jumlah / Tahun\" dan \"Pancoran Mas / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Pancoran Mas / Jumlah / Tahun\" dan \"Cipayung / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Cipayung / Jumlah / Tahun\" dan \"Sukmajaya / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Sukmajaya / Jumlah / Tahun\" dan \"Cilodong / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Cilodong / Jumlah / Tahun\" dan \"Cimanggis / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Cimanggis / Jumlah / Tahun\" dan \"Tapos / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Tapos / Jumlah / Tahun\" dan \"Beji / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Beji / Jumlah / Tahun\" dan \"Limo / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Limo / Jumlah / Tahun\" dan \"Cinere / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Cinere / Jumlah / Tahun\" dan \"Kota Depok / Negeri / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Kota Depok / Negeri / Tahun\" dan \"Kota Depok / Swasta / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Kota Depok / Swasta / Tahun\" dan \"Kota Depok / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Sawangan / Jumlah / Tahun\" dan \"Bojongsari / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Bojongsari / Jumlah / Tahun\" dan \"Pancoran Mas / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Pancoran Mas / Jumlah / Tahun\" dan \"Cipayung / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Cipayung / Jumlah / Tahun\" dan \"Sukmajaya / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Sukmajaya / Jumlah / Tahun\" dan \"Cilodong / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Cilodong / Jumlah / Tahun\" dan \"Cimanggis / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Cimanggis / Jumlah / Tahun\" dan \"Tapos / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Tapos / Jumlah / Tahun\" dan \"Beji / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Beji / Jumlah / Tahun\" dan \"Limo / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Limo / Jumlah / Tahun\" dan \"Cinere / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Cinere / Jumlah / Tahun\" dan \"Kota Depok / Negeri / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Kota Depok / Negeri / Tahun\" dan \"Kota Depok / Swasta / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Kota Depok / Swasta / Tahun\" dan \"Kota Depok / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/125 sekolah",
-    "pesan": "Tabel terbaca, tetapi tidak ada baris yang cocok dengan aturan di pipeline/sources.ts (baris: Sawangan, Bojongsari, Pancoran Mas, Cipayung, Sukmajaya, Cilodong; turunan: Negeri, Swasta, Jumlah; periode: Tahun)"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Sawangan / Jumlah / Tahun\" dan \"Bojongsari / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Bojongsari / Jumlah / Tahun\" dan \"Pancoran Mas / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Pancoran Mas / Jumlah / Tahun\" dan \"Cipayung / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Cipayung / Jumlah / Tahun\" dan \"Sukmajaya / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Sukmajaya / Jumlah / Tahun\" dan \"Cilodong / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Cilodong / Jumlah / Tahun\" dan \"Cimanggis / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Cimanggis / Jumlah / Tahun\" dan \"Tapos / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Tapos / Jumlah / Tahun\" dan \"Beji / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Beji / Jumlah / Tahun\" dan \"Limo / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Limo / Jumlah / Tahun\" dan \"Cinere / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Cinere / Jumlah / Tahun\" dan \"Kota Depok / Negeri / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Kota Depok / Negeri / Tahun\" dan \"Kota Depok / Swasta / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Kota Depok / Swasta / Tahun\" dan \"Kota Depok / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Sawangan / Jumlah / Tahun\" dan \"Bojongsari / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Bojongsari / Jumlah / Tahun\" dan \"Pancoran Mas / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Pancoran Mas / Jumlah / Tahun\" dan \"Cipayung / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Cipayung / Jumlah / Tahun\" dan \"Sukmajaya / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Sukmajaya / Jumlah / Tahun\" dan \"Cilodong / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Cilodong / Jumlah / Tahun\" dan \"Cimanggis / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Cimanggis / Jumlah / Tahun\" dan \"Tapos / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Tapos / Jumlah / Tahun\" dan \"Beji / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Beji / Jumlah / Tahun\" dan \"Limo / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Limo / Jumlah / Tahun\" dan \"Cinere / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Cinere / Jumlah / Tahun\" dan \"Kota Depok / Negeri / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Kota Depok / Negeri / Tahun\" dan \"Kota Depok / Swasta / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Kota Depok / Swasta / Tahun\" dan \"Kota Depok / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Sawangan / Jumlah / Tahun\" dan \"Bojongsari / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Bojongsari / Jumlah / Tahun\" dan \"Pancoran Mas / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Pancoran Mas / Jumlah / Tahun\" dan \"Cipayung / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Cipayung / Jumlah / Tahun\" dan \"Sukmajaya / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Sukmajaya / Jumlah / Tahun\" dan \"Cilodong / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Cilodong / Jumlah / Tahun\" dan \"Cimanggis / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Cimanggis / Jumlah / Tahun\" dan \"Tapos / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Tapos / Jumlah / Tahun\" dan \"Beji / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Beji / Jumlah / Tahun\" dan \"Limo / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Limo / Jumlah / Tahun\" dan \"Cinere / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Cinere / Jumlah / Tahun\" dan \"Kota Depok / Negeri / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Kota Depok / Negeri / Tahun\" dan \"Kota Depok / Swasta / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Kota Depok / Swasta / Tahun\" dan \"Kota Depok / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
-   },
-   {
-    "sumber": "3276/139 murid",
-    "pesan": "Tabel terbaca, tetapi tidak ada baris yang cocok dengan aturan di pipeline/sources.ts (baris: Sawangan, Bojongsari, Pancoran Mas, Cipayung, Sukmajaya, Cilodong; turunan: Negeri, Swasta, Jumlah; periode: Tahun)"
+    "sumber": "3200/36 penduduk",
+    "pesan": "penduduk 3200 2022: nilai 49405808000 di luar rentang wajar (satuan BPS: \"Ribu Jiwa\")"
    },
    {
     "sumber": "3200/36 penduduk",
-    "pesan": "HTTP 429: Request rate limit exceeded. (list/model/var/domain/3200)"
+    "pesan": "penduduk 3271 2022: nilai 1063513000 di luar rentang wajar (satuan BPS: \"Ribu Jiwa\")"
    },
    {
-    "sumber": "3600/157 tpt",
-    "pesan": "HTTP 429: Request rate limit exceeded. (list/model/var/domain/3600)"
+    "sumber": "3200/36 penduduk",
+    "pesan": "penduduk 3273 2022: nilai 2461553000 di luar rentang wajar (satuan BPS: \"Ribu Jiwa\")"
    },
    {
-    "sumber": "0000/621 miskin_persen",
-    "pesan": "HTTP 429: Request rate limit exceeded. (list/model/var/domain/0000)"
+    "sumber": "3200/36 penduduk",
+    "pesan": "penduduk 3275 2022: nilai 2590257000 di luar rentang wajar (satuan BPS: \"Ribu Jiwa\")"
+   },
+   {
+    "sumber": "3200/36 penduduk",
+    "pesan": "penduduk 3276 2022: nilai 2123349000 di luar rentang wajar (satuan BPS: \"Ribu Jiwa\")"
+   },
+   {
+    "sumber": "3200/36 penduduk",
+    "pesan": "penduduk 3200 2019: nilai 49316712000 di luar rentang wajar (satuan BPS: \"Ribu Jiwa\")"
+   },
+   {
+    "sumber": "3200/36 penduduk",
+    "pesan": "penduduk 3271 2019: nilai 1112081000 di luar rentang wajar (satuan BPS: \"Ribu Jiwa\")"
+   },
+   {
+    "sumber": "3200/36 penduduk",
+    "pesan": "penduduk 3273 2019: nilai 2507888000 di luar rentang wajar (satuan BPS: \"Ribu Jiwa\")"
+   },
+   {
+    "sumber": "3200/36 penduduk",
+    "pesan": "penduduk 3275 2019: nilai 3003923000 di luar rentang wajar (satuan BPS: \"Ribu Jiwa\")"
+   },
+   {
+    "sumber": "3200/36 penduduk",
+    "pesan": "penduduk 3276 2019: nilai 2406826000 di luar rentang wajar (satuan BPS: \"Ribu Jiwa\")"
+   },
+   {
+    "sumber": "3600/? lpe",
+    "pesan": "Tidak ada tabel berjudul /laju pertumbuhan (pdrb|ekonomi).*kabupaten/i"
    }
   ],
-  "suksesTerakhir": "2026-12-30T17:27:29.294Z",
-  "pesan": "6 dari 32 tabel berhasil diambil"
+  "suksesTerakhir": "2026-12-30T17:57:20.561Z",
+  "pesan": "47 dari 48 tabel berhasil diambil"
  },
  "sumber": {
   "api-3276-333": {
    "id": "api-3276-333",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:27:29.294Z",
+   "diakses": "2026-12-30T17:57:20.561Z",
    "judul": "Jumlah Penduduk Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzMzIzI=/tabel.html",
    "diperbarui": "2026-02-27 12:52:14"
@@ -421,7 +65,7 @@
    "id": "api-3276-336",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:27:29.294Z",
+   "diakses": "2026-12-30T17:57:20.561Z",
    "judul": "Kepadatan Penduduk Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzM2IzI=/tabel.html",
    "diperbarui": "2026-02-27 01:02:08"
@@ -430,7 +74,7 @@
    "id": "api-3276-34",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:27:29.294Z",
+   "diakses": "2026-12-30T17:57:20.561Z",
    "judul": "Jumlah Penduduk Menurut Kelompok Umur dan Jenis Kelamin di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzQjMg==/tabel.html",
    "diperbarui": "2026-02-27 01:09:33"
@@ -439,16 +83,25 @@
    "id": "api-3276-33",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:27:29.294Z",
+   "diakses": "2026-12-30T17:57:20.561Z",
    "judul": "Angka Kemiskinan",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzMjMg==/tabel.html",
    "diperbarui": "2023-12-20 04:01:22"
+  },
+  "api-3276-52": {
+   "id": "api-3276-52",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Indeks Pembangunan Manusia (IPM) Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/NTIjMg==/tabel.html",
+   "diperbarui": "2026-11-05 14:06:53"
   },
   "api-3276-77": {
    "id": "api-3276-77",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:27:29.294Z",
+   "diakses": "2026-12-30T17:57:20.561Z",
    "judul": "Jumlah Rumah Sakit Umum menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/NzcjMg==/tabel.html",
    "diperbarui": "2026-02-28 02:22:37"
@@ -457,7 +110,7 @@
    "id": "api-3276-166",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:27:29.294Z",
+   "diakses": "2026-12-30T17:57:20.561Z",
    "judul": "Jumlah Rumah Sakit Khusus Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY2IzI=/tabel.html",
    "diperbarui": "2026-02-28 02:26:10"
@@ -466,7 +119,7 @@
    "id": "api-3276-167",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:27:29.294Z",
+   "diakses": "2026-12-30T17:57:20.561Z",
    "judul": "Jumlah Puskesmas Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY3IzI=/tabel.html",
    "diperbarui": "2026-02-28 02:35:15"
@@ -475,37 +128,352 @@
    "id": "api-3276-165",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:27:29.294Z",
+   "diakses": "2026-12-30T17:57:20.561Z",
    "judul": "Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY1IzI=/tabel.html",
    "diperbarui": "2026-02-28 02:21:06"
+  },
+  "api-3276-177": {
+   "id": "api-3276-177",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Garis Kemiskinan, Jumlah, dan Persentase Penduduk Miskin di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTc3IzI=/tabel.html",
+   "diperbarui": "2026-10-15 09:19:00"
+  },
+  "api-3276-132": {
+   "id": "api-3276-132",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Angka Partisipasi Murni (APM) dan Angka Partisipasi Kasar (APK) Menurut Jenjang Pendidikan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTMyIzI=/tabel.html",
+   "diperbarui": "2026-02-28 01:45:25"
+  },
+  "api-3276-701": {
+   "id": "api-3276-701",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Jumlah Penduduk Berumur 15 Tahun Ke atas Menurut Jenis Kegiatan Selama Seminggu Terakhir dan Jenis Kelamin di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/NzAxIzI=/tabel.html",
+   "diperbarui": "2026-02-27 01:20:32"
+  },
+  "api-3276-211": {
+   "id": "api-3276-211",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Laju Inflasi Tahun ke Tahun Menurut Kelompok Pengeluaran (2018=100) di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MjExIzI=/tabel.html",
+   "diperbarui": "2025-10-28 11:10:23"
+  },
+  "api-3276-120": {
+   "id": "api-3276-120",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Jumlah Sekolah Taman Kanak-Kanak (TK) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTIwIzI=/tabel.html",
+   "diperbarui": "2025-03-01 12:20:39"
+  },
+  "api-3276-121": {
+   "id": "api-3276-121",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Jumlah Guru Taman Kanak-Kanak (TK) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTIxIzI=/tabel.html",
+   "diperbarui": "2025-03-01 12:25:05"
+  },
+  "api-3276-122": {
+   "id": "api-3276-122",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Jumlah Murid Taman Kanak-Kanak (TK) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTIyIzI=/tabel.html",
+   "diperbarui": "2025-03-01 12:28:08"
   },
   "api-3276-125": {
    "id": "api-3276-125",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:27:29.294Z",
+   "diakses": "2026-12-30T17:57:20.561Z",
    "judul": "Jumlah Sekolah, Sekolah Dasar (SD) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTI1IzI=/tabel.html",
    "diperbarui": "2025-03-01 12:34:04"
+  },
+  "api-3276-126": {
+   "id": "api-3276-126",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Jumlah Guru Sekolah Dasar (SD) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTI2IzI=/tabel.html",
+   "diperbarui": "2025-03-01 12:36:06"
+  },
+  "api-3276-127": {
+   "id": "api-3276-127",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Jumlah Murid Sekolah Dasar (SD) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTI3IzI=/tabel.html",
+   "diperbarui": "2025-03-01 12:38:19"
+  },
+  "api-3276-137": {
+   "id": "api-3276-137",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Jumlah Sekolah, Sekolah Menengah Pertama (SMP) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTM3IzI=/tabel.html",
+   "diperbarui": "2025-01-28 10:02:50"
+  },
+  "api-3276-138": {
+   "id": "api-3276-138",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Jumlah Guru Sekolah Menengah Pertama (SMP) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTM4IzI=/tabel.html",
+   "diperbarui": "2025-03-01 12:48:46"
   },
   "api-3276-139": {
    "id": "api-3276-139",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:27:29.294Z",
+   "diakses": "2026-12-30T17:57:20.561Z",
    "judul": "Jumlah Murid Sekolah Menengah Pertama (SMP) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTM5IzI=/tabel.html",
    "diperbarui": "2025-03-01 12:50:47"
   },
-  "api-3276-52": {
-   "id": "api-3276-52",
+  "api-3276-143": {
+   "id": "api-3276-143",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-30T17:21:27.791Z",
-   "judul": "Indeks Pembangunan Manusia (IPM) Kota Depok",
-   "url": "https://depokkota.bps.go.id/id/statistics-table/2/NTIjMg==/tabel.html",
-   "diperbarui": "2026-11-05 14:06:53"
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Jumlah Sekolah, Sekolah Menengah Atas (SMA) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTQzIzI=/tabel.html",
+   "diperbarui": "2025-03-01 01:00:18"
+  },
+  "api-3276-144": {
+   "id": "api-3276-144",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Jumlah Guru Sekolah Menengah Atas (SMA) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTQ0IzI=/tabel.html",
+   "diperbarui": "2025-03-01 01:01:27"
+  },
+  "api-3276-145": {
+   "id": "api-3276-145",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Jumlah Murid Sekolah Menengah Atas (SMA) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTQ1IzI=/tabel.html",
+   "diperbarui": "2025-03-01 01:02:55"
+  },
+  "api-3276-146": {
+   "id": "api-3276-146",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Jumlah Sekolah, Sekolah Menengah Kejuruan (SMK) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTQ2IzI=/tabel.html",
+   "diperbarui": "2025-03-01 01:06:24"
+  },
+  "api-3276-147": {
+   "id": "api-3276-147",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Jumlah Guru Sekolah Menengah Kejuruan (SMK) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTQ3IzI=/tabel.html",
+   "diperbarui": "2025-03-01 01:06:49"
+  },
+  "api-3276-148": {
+   "id": "api-3276-148",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Jumlah Murid Sekolah Menengah Kejuruan (SMK) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTQ4IzI=/tabel.html",
+   "diperbarui": "2025-03-01 01:07:11"
+  },
+  "api-3200-36": {
+   "id": "api-3200-36",
+   "jenis": "api",
+   "penerbit": "BPS Provinsi Jawa Barat",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Jumlah Penduduk Menurut Jenis Kelamin",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/MzYjMg==/tabel.html",
+   "diperbarui": "2024-01-10 01:25:52"
+  },
+  "api-3200-136": {
+   "id": "api-3200-136",
+   "jenis": "api",
+   "penerbit": "BPS Provinsi Jawa Barat",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Laju Pertumbuhan Penduduk Menurut Kabupaten/Kota",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/MTM2IzI=/tabel.html",
+   "diperbarui": "2023-05-09 09:34:10"
+  },
+  "api-3200-245": {
+   "id": "api-3200-245",
+   "jenis": "api",
+   "penerbit": "BPS Provinsi Jawa Barat",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Kepadatan Penduduk Menurut Kabupaten/Kota",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/MjQ1IzI=/tabel.html",
+   "diperbarui": "2023-05-17 12:05:08"
+  },
+  "api-3200-73": {
+   "id": "api-3200-73",
+   "jenis": "api",
+   "penerbit": "BPS Provinsi Jawa Barat",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Tingkat Pengangguran Terbuka Kabupaten/Kota",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/NzMjMg==/tabel.html",
+   "diperbarui": "2026-11-05 15:38:14"
+  },
+  "api-3200-89": {
+   "id": "api-3200-89",
+   "jenis": "api",
+   "penerbit": "BPS Provinsi Jawa Barat",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Tingkat Partisipasi Angkatan Kerja Menurut Kabupaten/Kota",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/ODkjMg==/tabel.html",
+   "diperbarui": "2026-11-05 15:27:09"
+  },
+  "api-3200-919": {
+   "id": "api-3200-919",
+   "jenis": "api",
+   "penerbit": "BPS Provinsi Jawa Barat",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Persentase Penduduk Miskin Menurut Kabupaten/Kota di Jawa Barat",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/OTE5IzI=/tabel.html",
+   "diperbarui": "2026-10-19 11:17:19"
+  },
+  "api-3200-83": {
+   "id": "api-3200-83",
+   "jenis": "api",
+   "penerbit": "BPS Provinsi Jawa Barat",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Jumlah Penduduk Miskin Menurut Kabupaten/Kota",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/ODMjMg==/tabel.html",
+   "diperbarui": "2026-10-19 11:10:57"
+  },
+  "api-3200-48": {
+   "id": "api-3200-48",
+   "jenis": "api",
+   "penerbit": "BPS Provinsi Jawa Barat",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "[Seri 2010] Laju Pertumbuhan PDRB Atas Dasar Harga Konstan Menurut Kabupaten/Kota Provinsi Jawa Barat",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/NDgjMg==/tabel.html",
+   "diperbarui": "2026-03-02 11:29:54"
+  },
+  "api-3200-101": {
+   "id": "api-3200-101",
+   "jenis": "api",
+   "penerbit": "BPS Provinsi Jawa Barat",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "[Seri 2010] PDRB Atas Dasar Harga Konstan Menurut Kabupaten/Kota Provinsi Jawa Barat",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/MTAxIzI=/tabel.html",
+   "diperbarui": "2026-03-02 11:31:14"
+  },
+  "api-3200-110": {
+   "id": "api-3200-110",
+   "jenis": "api",
+   "penerbit": "BPS Provinsi Jawa Barat",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "[Seri 2010] PDRB Atas Dasar Harga Berlaku Menurut Kabupaten/Kota Provinsi Jawa Barat",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/MTEwIzI=/tabel.html",
+   "diperbarui": "2026-03-02 11:31:52"
+  },
+  "api-3200-709": {
+   "id": "api-3200-709",
+   "jenis": "api",
+   "penerbit": "BPS Provinsi Jawa Barat",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "[Seri 2010] PDRB per Kapita Atas Dasar Harga Konstan Menurut Kabupaten/Kota Provinsi Jawa Barat",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/NzA5IzI=/tabel.html",
+   "diperbarui": "2026-03-02 11:28:43"
+  },
+  "api-3200-123": {
+   "id": "api-3200-123",
+   "jenis": "api",
+   "penerbit": "BPS Provinsi Jawa Barat",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Indeks Pembangunan Manusia (IPM) Menurut Kabupaten Kota (Umur Harapan Hidup/UHH Hasil SP2010*)",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/MTIzIzI=/tabel.html",
+   "diperbarui": "2025-01-16 15:21:06"
+  },
+  "api-3200-918": {
+   "id": "api-3200-918",
+   "jenis": "api",
+   "penerbit": "BPS Provinsi Jawa Barat",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Indeks Pembangunan Manusia (IPM) Menurut Kabupaten Kota (Umur Harapan Hidup/UHH Hasil LF SP2020*)",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/OTE4IzI=/tabel.html",
+   "diperbarui": "2026-11-06 15:52:39"
+  },
+  "api-3200-875": {
+   "id": "api-3200-875",
+   "jenis": "api",
+   "penerbit": "BPS Provinsi Jawa Barat",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Umur Harapan Hidup Saat Lahir (UHH) Hasil Long Form SP2020",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/ODc1IzI=/tabel.html",
+   "diperbarui": "2025-11-05 12:50:11"
+  },
+  "api-3200-952": {
+   "id": "api-3200-952",
+   "jenis": "api",
+   "penerbit": "BPS Provinsi Jawa Barat",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Angka Partispasi Sekolah (APS) menurut Kabupaten/Kota",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/OTUyIzI=/tabel.html",
+   "diperbarui": "2026-12-25 15:13:35"
+  },
+  "api-3200-189": {
+   "id": "api-3200-189",
+   "jenis": "api",
+   "penerbit": "BPS Provinsi Jawa Barat",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "[Komponen IPG] Rata-rata Lama Sekolah",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/MTg5IzI=/tabel.html",
+   "diperbarui": "2026-03-13 13:37:36"
+  },
+  "api-3600-157": {
+   "id": "api-3600-157",
+   "jenis": "api",
+   "penerbit": "BPS Provinsi Banten",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Tingkat Pengangguran Terbuka (TPT) Menurut Kabupaten/Kota di Provinsi Banten",
+   "url": "https://banten.bps.go.id/id/statistics-table/2/MTU3IzI=/tabel.html",
+   "diperbarui": "2026-11-06 13:42:16"
+  },
+  "api-3600-145": {
+   "id": "api-3600-145",
+   "jenis": "api",
+   "penerbit": "BPS Provinsi Banten",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Jumlah Penduduk Miskin Menurut Kabupaten/Kota di Provinsi Banten",
+   "url": "https://banten.bps.go.id/id/statistics-table/2/MTQ1IzI=/tabel.html",
+   "diperbarui": "2026-10-14 02:05:05"
+  },
+  "api-0000-621": {
+   "id": "api-0000-621",
+   "jenis": "api",
+   "penerbit": "BPS Republik Indonesia",
+   "diakses": "2026-12-30T17:57:20.561Z",
+   "judul": "Persentase Penduduk Miskin (P0) Menurut Kabupaten/Kota",
+   "url": "https://www.bps.go.id/id/statistics-table/2/NjIxIzI=/tabel.html",
+   "diperbarui": "2026-11-30 09:12:22"
   }
  },
  "observasi": [
@@ -4838,6 +4806,250 @@
    "p": "Maret 2017"
   },
   {
+   "i": "miskin_persen",
+   "r": "3276",
+   "y": 2016,
+   "v": 2.34,
+   "s": "api-3276-33",
+   "p": "Maret 2016"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3276",
+   "y": 2016,
+   "v": 50.56,
+   "s": "api-3276-33",
+   "p": "Maret 2016"
+  },
+  {
+   "i": "garis_kemiskinan",
+   "r": "3276",
+   "y": 2016,
+   "v": 522934,
+   "s": "api-3276-33",
+   "p": "Maret 2016"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3276",
+   "y": 2015,
+   "v": 2.4,
+   "s": "api-3276-33",
+   "p": "Maret 2015"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3276",
+   "y": 2015,
+   "v": 49.97,
+   "s": "api-3276-33",
+   "p": "Maret 2015"
+  },
+  {
+   "i": "garis_kemiskinan",
+   "r": "3276",
+   "y": 2015,
+   "v": 496747,
+   "s": "api-3276-33",
+   "p": "Maret 2015"
+  },
+  {
+   "i": "uhh",
+   "r": "3276",
+   "y": 2026,
+   "v": 76.62,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "hls",
+   "r": "3276",
+   "y": 2026,
+   "v": 14.22,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "rls",
+   "r": "3276",
+   "y": 2026,
+   "v": 12.16,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "pengeluaran",
+   "r": "3276",
+   "y": 2026,
+   "v": 17764,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "uhh",
+   "r": "3276",
+   "y": 2025,
+   "v": 76.3,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "hls",
+   "r": "3276",
+   "y": 2025,
+   "v": 14.21,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "rls",
+   "r": "3276",
+   "y": 2025,
+   "v": 11.83,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "pengeluaran",
+   "r": "3276",
+   "y": 2025,
+   "v": 17279,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "uhh",
+   "r": "3276",
+   "y": 2024,
+   "v": 75.82,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "hls",
+   "r": "3276",
+   "y": 2024,
+   "v": 14.11,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "rls",
+   "r": "3276",
+   "y": 2024,
+   "v": 11.59,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "pengeluaran",
+   "r": "3276",
+   "y": 2024,
+   "v": 16640,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "uhh",
+   "r": "3276",
+   "y": 2023,
+   "v": 75.53,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "hls",
+   "r": "3276",
+   "y": 2023,
+   "v": 13.96,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "rls",
+   "r": "3276",
+   "y": 2023,
+   "v": 11.58,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "pengeluaran",
+   "r": "3276",
+   "y": 2023,
+   "v": 16279,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "uhh",
+   "r": "3276",
+   "y": 2022,
+   "v": 75.24,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "hls",
+   "r": "3276",
+   "y": 2022,
+   "v": 13.94,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "rls",
+   "r": "3276",
+   "y": 2022,
+   "v": 11.47,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "pengeluaran",
+   "r": "3276",
+   "y": 2022,
+   "v": 15926,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "uhh",
+   "r": "3276",
+   "y": 2021,
+   "v": 74.97,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "hls",
+   "r": "3276",
+   "y": 2021,
+   "v": 13.93,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "rls",
+   "r": "3276",
+   "y": 2021,
+   "v": 11.46,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "pengeluaran",
+   "r": "3276",
+   "y": 2021,
+   "v": 15420,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "uhh",
+   "r": "3276",
+   "y": 2020,
+   "v": 74.8,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "hls",
+   "r": "3276",
+   "y": 2020,
+   "v": 13.92,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "rls",
+   "r": "3276",
+   "y": 2020,
+   "v": 11.28,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "pengeluaran",
+   "r": "3276",
+   "y": 2020,
+   "v": 15281,
+   "s": "api-3276-52"
+  },
+  {
    "i": "rs_umum",
    "r": "3276",
    "y": 2025,
@@ -5248,32 +5460,8106 @@
    }
   },
   {
-   "i": "uhh",
+   "i": "nakes",
    "r": "3276",
+   "y": 2025,
+   "v": 1662,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Dokter"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2025,
+   "v": 1260,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Dokter Spesialis"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2025,
+   "v": 769,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Dokter Gigi"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2025,
+   "v": 184,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Dokter Gigi Spesialis"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2025,
+   "v": 3211,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Perawat"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2025,
+   "v": 1396,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Bidan"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2025,
+   "v": 2132,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Farmasi"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2025,
+   "v": 212,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Kesehatan Masyarakat"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2025,
+   "v": 78,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Kesehatan Lingkungan"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2025,
+   "v": 134,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Tenaga Gizi"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2025,
+   "v": 632,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Ahli Teknologi Laboratorium Medik"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2024,
+   "v": 1711,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Dokter"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2024,
+   "v": 1395,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Dokter Spesialis"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2024,
+   "v": 687,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Dokter Gigi"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2024,
+   "v": 175,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Dokter Gigi Spesialis"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2024,
+   "v": 5,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Perawat"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2024,
+   "v": 1398,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Bidan"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2024,
+   "v": 2194,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Farmasi"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2024,
+   "v": 136,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Kesehatan Masyarakat"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2024,
+   "v": 82,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Kesehatan Lingkungan"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2024,
+   "v": 150,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Tenaga Gizi"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2024,
+   "v": 562,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Ahli Teknologi Laboratorium Medik"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2023,
+   "v": 1024,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Dokter"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2023,
+   "v": 1151,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Dokter Spesialis"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2023,
+   "v": 423,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Dokter Gigi"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2023,
+   "v": 108,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Dokter Gigi Spesialis"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2023,
+   "v": 3840,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Perawat"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2023,
+   "v": 1003,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Bidan"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2023,
+   "v": 992,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Farmasi"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2023,
+   "v": 176,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Kesehatan Masyarakat"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2023,
+   "v": 74,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Kesehatan Lingkungan"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2023,
+   "v": 138,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Tenaga Gizi"
+   }
+  },
+  {
+   "i": "nakes",
+   "r": "3276",
+   "y": 2023,
+   "v": 480,
+   "s": "api-3276-165",
+   "d": {
+    "profesi": "Ahli Teknologi Laboratorium Medik"
+   }
+  },
+  {
+   "i": "garis_kemiskinan",
+   "r": "3276",
+   "y": 2026,
+   "v": 983666,
+   "s": "api-3276-177",
+   "p": "Maret 2026"
+  },
+  {
+   "i": "garis_kemiskinan",
+   "r": "3276",
+   "y": 2025,
+   "v": 884633,
+   "s": "api-3276-177",
+   "p": "Maret 2025"
+  },
+  {
+   "i": "garis_kemiskinan",
+   "r": "3276",
+   "y": 2024,
+   "v": 843893,
+   "s": "api-3276-177",
+   "p": "Maret 2024"
+  },
+  {
+   "i": "apm",
+   "r": "3276",
+   "y": 2025,
+   "v": 97.73,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SD sederajat"
+   }
+  },
+  {
+   "i": "apm",
+   "r": "3276",
+   "y": 2025,
+   "v": 84.02,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SMP sederajat"
+   }
+  },
+  {
+   "i": "apm",
+   "r": "3276",
+   "y": 2025,
+   "v": 72.43,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SMA sederajat"
+   }
+  },
+  {
+   "i": "apk",
+   "r": "3276",
+   "y": 2025,
+   "v": 100.91,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SD sederajat"
+   }
+  },
+  {
+   "i": "apk",
+   "r": "3276",
+   "y": 2025,
+   "v": 93.26,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SMP sederajat"
+   }
+  },
+  {
+   "i": "apk",
+   "r": "3276",
+   "y": 2025,
+   "v": 87.39,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SMA sederajat"
+   }
+  },
+  {
+   "i": "apm",
+   "r": "3276",
+   "y": 2024,
+   "v": 97.35,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SD sederajat"
+   }
+  },
+  {
+   "i": "apm",
+   "r": "3276",
+   "y": 2024,
+   "v": 81.18,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SMP sederajat"
+   }
+  },
+  {
+   "i": "apm",
+   "r": "3276",
+   "y": 2024,
+   "v": 71.01,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SMA sederajat"
+   }
+  },
+  {
+   "i": "apk",
+   "r": "3276",
+   "y": 2024,
+   "v": 100.21,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SD sederajat"
+   }
+  },
+  {
+   "i": "apk",
+   "r": "3276",
+   "y": 2024,
+   "v": 92.39,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SMP sederajat"
+   }
+  },
+  {
+   "i": "apk",
+   "r": "3276",
+   "y": 2024,
+   "v": 90.14,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SMA sederajat"
+   }
+  },
+  {
+   "i": "apm",
+   "r": "3276",
+   "y": 2023,
+   "v": 95.82,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SD sederajat"
+   }
+  },
+  {
+   "i": "apm",
+   "r": "3276",
+   "y": 2023,
+   "v": 84.29,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SMP sederajat"
+   }
+  },
+  {
+   "i": "apm",
+   "r": "3276",
+   "y": 2023,
+   "v": 68.79,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SMA sederajat"
+   }
+  },
+  {
+   "i": "apk",
+   "r": "3276",
+   "y": 2023,
+   "v": 98.94,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SD sederajat"
+   }
+  },
+  {
+   "i": "apk",
+   "r": "3276",
+   "y": 2023,
+   "v": 96.09,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SMP sederajat"
+   }
+  },
+  {
+   "i": "apk",
+   "r": "3276",
+   "y": 2023,
+   "v": 87.77,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SMA sederajat"
+   }
+  },
+  {
+   "i": "apm",
+   "r": "3276",
+   "y": 2022,
+   "v": 95.86,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SD sederajat"
+   }
+  },
+  {
+   "i": "apm",
+   "r": "3276",
+   "y": 2022,
+   "v": 79.55,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SMP sederajat"
+   }
+  },
+  {
+   "i": "apm",
+   "r": "3276",
+   "y": 2022,
+   "v": 76.44,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SMA sederajat"
+   }
+  },
+  {
+   "i": "apk",
+   "r": "3276",
+   "y": 2022,
+   "v": 100.54,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SD sederajat"
+   }
+  },
+  {
+   "i": "apk",
+   "r": "3276",
+   "y": 2022,
+   "v": 86.47,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SMP sederajat"
+   }
+  },
+  {
+   "i": "apk",
+   "r": "3276",
+   "y": 2022,
+   "v": 101.06,
+   "s": "api-3276-132",
+   "d": {
+    "jenjang": "SMA sederajat"
+   }
+  },
+  {
+   "i": "angkatan_kerja",
+   "r": "3276",
+   "y": 2025,
+   "v": 1063021,
+   "s": "api-3276-701"
+  },
+  {
+   "i": "bekerja",
+   "r": "3276",
+   "y": 2025,
+   "v": 993732,
+   "s": "api-3276-701"
+  },
+  {
+   "i": "penganggur",
+   "r": "3276",
+   "y": 2025,
+   "v": 69289,
+   "s": "api-3276-701"
+  },
+  {
+   "i": "inflasi",
+   "r": "3276",
+   "y": 2023,
+   "v": 2.49,
+   "s": "api-3276-211",
+   "p": "Desember 2023"
+  },
+  {
+   "i": "sekolah",
+   "r": "3276",
+   "y": 2024,
+   "v": 434,
+   "s": "api-3276-120",
+   "d": {
+    "jenjang": "TK"
+   }
+  },
+  {
+   "i": "sekolah",
+   "r": "3276",
+   "y": 2023,
+   "v": 443,
+   "s": "api-3276-120",
+   "d": {
+    "jenjang": "TK"
+   }
+  },
+  {
+   "i": "sekolah",
+   "r": "3276",
+   "y": 2022,
+   "v": 433,
+   "s": "api-3276-120",
+   "d": {
+    "jenjang": "TK"
+   }
+  },
+  {
+   "i": "sekolah",
+   "r": "3276",
+   "y": 2021,
+   "v": 428,
+   "s": "api-3276-120",
+   "d": {
+    "jenjang": "TK"
+   }
+  },
+  {
+   "i": "guru",
+   "r": "3276",
+   "y": 2024,
+   "v": 2478,
+   "s": "api-3276-121",
+   "d": {
+    "jenjang": "TK"
+   }
+  },
+  {
+   "i": "guru",
+   "r": "3276",
+   "y": 2023,
+   "v": 2391,
+   "s": "api-3276-121",
+   "d": {
+    "jenjang": "TK"
+   }
+  },
+  {
+   "i": "guru",
+   "r": "3276",
+   "y": 2022,
+   "v": 2255,
+   "s": "api-3276-121",
+   "d": {
+    "jenjang": "TK"
+   }
+  },
+  {
+   "i": "guru",
+   "r": "3276",
+   "y": 2021,
+   "v": 1987,
+   "s": "api-3276-121",
+   "d": {
+    "jenjang": "TK"
+   }
+  },
+  {
+   "i": "murid",
+   "r": "3276",
+   "y": 2024,
+   "v": 19543,
+   "s": "api-3276-122",
+   "d": {
+    "jenjang": "TK"
+   }
+  },
+  {
+   "i": "murid",
+   "r": "3276",
+   "y": 2023,
+   "v": 19404,
+   "s": "api-3276-122",
+   "d": {
+    "jenjang": "TK"
+   }
+  },
+  {
+   "i": "murid",
+   "r": "3276",
+   "y": 2022,
+   "v": 18272,
+   "s": "api-3276-122",
+   "d": {
+    "jenjang": "TK"
+   }
+  },
+  {
+   "i": "murid",
+   "r": "3276",
+   "y": 2021,
+   "v": 14383,
+   "s": "api-3276-122",
+   "d": {
+    "jenjang": "TK"
+   }
+  },
+  {
+   "i": "sekolah",
+   "r": "3276",
+   "y": 2024,
+   "v": 427,
+   "s": "api-3276-125",
+   "d": {
+    "jenjang": "SD"
+   }
+  },
+  {
+   "i": "sekolah",
+   "r": "3276",
+   "y": 2023,
+   "v": 422,
+   "s": "api-3276-125",
+   "d": {
+    "jenjang": "SD"
+   }
+  },
+  {
+   "i": "sekolah",
+   "r": "3276",
+   "y": 2022,
+   "v": 423,
+   "s": "api-3276-125",
+   "d": {
+    "jenjang": "SD"
+   }
+  },
+  {
+   "i": "sekolah",
+   "r": "3276",
+   "y": 2021,
+   "v": 413,
+   "s": "api-3276-125",
+   "d": {
+    "jenjang": "SD"
+   }
+  },
+  {
+   "i": "guru",
+   "r": "3276",
+   "y": 2024,
+   "v": 8122,
+   "s": "api-3276-126",
+   "d": {
+    "jenjang": "SD"
+   }
+  },
+  {
+   "i": "guru",
+   "r": "3276",
+   "y": 2023,
+   "v": 8081,
+   "s": "api-3276-126",
+   "d": {
+    "jenjang": "SD"
+   }
+  },
+  {
+   "i": "guru",
+   "r": "3276",
+   "y": 2022,
+   "v": 7765,
+   "s": "api-3276-126",
+   "d": {
+    "jenjang": "SD"
+   }
+  },
+  {
+   "i": "guru",
+   "r": "3276",
+   "y": 2021,
+   "v": 7521,
+   "s": "api-3276-126",
+   "d": {
+    "jenjang": "SD"
+   }
+  },
+  {
+   "i": "murid",
+   "r": "3276",
+   "y": 2024,
+   "v": 159417,
+   "s": "api-3276-127",
+   "d": {
+    "jenjang": "SD"
+   }
+  },
+  {
+   "i": "murid",
+   "r": "3276",
+   "y": 2023,
+   "v": 159398,
+   "s": "api-3276-127",
+   "d": {
+    "jenjang": "SD"
+   }
+  },
+  {
+   "i": "murid",
+   "r": "3276",
+   "y": 2022,
+   "v": 158442,
+   "s": "api-3276-127",
+   "d": {
+    "jenjang": "SD"
+   }
+  },
+  {
+   "i": "murid",
+   "r": "3276",
+   "y": 2021,
+   "v": 159734,
+   "s": "api-3276-127",
+   "d": {
+    "jenjang": "SD"
+   }
+  },
+  {
+   "i": "sekolah",
+   "r": "3276",
+   "y": 2023,
+   "v": 260,
+   "s": "api-3276-137",
+   "d": {
+    "jenjang": "SMP"
+   }
+  },
+  {
+   "i": "sekolah",
+   "r": "3276",
+   "y": 2022,
+   "v": 255,
+   "s": "api-3276-137",
+   "d": {
+    "jenjang": "SMP"
+   }
+  },
+  {
+   "i": "guru",
+   "r": "3276",
+   "y": 2024,
+   "v": 4230,
+   "s": "api-3276-138",
+   "d": {
+    "jenjang": "SMP"
+   }
+  },
+  {
+   "i": "guru",
+   "r": "3276",
+   "y": 2023,
+   "v": 4199,
+   "s": "api-3276-138",
+   "d": {
+    "jenjang": "SMP"
+   }
+  },
+  {
+   "i": "guru",
+   "r": "3276",
+   "y": 2022,
+   "v": 4067,
+   "s": "api-3276-138",
+   "d": {
+    "jenjang": "SMP"
+   }
+  },
+  {
+   "i": "murid",
+   "r": "3276",
+   "y": 2024,
+   "v": 76185,
+   "s": "api-3276-139",
+   "d": {
+    "jenjang": "SMP"
+   }
+  },
+  {
+   "i": "murid",
+   "r": "3276",
+   "y": 2023,
+   "v": 74488,
+   "s": "api-3276-139",
+   "d": {
+    "jenjang": "SMP"
+   }
+  },
+  {
+   "i": "murid",
+   "r": "3276",
+   "y": 2022,
+   "v": 72064,
+   "s": "api-3276-139",
+   "d": {
+    "jenjang": "SMP"
+   }
+  },
+  {
+   "i": "sekolah",
+   "r": "3276",
+   "y": 2024,
+   "v": 79,
+   "s": "api-3276-143",
+   "d": {
+    "jenjang": "SMA"
+   }
+  },
+  {
+   "i": "sekolah",
+   "r": "3276",
+   "y": 2023,
+   "v": 73,
+   "s": "api-3276-143",
+   "d": {
+    "jenjang": "SMA"
+   }
+  },
+  {
+   "i": "sekolah",
+   "r": "3276",
+   "y": 2022,
+   "v": 72,
+   "s": "api-3276-143",
+   "d": {
+    "jenjang": "SMA"
+   }
+  },
+  {
+   "i": "guru",
+   "r": "3276",
+   "y": 2024,
+   "v": 1659,
+   "s": "api-3276-144",
+   "d": {
+    "jenjang": "SMA"
+   }
+  },
+  {
+   "i": "guru",
+   "r": "3276",
+   "y": 2023,
+   "v": 1566,
+   "s": "api-3276-144",
+   "d": {
+    "jenjang": "SMA"
+   }
+  },
+  {
+   "i": "guru",
+   "r": "3276",
+   "y": 2022,
+   "v": 1493,
+   "s": "api-3276-144",
+   "d": {
+    "jenjang": "SMA"
+   }
+  },
+  {
+   "i": "murid",
+   "r": "3276",
+   "y": 2024,
+   "v": 33060,
+   "s": "api-3276-145",
+   "d": {
+    "jenjang": "SMA"
+   }
+  },
+  {
+   "i": "murid",
+   "r": "3276",
+   "y": 2023,
+   "v": 32217,
+   "s": "api-3276-145",
+   "d": {
+    "jenjang": "SMA"
+   }
+  },
+  {
+   "i": "murid",
+   "r": "3276",
+   "y": 2022,
+   "v": 31317,
+   "s": "api-3276-145",
+   "d": {
+    "jenjang": "SMA"
+   }
+  },
+  {
+   "i": "sekolah",
+   "r": "3276",
+   "y": 2024,
+   "v": 125,
+   "s": "api-3276-146",
+   "d": {
+    "jenjang": "SMK"
+   }
+  },
+  {
+   "i": "sekolah",
+   "r": "3276",
+   "y": 2023,
+   "v": 124,
+   "s": "api-3276-146",
+   "d": {
+    "jenjang": "SMK"
+   }
+  },
+  {
+   "i": "sekolah",
+   "r": "3276",
+   "y": 2022,
+   "v": 126,
+   "s": "api-3276-146",
+   "d": {
+    "jenjang": "SMK"
+   }
+  },
+  {
+   "i": "guru",
+   "r": "3276",
+   "y": 2024,
+   "v": 1866,
+   "s": "api-3276-147",
+   "d": {
+    "jenjang": "SMK"
+   }
+  },
+  {
+   "i": "guru",
+   "r": "3276",
+   "y": 2023,
+   "v": 1953,
+   "s": "api-3276-147",
+   "d": {
+    "jenjang": "SMK"
+   }
+  },
+  {
+   "i": "guru",
+   "r": "3276",
+   "y": 2022,
+   "v": 1954,
+   "s": "api-3276-147",
+   "d": {
+    "jenjang": "SMK"
+   }
+  },
+  {
+   "i": "murid",
+   "r": "3276",
+   "y": 2024,
+   "v": 39466,
+   "s": "api-3276-148",
+   "d": {
+    "jenjang": "SMK"
+   }
+  },
+  {
+   "i": "murid",
+   "r": "3276",
+   "y": 2023,
+   "v": 39124,
+   "s": "api-3276-148",
+   "d": {
+    "jenjang": "SMK"
+   }
+  },
+  {
+   "i": "murid",
+   "r": "3276",
+   "y": 2022,
+   "v": 38653,
+   "s": "api-3276-148",
+   "d": {
+    "jenjang": "SMK"
+   }
+  },
+  {
+   "i": "penduduk",
+   "r": "3200",
+   "y": 2015,
+   "v": 46709600,
+   "s": "api-3200-36"
+  },
+  {
+   "i": "penduduk",
+   "r": "3271",
+   "y": 2015,
+   "v": 1047900,
+   "s": "api-3200-36"
+  },
+  {
+   "i": "penduduk",
+   "r": "3273",
+   "y": 2015,
+   "v": 2481500,
+   "s": "api-3200-36"
+  },
+  {
+   "i": "penduduk",
+   "r": "3275",
+   "y": 2015,
+   "v": 2714800,
+   "s": "api-3200-36"
+  },
+  {
+   "i": "penduduk",
+   "r": "3276",
+   "y": 2015,
+   "v": 2106100,
+   "s": "api-3200-36"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3200",
+   "y": 2022,
+   "v": 1.33,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3271",
+   "y": 2022,
+   "v": 1.12,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3273",
+   "y": 2022,
+   "v": 0.41,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3275",
+   "y": 2022,
+   "v": 1.04,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3276",
+   "y": 2022,
+   "v": 1.85,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3200",
+   "y": 2021,
+   "v": 1.41,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3271",
+   "y": 2021,
+   "v": 1.19,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3273",
+   "y": 2021,
+   "v": 0.48,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3275",
+   "y": 2021,
+   "v": 1.12,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3276",
+   "y": 2021,
+   "v": 1.92,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3200",
+   "y": 2020,
+   "v": 1.11,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3271",
+   "y": 2020,
+   "v": 0.91,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3273",
+   "y": 2020,
+   "v": 0.2,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3275",
+   "y": 2020,
+   "v": 0.83,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3276",
+   "y": 2020,
+   "v": 1.64,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3200",
+   "y": 2019,
+   "v": 1.48,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3271",
+   "y": 2019,
+   "v": 1.67,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3273",
+   "y": 2019,
+   "v": 0.43,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3275",
+   "y": 2019,
+   "v": 2.74,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3276",
+   "y": 2019,
+   "v": 3.57,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3200",
+   "y": 2018,
+   "v": 1.49,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3271",
+   "y": 2018,
+   "v": 1.69,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3273",
+   "y": 2018,
+   "v": 0.47,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3275",
+   "y": 2018,
+   "v": 2.73,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3276",
+   "y": 2018,
+   "v": 3.54,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3200",
+   "y": 2017,
+   "v": 1.39,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3271",
+   "y": 2017,
+   "v": 1.53,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3273",
+   "y": 2017,
+   "v": 0.29,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3275",
+   "y": 2017,
+   "v": 2.6,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3276",
+   "y": 2017,
+   "v": 3.43,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3200",
+   "y": 2016,
+   "v": 1.43,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3271",
+   "y": 2016,
+   "v": 1.6,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3273",
+   "y": 2016,
+   "v": 0.37,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3275",
+   "y": 2016,
+   "v": 2.67,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3276",
+   "y": 2016,
+   "v": 3.5,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3200",
+   "y": 2015,
+   "v": 1.48,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3271",
+   "y": 2015,
+   "v": 1.67,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3273",
+   "y": 2015,
+   "v": 0.43,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3275",
+   "y": 2015,
+   "v": 2.74,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "laju_penduduk",
+   "r": "3276",
+   "y": 2015,
+   "v": 3.57,
+   "s": "api-3200-136"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3200",
+   "y": 2022,
+   "v": 1334,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3271",
+   "y": 2022,
+   "v": 9550,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3273",
+   "y": 2022,
+   "v": 14776,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3275",
+   "y": 2022,
+   "v": 12159,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3276",
+   "y": 2022,
+   "v": 10622,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3200",
+   "y": 2021,
+   "v": 1379,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3271",
+   "y": 2021,
+   "v": 8881,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3273",
+   "y": 2021,
+   "v": 14630,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3275",
+   "y": 2021,
+   "v": 12414,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3276",
+   "y": 2021,
+   "v": 10415,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3200",
+   "y": 2020,
+   "v": 1365,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3271",
+   "y": 2020,
+   "v": 8802,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3273",
+   "y": 2020,
+   "v": 14577,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3275",
+   "y": 2020,
+   "v": 12311,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3276",
+   "y": 2020,
+   "v": 10267,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3200",
+   "y": 2019,
+   "v": 1394,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3271",
+   "y": 2019,
+   "v": 9385,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3273",
+   "y": 2019,
+   "v": 14957,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3275",
+   "y": 2019,
+   "v": 14539,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3276",
+   "y": 2019,
+   "v": 12017,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3200",
+   "y": 2018,
+   "v": 1376,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3271",
+   "y": 2018,
+   "v": 9256,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3273",
+   "y": 2018,
+   "v": 14932,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3275",
+   "y": 2018,
+   "v": 14190,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3276",
+   "y": 2018,
+   "v": 11635,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3200",
+   "y": 2017,
+   "v": 1358,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3271",
+   "y": 2017,
+   "v": 9122,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3273",
+   "y": 2017,
+   "v": 14898,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3275",
+   "y": 2017,
+   "v": 13841,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3276",
+   "y": 2017,
+   "v": 11256,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3200",
+   "y": 2016,
+   "v": 1339,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3271",
+   "y": 2016,
+   "v": 8985,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3273",
+   "y": 2016,
+   "v": 14854,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3275",
+   "y": 2016,
+   "v": 13490,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "kepadatan",
+   "r": "3276",
+   "y": 2016,
+   "v": 10883,
+   "s": "api-3200-245"
+  },
+  {
+   "i": "tpt",
+   "r": "3200",
+   "y": 2026,
+   "v": 6.67,
+   "s": "api-3200-73",
+   "p": "Agustus 2026"
+  },
+  {
+   "i": "tpt",
+   "r": "3271",
+   "y": 2026,
+   "v": 7.9,
+   "s": "api-3200-73",
+   "p": "Agustus 2026"
+  },
+  {
+   "i": "tpt",
+   "r": "3273",
+   "y": 2026,
+   "v": 7.16,
+   "s": "api-3200-73",
+   "p": "Agustus 2026"
+  },
+  {
+   "i": "tpt",
+   "r": "3275",
+   "y": 2026,
+   "v": 7.12,
+   "s": "api-3200-73",
+   "p": "Agustus 2026"
+  },
+  {
+   "i": "tpt",
+   "r": "3276",
+   "y": 2026,
+   "v": 6.48,
+   "s": "api-3200-73",
+   "p": "Agustus 2026"
+  },
+  {
+   "i": "tpt",
+   "r": "3200",
+   "y": 2025,
+   "v": 6.77,
+   "s": "api-3200-73",
+   "p": "Agustus 2025"
+  },
+  {
+   "i": "tpt",
+   "r": "3271",
+   "y": 2025,
+   "v": 7.95,
+   "s": "api-3200-73",
+   "p": "Agustus 2025"
+  },
+  {
+   "i": "tpt",
+   "r": "3273",
+   "y": 2025,
+   "v": 7.22,
+   "s": "api-3200-73",
+   "p": "Agustus 2025"
+  },
+  {
+   "i": "tpt",
+   "r": "3275",
+   "y": 2025,
+   "v": 7.33,
+   "s": "api-3200-73",
+   "p": "Agustus 2025"
+  },
+  {
+   "i": "tpt",
+   "r": "3276",
+   "y": 2025,
+   "v": 6.52,
+   "s": "api-3200-73",
+   "p": "Agustus 2025"
+  },
+  {
+   "i": "tpt",
+   "r": "3200",
+   "y": 2024,
+   "v": 6.75,
+   "s": "api-3200-73",
+   "p": "Agustus 2024"
+  },
+  {
+   "i": "tpt",
+   "r": "3271",
+   "y": 2024,
+   "v": 8.13,
+   "s": "api-3200-73",
+   "p": "Agustus 2024"
+  },
+  {
+   "i": "tpt",
+   "r": "3273",
+   "y": 2024,
+   "v": 7.4,
+   "s": "api-3200-73",
+   "p": "Agustus 2024"
+  },
+  {
+   "i": "tpt",
+   "r": "3275",
+   "y": 2024,
+   "v": 7.82,
+   "s": "api-3200-73",
+   "p": "Agustus 2024"
+  },
+  {
+   "i": "tpt",
+   "r": "3276",
+   "y": 2024,
+   "v": 6.27,
+   "s": "api-3200-73",
+   "p": "Agustus 2024"
+  },
+  {
+   "i": "tpt",
+   "r": "3200",
+   "y": 2023,
+   "v": 7.44,
+   "s": "api-3200-73",
+   "p": "Agustus 2023"
+  },
+  {
+   "i": "tpt",
+   "r": "3271",
+   "y": 2023,
+   "v": 9.39,
+   "s": "api-3200-73",
+   "p": "Agustus 2023"
+  },
+  {
+   "i": "tpt",
+   "r": "3273",
+   "y": 2023,
+   "v": 8.83,
+   "s": "api-3200-73",
+   "p": "Agustus 2023"
+  },
+  {
+   "i": "tpt",
+   "r": "3275",
+   "y": 2023,
+   "v": 7.9,
+   "s": "api-3200-73",
+   "p": "Agustus 2023"
+  },
+  {
+   "i": "tpt",
+   "r": "3276",
+   "y": 2023,
+   "v": 6.97,
+   "s": "api-3200-73",
+   "p": "Agustus 2023"
+  },
+  {
+   "i": "tpt",
+   "r": "3200",
+   "y": 2022,
+   "v": 8.31,
+   "s": "api-3200-73",
+   "p": "Agustus 2022"
+  },
+  {
+   "i": "tpt",
+   "r": "3271",
+   "y": 2022,
+   "v": 10.78,
+   "s": "api-3200-73",
+   "p": "Agustus 2022"
+  },
+  {
+   "i": "tpt",
+   "r": "3273",
+   "y": 2022,
+   "v": 9.55,
+   "s": "api-3200-73",
+   "p": "Agustus 2022"
+  },
+  {
+   "i": "tpt",
+   "r": "3275",
+   "y": 2022,
+   "v": 8.81,
+   "s": "api-3200-73",
+   "p": "Agustus 2022"
+  },
+  {
+   "i": "tpt",
+   "r": "3276",
+   "y": 2022,
+   "v": 7.82,
+   "s": "api-3200-73",
+   "p": "Agustus 2022"
+  },
+  {
+   "i": "tpt",
+   "r": "3200",
+   "y": 2021,
+   "v": 9.82,
+   "s": "api-3200-73",
+   "p": "Agustus 2021"
+  },
+  {
+   "i": "tpt",
+   "r": "3271",
+   "y": 2021,
+   "v": 11.79,
+   "s": "api-3200-73",
+   "p": "Agustus 2021"
+  },
+  {
+   "i": "tpt",
+   "r": "3273",
+   "y": 2021,
+   "v": 11.46,
+   "s": "api-3200-73",
+   "p": "Agustus 2021"
+  },
+  {
+   "i": "tpt",
+   "r": "3275",
+   "y": 2021,
+   "v": 10.88,
+   "s": "api-3200-73",
+   "p": "Agustus 2021"
+  },
+  {
+   "i": "tpt",
+   "r": "3276",
+   "y": 2021,
+   "v": 9.76,
+   "s": "api-3200-73",
+   "p": "Agustus 2021"
+  },
+  {
+   "i": "tpt",
+   "r": "3200",
+   "y": 2020,
+   "v": 10.46,
+   "s": "api-3200-73",
+   "p": "Agustus 2020"
+  },
+  {
+   "i": "tpt",
+   "r": "3271",
+   "y": 2020,
+   "v": 12.68,
+   "s": "api-3200-73",
+   "p": "Agustus 2020"
+  },
+  {
+   "i": "tpt",
+   "r": "3273",
+   "y": 2020,
+   "v": 11.19,
+   "s": "api-3200-73",
+   "p": "Agustus 2020"
+  },
+  {
+   "i": "tpt",
+   "r": "3275",
+   "y": 2020,
+   "v": 10.68,
+   "s": "api-3200-73",
+   "p": "Agustus 2020"
+  },
+  {
+   "i": "tpt",
+   "r": "3276",
+   "y": 2020,
+   "v": 9.87,
+   "s": "api-3200-73",
+   "p": "Agustus 2020"
+  },
+  {
+   "i": "tpt",
+   "r": "3200",
+   "y": 2019,
+   "v": 8.04,
+   "s": "api-3200-73",
+   "p": "Agustus 2019"
+  },
+  {
+   "i": "tpt",
+   "r": "3271",
+   "y": 2019,
+   "v": 9.16,
+   "s": "api-3200-73",
+   "p": "Agustus 2019"
+  },
+  {
+   "i": "tpt",
+   "r": "3273",
+   "y": 2019,
+   "v": 8.18,
+   "s": "api-3200-73",
+   "p": "Agustus 2019"
+  },
+  {
+   "i": "tpt",
+   "r": "3275",
+   "y": 2019,
+   "v": 8.3,
+   "s": "api-3200-73",
+   "p": "Agustus 2019"
+  },
+  {
+   "i": "tpt",
+   "r": "3276",
+   "y": 2019,
+   "v": 6.12,
+   "s": "api-3200-73",
+   "p": "Agustus 2019"
+  },
+  {
+   "i": "tpt",
+   "r": "3200",
+   "y": 2018,
+   "v": 8.23,
+   "s": "api-3200-73",
+   "p": "Agustus 2018"
+  },
+  {
+   "i": "tpt",
+   "r": "3271",
+   "y": 2018,
+   "v": 9.74,
+   "s": "api-3200-73",
+   "p": "Agustus 2018"
+  },
+  {
+   "i": "tpt",
+   "r": "3273",
+   "y": 2018,
+   "v": 8.05,
+   "s": "api-3200-73",
+   "p": "Agustus 2018"
+  },
+  {
+   "i": "tpt",
+   "r": "3275",
+   "y": 2018,
+   "v": 9.14,
+   "s": "api-3200-73",
+   "p": "Agustus 2018"
+  },
+  {
+   "i": "tpt",
+   "r": "3276",
+   "y": 2018,
+   "v": 6.66,
+   "s": "api-3200-73",
+   "p": "Agustus 2018"
+  },
+  {
+   "i": "tpak",
+   "r": "3200",
+   "y": 2026,
+   "v": 66.78,
+   "s": "api-3200-89",
+   "p": "Agustus 2026"
+  },
+  {
+   "i": "tpak",
+   "r": "3271",
+   "y": 2026,
+   "v": 64.74,
+   "s": "api-3200-89",
+   "p": "Agustus 2026"
+  },
+  {
+   "i": "tpak",
+   "r": "3273",
+   "y": 2026,
+   "v": 69.43,
+   "s": "api-3200-89",
+   "p": "Agustus 2026"
+  },
+  {
+   "i": "tpak",
+   "r": "3275",
+   "y": 2026,
+   "v": 65.15,
+   "s": "api-3200-89",
+   "p": "Agustus 2026"
+  },
+  {
+   "i": "tpak",
+   "r": "3276",
+   "y": 2026,
+   "v": 63.34,
+   "s": "api-3200-89",
+   "p": "Agustus 2026"
+  },
+  {
+   "i": "tpak",
+   "r": "3200",
+   "y": 2025,
+   "v": 66.99,
+   "s": "api-3200-89",
+   "p": "Agustus 2025"
+  },
+  {
+   "i": "tpak",
+   "r": "3271",
+   "y": 2025,
+   "v": 65.18,
+   "s": "api-3200-89",
+   "p": "Agustus 2025"
+  },
+  {
+   "i": "tpak",
+   "r": "3273",
+   "y": 2025,
+   "v": 68.13,
+   "s": "api-3200-89",
+   "p": "Agustus 2025"
+  },
+  {
+   "i": "tpak",
+   "r": "3275",
+   "y": 2025,
+   "v": 64.1,
+   "s": "api-3200-89",
+   "p": "Agustus 2025"
+  },
+  {
+   "i": "tpak",
+   "r": "3276",
+   "y": 2025,
+   "v": 62,
+   "s": "api-3200-89",
+   "p": "Agustus 2025"
+  },
+  {
+   "i": "tpak",
+   "r": "3200",
+   "y": 2024,
+   "v": 67.71,
+   "s": "api-3200-89",
+   "p": "Agustus 2024"
+  },
+  {
+   "i": "tpak",
+   "r": "3271",
+   "y": 2024,
+   "v": 67.35,
+   "s": "api-3200-89",
+   "p": "Agustus 2024"
+  },
+  {
+   "i": "tpak",
+   "r": "3273",
+   "y": 2024,
+   "v": 67.93,
+   "s": "api-3200-89",
+   "p": "Agustus 2024"
+  },
+  {
+   "i": "tpak",
+   "r": "3275",
+   "y": 2024,
+   "v": 65.58,
+   "s": "api-3200-89",
+   "p": "Agustus 2024"
+  },
+  {
+   "i": "tpak",
+   "r": "3276",
+   "y": 2024,
+   "v": 62.89,
+   "s": "api-3200-89",
+   "p": "Agustus 2024"
+  },
+  {
+   "i": "tpak",
+   "r": "3200",
+   "y": 2023,
+   "v": 66.49,
+   "s": "api-3200-89",
+   "p": "Agustus 2023"
+  },
+  {
+   "i": "tpak",
+   "r": "3271",
+   "y": 2023,
+   "v": 64.81,
+   "s": "api-3200-89",
+   "p": "Agustus 2023"
+  },
+  {
+   "i": "tpak",
+   "r": "3273",
+   "y": 2023,
+   "v": 66.97,
+   "s": "api-3200-89",
+   "p": "Agustus 2023"
+  },
+  {
+   "i": "tpak",
+   "r": "3275",
+   "y": 2023,
+   "v": 64.65,
+   "s": "api-3200-89",
+   "p": "Agustus 2023"
+  },
+  {
+   "i": "tpak",
+   "r": "3276",
+   "y": 2023,
+   "v": 62.76,
+   "s": "api-3200-89",
+   "p": "Agustus 2023"
+  },
+  {
+   "i": "tpak",
+   "r": "3200",
+   "y": 2022,
+   "v": 66.15,
+   "s": "api-3200-89",
+   "p": "Agustus 2022"
+  },
+  {
+   "i": "tpak",
+   "r": "3271",
+   "y": 2022,
+   "v": 64.21,
+   "s": "api-3200-89",
+   "p": "Agustus 2022"
+  },
+  {
+   "i": "tpak",
+   "r": "3273",
+   "y": 2022,
+   "v": 69.42,
+   "s": "api-3200-89",
+   "p": "Agustus 2022"
+  },
+  {
+   "i": "tpak",
+   "r": "3275",
+   "y": 2022,
+   "v": 65.33,
+   "s": "api-3200-89",
+   "p": "Agustus 2022"
+  },
+  {
+   "i": "tpak",
+   "r": "3276",
+   "y": 2022,
+   "v": 63.35,
+   "s": "api-3200-89",
+   "p": "Agustus 2022"
+  },
+  {
+   "i": "tpak",
+   "r": "3200",
+   "y": 2021,
+   "v": 64.95,
+   "s": "api-3200-89",
+   "p": "Agustus 2021"
+  },
+  {
+   "i": "tpak",
+   "r": "3271",
+   "y": 2021,
+   "v": 61.77,
+   "s": "api-3200-89",
+   "p": "Agustus 2021"
+  },
+  {
+   "i": "tpak",
+   "r": "3273",
+   "y": 2021,
+   "v": 65.31,
+   "s": "api-3200-89",
+   "p": "Agustus 2021"
+  },
+  {
+   "i": "tpak",
+   "r": "3275",
+   "y": 2021,
+   "v": 64.76,
+   "s": "api-3200-89",
+   "p": "Agustus 2021"
+  },
+  {
+   "i": "tpak",
+   "r": "3276",
+   "y": 2021,
+   "v": 62.62,
+   "s": "api-3200-89",
+   "p": "Agustus 2021"
+  },
+  {
+   "i": "tpak",
+   "r": "3200",
+   "y": 2020,
+   "v": 64.53,
+   "s": "api-3200-89",
+   "p": "Agustus 2020"
+  },
+  {
+   "i": "tpak",
+   "r": "3271",
+   "y": 2020,
+   "v": 60.81,
+   "s": "api-3200-89",
+   "p": "Agustus 2020"
+  },
+  {
+   "i": "tpak",
+   "r": "3273",
+   "y": 2020,
+   "v": 64.71,
+   "s": "api-3200-89",
+   "p": "Agustus 2020"
+  },
+  {
+   "i": "tpak",
+   "r": "3275",
+   "y": 2020,
+   "v": 64.74,
+   "s": "api-3200-89",
+   "p": "Agustus 2020"
+  },
+  {
+   "i": "tpak",
+   "r": "3276",
+   "y": 2020,
+   "v": 63.96,
+   "s": "api-3200-89",
+   "p": "Agustus 2020"
+  },
+  {
+   "i": "tpak",
+   "r": "3200",
+   "y": 2019,
+   "v": 64.99,
+   "s": "api-3200-89",
+   "p": "Agustus 2019"
+  },
+  {
+   "i": "tpak",
+   "r": "3271",
+   "y": 2019,
+   "v": 63.68,
+   "s": "api-3200-89",
+   "p": "Agustus 2019"
+  },
+  {
+   "i": "tpak",
+   "r": "3273",
+   "y": 2019,
+   "v": 65.9,
+   "s": "api-3200-89",
+   "p": "Agustus 2019"
+  },
+  {
+   "i": "tpak",
+   "r": "3275",
+   "y": 2019,
+   "v": 65.66,
+   "s": "api-3200-89",
+   "p": "Agustus 2019"
+  },
+  {
+   "i": "tpak",
+   "r": "3276",
+   "y": 2019,
+   "v": 64.96,
+   "s": "api-3200-89",
+   "p": "Agustus 2019"
+  },
+  {
+   "i": "tpak",
+   "r": "3200",
+   "y": 2018,
+   "v": 62.84,
+   "s": "api-3200-89",
+   "p": "Agustus 2018"
+  },
+  {
+   "i": "tpak",
+   "r": "3271",
+   "y": 2018,
+   "v": 63.11,
+   "s": "api-3200-89",
+   "p": "Agustus 2018"
+  },
+  {
+   "i": "tpak",
+   "r": "3273",
+   "y": 2018,
+   "v": 61.86,
+   "s": "api-3200-89",
+   "p": "Agustus 2018"
+  },
+  {
+   "i": "tpak",
+   "r": "3275",
+   "y": 2018,
+   "v": 65.23,
+   "s": "api-3200-89",
+   "p": "Agustus 2018"
+  },
+  {
+   "i": "tpak",
+   "r": "3276",
+   "y": 2018,
+   "v": 62.51,
+   "s": "api-3200-89",
+   "p": "Agustus 2018"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3200",
+   "y": 2026,
+   "v": 6.54,
+   "s": "api-3200-919",
+   "p": "Maret 2026"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3271",
+   "y": 2026,
+   "v": 5.41,
+   "s": "api-3200-919",
+   "p": "Maret 2026"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3273",
+   "y": 2026,
+   "v": 3.67,
+   "s": "api-3200-919",
+   "p": "Maret 2026"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3275",
+   "y": 2026,
+   "v": 3.77,
+   "s": "api-3200-919",
+   "p": "Maret 2026"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3276",
+   "y": 2026,
+   "v": 2.01,
+   "s": "api-3200-919",
+   "p": "Maret 2026"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3200",
+   "y": 2025,
+   "v": 7.02,
+   "s": "api-3200-919",
+   "p": "Maret 2025"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3271",
+   "y": 2025,
+   "v": 5.89,
+   "s": "api-3200-919",
+   "p": "Maret 2025"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3273",
+   "y": 2025,
+   "v": 3.78,
+   "s": "api-3200-919",
+   "p": "Maret 2025"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3275",
+   "y": 2025,
+   "v": 3.96,
+   "s": "api-3200-919",
+   "p": "Maret 2025"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3276",
+   "y": 2025,
+   "v": 2.31,
+   "s": "api-3200-919",
+   "p": "Maret 2025"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3200",
+   "y": 2024,
+   "v": 7.46,
+   "s": "api-3200-919",
+   "p": "Maret 2024"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3271",
+   "y": 2024,
+   "v": 6.53,
+   "s": "api-3200-919",
+   "p": "Maret 2024"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3273",
+   "y": 2024,
+   "v": 3.87,
+   "s": "api-3200-919",
+   "p": "Maret 2024"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3275",
+   "y": 2024,
+   "v": 4.01,
+   "s": "api-3200-919",
+   "p": "Maret 2024"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3276",
+   "y": 2024,
+   "v": 2.34,
+   "s": "api-3200-919",
+   "p": "Maret 2024"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3200",
+   "y": 2023,
+   "v": 7.62,
+   "s": "api-3200-919",
+   "p": "Maret 2023"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3271",
+   "y": 2023,
+   "v": 6.67,
+   "s": "api-3200-919",
+   "p": "Maret 2023"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3273",
+   "y": 2023,
+   "v": 3.96,
+   "s": "api-3200-919",
+   "p": "Maret 2023"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3275",
+   "y": 2023,
+   "v": 4.1,
+   "s": "api-3200-919",
+   "p": "Maret 2023"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3200",
+   "y": 2022,
+   "v": 8.06,
+   "s": "api-3200-919",
+   "p": "Maret 2022"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3271",
+   "y": 2022,
+   "v": 7.1,
+   "s": "api-3200-919",
+   "p": "Maret 2022"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3273",
+   "y": 2022,
+   "v": 4.25,
+   "s": "api-3200-919",
+   "p": "Maret 2022"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3275",
+   "y": 2022,
+   "v": 4.43,
+   "s": "api-3200-919",
+   "p": "Maret 2022"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3200",
+   "y": 2021,
+   "v": 8.4,
+   "s": "api-3200-919",
+   "p": "Maret 2021"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3271",
+   "y": 2021,
+   "v": 7.24,
+   "s": "api-3200-919",
+   "p": "Maret 2021"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3273",
+   "y": 2021,
+   "v": 4.37,
+   "s": "api-3200-919",
+   "p": "Maret 2021"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3275",
+   "y": 2021,
+   "v": 4.74,
+   "s": "api-3200-919",
+   "p": "Maret 2021"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3200",
+   "y": 2020,
+   "v": 7.88,
+   "s": "api-3200-919",
+   "p": "Maret 2020"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3271",
+   "y": 2020,
+   "v": 6.68,
+   "s": "api-3200-919",
+   "p": "Maret 2020"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3273",
+   "y": 2020,
+   "v": 3.99,
+   "s": "api-3200-919",
+   "p": "Maret 2020"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3275",
+   "y": 2020,
+   "v": 4.38,
+   "s": "api-3200-919",
+   "p": "Maret 2020"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3200",
+   "y": 2019,
+   "v": 6.91,
+   "s": "api-3200-919",
+   "p": "Maret 2019"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3271",
+   "y": 2019,
+   "v": 5.77,
+   "s": "api-3200-919",
+   "p": "Maret 2019"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3273",
+   "y": 2019,
+   "v": 3.38,
+   "s": "api-3200-919",
+   "p": "Maret 2019"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3275",
+   "y": 2019,
+   "v": 3.81,
+   "s": "api-3200-919",
+   "p": "Maret 2019"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3200",
+   "y": 2018,
+   "v": 7.45,
+   "s": "api-3200-919",
+   "p": "Maret 2018"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3271",
+   "y": 2018,
+   "v": 5.93,
+   "s": "api-3200-919",
+   "p": "Maret 2018"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3273",
+   "y": 2018,
+   "v": 3.57,
+   "s": "api-3200-919",
+   "p": "Maret 2018"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3275",
+   "y": 2018,
+   "v": 4.11,
+   "s": "api-3200-919",
+   "p": "Maret 2018"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3200",
+   "y": 2017,
+   "v": 8.71,
+   "s": "api-3200-919",
+   "p": "Maret 2017"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3271",
+   "y": 2017,
+   "v": 7.11,
+   "s": "api-3200-919",
+   "p": "Maret 2017"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3273",
+   "y": 2017,
+   "v": 4.17,
+   "s": "api-3200-919",
+   "p": "Maret 2017"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3275",
+   "y": 2017,
+   "v": 4.79,
+   "s": "api-3200-919",
+   "p": "Maret 2017"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3200",
+   "y": 2016,
+   "v": 8.95,
+   "s": "api-3200-919",
+   "p": "Maret 2016"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3271",
+   "y": 2016,
+   "v": 7.29,
+   "s": "api-3200-919",
+   "p": "Maret 2016"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3273",
+   "y": 2016,
+   "v": 4.32,
+   "s": "api-3200-919",
+   "p": "Maret 2016"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3275",
+   "y": 2016,
+   "v": 5.06,
+   "s": "api-3200-919",
+   "p": "Maret 2016"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3200",
+   "y": 2015,
+   "v": 9.53,
+   "s": "api-3200-919",
+   "p": "Maret 2015"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3271",
+   "y": 2015,
+   "v": 7.6,
+   "s": "api-3200-919",
+   "p": "Maret 2015"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3273",
+   "y": 2015,
+   "v": 4.61,
+   "s": "api-3200-919",
+   "p": "Maret 2015"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3275",
+   "y": 2015,
+   "v": 5.46,
+   "s": "api-3200-919",
+   "p": "Maret 2015"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3200",
+   "y": 2026,
+   "v": 3436.5,
+   "s": "api-3200-83",
+   "p": "Maret 2026"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3271",
+   "y": 2026,
+   "v": 62.2,
+   "s": "api-3200-83",
+   "p": "Maret 2026"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3273",
+   "y": 2026,
+   "v": 96.4,
+   "s": "api-3200-83",
+   "p": "Maret 2026"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3275",
+   "y": 2026,
+   "v": 125.4,
+   "s": "api-3200-83",
+   "p": "Maret 2026"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3276",
+   "y": 2026,
+   "v": 56.7,
+   "s": "api-3200-83",
+   "p": "Maret 2026"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3200",
+   "y": 2025,
+   "v": 3654.7,
+   "s": "api-3200-83",
+   "p": "Maret 2025"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3271",
+   "y": 2025,
+   "v": 67.2,
+   "s": "api-3200-83",
+   "p": "Maret 2025"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3273",
+   "y": 2025,
+   "v": 99.1,
+   "s": "api-3200-83",
+   "p": "Maret 2025"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3275",
+   "y": 2025,
+   "v": 129.5,
+   "s": "api-3200-83",
+   "p": "Maret 2025"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3276",
+   "y": 2025,
+   "v": 63.5,
+   "s": "api-3200-83",
+   "p": "Maret 2025"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3200",
+   "y": 2024,
+   "v": 3848.7,
+   "s": "api-3200-83",
+   "p": "Maret 2024"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3271",
+   "y": 2024,
+   "v": 73.9,
+   "s": "api-3200-83",
+   "p": "Maret 2024"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3273",
+   "y": 2024,
+   "v": 101.1,
+   "s": "api-3200-83",
+   "p": "Maret 2024"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3275",
+   "y": 2024,
+   "v": 128.8,
+   "s": "api-3200-83",
+   "p": "Maret 2024"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3276",
+   "y": 2024,
+   "v": 62.6,
+   "s": "api-3200-83",
+   "p": "Maret 2024"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3200",
+   "y": 2023,
+   "v": 3888.6,
+   "s": "api-3200-83",
+   "p": "Maret 2023"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3271",
+   "y": 2023,
+   "v": 75,
+   "s": "api-3200-83",
+   "p": "Maret 2023"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3273",
+   "y": 2023,
+   "v": 102.8,
+   "s": "api-3200-83",
+   "p": "Maret 2023"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3275",
+   "y": 2023,
+   "v": 129.4,
+   "s": "api-3200-83",
+   "p": "Maret 2023"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3200",
+   "y": 2022,
+   "v": 4071,
+   "s": "api-3200-83",
+   "p": "Maret 2022"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3271",
+   "y": 2022,
+   "v": 79.2,
+   "s": "api-3200-83",
+   "p": "Maret 2022"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3273",
+   "y": 2022,
+   "v": 109.8,
+   "s": "api-3200-83",
+   "p": "Maret 2022"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3275",
+   "y": 2022,
+   "v": 137.4,
+   "s": "api-3200-83",
+   "p": "Maret 2022"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3200",
+   "y": 2021,
+   "v": 4195.3,
+   "s": "api-3200-83",
+   "p": "Maret 2021"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3271",
+   "y": 2021,
+   "v": 80.1,
+   "s": "api-3200-83",
+   "p": "Maret 2021"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3273",
+   "y": 2021,
+   "v": 112.5,
+   "s": "api-3200-83",
+   "p": "Maret 2021"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3275",
+   "y": 2021,
+   "v": 144.1,
+   "s": "api-3200-83",
+   "p": "Maret 2021"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3200",
+   "y": 2020,
+   "v": 3920.2,
+   "s": "api-3200-83",
+   "p": "Maret 2020"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3271",
+   "y": 2020,
+   "v": 75,
+   "s": "api-3200-83",
+   "p": "Maret 2020"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3273",
+   "y": 2020,
+   "v": 100,
+   "s": "api-3200-83",
+   "p": "Maret 2020"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3275",
+   "y": 2020,
+   "v": 134,
+   "s": "api-3200-83",
+   "p": "Maret 2020"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3200",
+   "y": 2019,
+   "v": 3399.2,
+   "s": "api-3200-83",
+   "p": "Maret 2019"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3271",
+   "y": 2019,
+   "v": 64,
+   "s": "api-3200-83",
+   "p": "Maret 2019"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3273",
+   "y": 2019,
+   "v": 84.7,
+   "s": "api-3200-83",
+   "p": "Maret 2019"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3275",
+   "y": 2019,
+   "v": 113.7,
+   "s": "api-3200-83",
+   "p": "Maret 2019"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3200",
+   "y": 2018,
+   "v": 3615.8,
+   "s": "api-3200-83",
+   "p": "Maret 2018"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3271",
+   "y": 2018,
+   "v": 64.9,
+   "s": "api-3200-83",
+   "p": "Maret 2018"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3273",
+   "y": 2018,
+   "v": 89.4,
+   "s": "api-3200-83",
+   "p": "Maret 2018"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3275",
+   "y": 2018,
+   "v": 119.8,
+   "s": "api-3200-83",
+   "p": "Maret 2018"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3200",
+   "y": 2017,
+   "v": 4168.4,
+   "s": "api-3200-83",
+   "p": "Maret 2017"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3271",
+   "y": 2017,
+   "v": 76.5,
+   "s": "api-3200-83",
+   "p": "Maret 2017"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3273",
+   "y": 2017,
+   "v": 104,
+   "s": "api-3200-83",
+   "p": "Maret 2017"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3275",
+   "y": 2017,
+   "v": 136,
+   "s": "api-3200-83",
+   "p": "Maret 2017"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3200",
+   "y": 2016,
+   "v": 4224.3,
+   "s": "api-3200-83",
+   "p": "Maret 2016"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3271",
+   "y": 2016,
+   "v": 77.3,
+   "s": "api-3200-83",
+   "p": "Maret 2016"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3273",
+   "y": 2016,
+   "v": 107.6,
+   "s": "api-3200-83",
+   "p": "Maret 2016"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3275",
+   "y": 2016,
+   "v": 140,
+   "s": "api-3200-83",
+   "p": "Maret 2016"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3200",
+   "y": 2015,
+   "v": 4435.7,
+   "s": "api-3200-83",
+   "p": "Maret 2015"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3271",
+   "y": 2015,
+   "v": 79.2,
+   "s": "api-3200-83",
+   "p": "Maret 2015"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3273",
+   "y": 2015,
+   "v": 114.1,
+   "s": "api-3200-83",
+   "p": "Maret 2015"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3275",
+   "y": 2015,
+   "v": 146.9,
+   "s": "api-3200-83",
+   "p": "Maret 2015"
+  },
+  {
+   "i": "lpe",
+   "r": "3200",
+   "y": 2025,
+   "v": 5.32,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3271",
+   "y": 2025,
+   "v": 5.45,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3273",
+   "y": 2025,
+   "v": 5.29,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3275",
+   "y": 2025,
+   "v": 5.39,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3276",
+   "y": 2025,
+   "v": 5.5,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3200",
+   "y": 2024,
+   "v": 4.95,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3271",
+   "y": 2024,
+   "v": 5.15,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3273",
+   "y": 2024,
+   "v": 4.99,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3275",
+   "y": 2024,
+   "v": 5.19,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3276",
+   "y": 2024,
+   "v": 5.47,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3200",
+   "y": 2023,
+   "v": 5,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3271",
+   "y": 2023,
+   "v": 5.1,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3273",
+   "y": 2023,
+   "v": 5.07,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3275",
+   "y": 2023,
+   "v": 5.43,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3276",
+   "y": 2023,
+   "v": 5.05,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3200",
+   "y": 2022,
+   "v": 5.45,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3271",
+   "y": 2022,
+   "v": 5.65,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3273",
+   "y": 2022,
+   "v": 5.41,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3275",
+   "y": 2022,
+   "v": 4.96,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3276",
+   "y": 2022,
+   "v": 5.24,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3200",
+   "y": 2021,
+   "v": 3.74,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3271",
+   "y": 2021,
+   "v": 3.76,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3273",
+   "y": 2021,
+   "v": 3.76,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3275",
+   "y": 2021,
+   "v": 3.22,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3276",
+   "y": 2021,
+   "v": 3.76,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3200",
+   "y": 2020,
+   "v": -2.52,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3271",
+   "y": 2020,
+   "v": -0.41,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3273",
+   "y": 2020,
+   "v": -2.28,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3275",
+   "y": 2020,
+   "v": -2.58,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3276",
+   "y": 2020,
+   "v": -1.92,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3200",
+   "y": 2019,
+   "v": 5.02,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3271",
+   "y": 2019,
+   "v": 6.19,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3273",
+   "y": 2019,
+   "v": 6.79,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3275",
+   "y": 2019,
+   "v": 5.41,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3276",
+   "y": 2019,
+   "v": 6.74,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3200",
+   "y": 2018,
+   "v": 5.65,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3271",
+   "y": 2018,
+   "v": 6.14,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3273",
+   "y": 2018,
+   "v": 7.08,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3275",
+   "y": 2018,
+   "v": 5.86,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3276",
+   "y": 2018,
+   "v": 6.97,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3200",
+   "y": 2017,
+   "v": 5.33,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3271",
+   "y": 2017,
+   "v": 6.12,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3273",
+   "y": 2017,
+   "v": 7.21,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3275",
+   "y": 2017,
+   "v": 5.73,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3276",
+   "y": 2017,
+   "v": 6.75,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3200",
+   "y": 2016,
+   "v": 5.66,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3271",
+   "y": 2016,
+   "v": 6.73,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3273",
+   "y": 2016,
+   "v": 7.79,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3275",
+   "y": 2016,
+   "v": 6.09,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3276",
+   "y": 2016,
+   "v": 7.28,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3200",
+   "y": 2015,
+   "v": 5.05,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3271",
+   "y": 2015,
+   "v": 6.14,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3273",
+   "y": 2015,
+   "v": 7.64,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3275",
+   "y": 2015,
+   "v": 5.56,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "lpe",
+   "r": "3276",
+   "y": 2015,
+   "v": 6.64,
+   "s": "api-3200-48"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3200",
+   "y": 2025,
+   "v": 1845316.74,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3271",
+   "y": 2025,
+   "v": 41087.07,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3273",
+   "y": 2025,
+   "v": 245392.01,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3275",
+   "y": 2025,
+   "v": 85627.4,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2025,
+   "v": 61444.52,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3200",
+   "y": 2024,
+   "v": 1752124.2,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3271",
+   "y": 2024,
+   "v": 38964.67,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3273",
+   "y": 2024,
+   "v": 233053.79,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3275",
+   "y": 2024,
+   "v": 81251.61,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2024,
+   "v": 58241.86,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3200",
+   "y": 2023,
+   "v": 1669406.36,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3271",
+   "y": 2023,
+   "v": 37055.36,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3273",
+   "y": 2023,
+   "v": 221969.13,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3275",
+   "y": 2023,
+   "v": 77241.79,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2023,
+   "v": 55221.82,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3200",
+   "y": 2022,
+   "v": 1589984.93,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3271",
+   "y": 2022,
+   "v": 35258.87,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3273",
+   "y": 2022,
+   "v": 211250.67,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3275",
+   "y": 2022,
+   "v": 73260.65,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2022,
+   "v": 52564.98,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3200",
+   "y": 2021,
+   "v": 1507746.39,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3271",
+   "y": 2021,
+   "v": 33372.48,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3273",
+   "y": 2021,
+   "v": 200414.03,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3275",
+   "y": 2021,
+   "v": 69796.94,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2021,
+   "v": 49947.24,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3200",
+   "y": 2020,
+   "v": 1453380.72,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3271",
+   "y": 2020,
+   "v": 32162.74,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3273",
+   "y": 2020,
+   "v": 193144.95,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3275",
+   "y": 2020,
+   "v": 67619.24,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2020,
+   "v": 48135.93,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3200",
+   "y": 2019,
+   "v": 1490959.69,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3271",
+   "y": 2019,
+   "v": 32295.73,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3273",
+   "y": 2019,
+   "v": 197642.89,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3275",
+   "y": 2019,
+   "v": 69406.53,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2019,
+   "v": 49076.58,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3200",
+   "y": 2018,
+   "v": 1419624.14,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3271",
+   "y": 2018,
+   "v": 30413.57,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3273",
+   "y": 2018,
+   "v": 185084.18,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3275",
+   "y": 2018,
+   "v": 65845.09,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2018,
+   "v": 45978.89,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3200",
+   "y": 2017,
+   "v": 1343662.14,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3271",
+   "y": 2017,
+   "v": 28654.97,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3273",
+   "y": 2017,
+   "v": 172851.96,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3275",
+   "y": 2017,
+   "v": 62202.01,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2017,
+   "v": 42981.28,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3200",
+   "y": 2016,
+   "v": 1277312.17,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3271",
+   "y": 2016,
+   "v": 27002.25,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3273",
+   "y": 2016,
+   "v": 161227.83,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3275",
+   "y": 2016,
+   "v": 58831.08,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2016,
+   "v": 40263.23,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3200",
+   "y": 2015,
+   "v": 1206891.27,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3271",
+   "y": 2015,
+   "v": 25298.6,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3273",
+   "y": 2015,
+   "v": 149580.38,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3275",
+   "y": 2015,
+   "v": 55456.07,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2015,
+   "v": 37529.48,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3200",
+   "y": 2025,
+   "v": 3038667.95,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3271",
+   "y": 2025,
+   "v": 65786.05,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3273",
+   "y": 2025,
+   "v": 403970.71,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3275",
+   "y": 2025,
+   "v": 139070.61,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3276",
+   "y": 2025,
+   "v": 101213.64,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3200",
+   "y": 2024,
+   "v": 2823451.79,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3271",
+   "y": 2024,
+   "v": 61051.67,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3273",
+   "y": 2024,
+   "v": 371845.62,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3275",
+   "y": 2024,
+   "v": 129351.9,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3276",
+   "y": 2024,
+   "v": 94149.54,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3200",
+   "y": 2023,
+   "v": 2625198.63,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3271",
+   "y": 2023,
+   "v": 57003.76,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3273",
+   "y": 2023,
+   "v": 351284.45,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3275",
+   "y": 2023,
+   "v": 118963.02,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3276",
+   "y": 2023,
+   "v": 87568.62,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3200",
+   "y": 2022,
+   "v": 2422782.32,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3271",
+   "y": 2022,
+   "v": 52914.6,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3273",
+   "y": 2022,
+   "v": 328151.44,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3275",
+   "y": 2022,
+   "v": 109881.38,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3276",
+   "y": 2022,
+   "v": 81166.75,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3200",
+   "y": 2021,
+   "v": 2204660.23,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3271",
+   "y": 2021,
+   "v": 48325.64,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3273",
+   "y": 2021,
+   "v": 297116.26,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3275",
+   "y": 2021,
+   "v": 101383.36,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3276",
+   "y": 2021,
+   "v": 74382.34,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3200",
+   "y": 2020,
+   "v": 2082107.26,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3271",
+   "y": 2020,
+   "v": 45911.86,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3273",
+   "y": 2020,
+   "v": 283626.74,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3275",
+   "y": 2020,
+   "v": 96492.28,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3276",
+   "y": 2020,
+   "v": 70386.33,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3200",
+   "y": 2019,
+   "v": 2123153.71,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3271",
+   "y": 2019,
+   "v": 46197.76,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3273",
+   "y": 2019,
+   "v": 288460.88,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3275",
+   "y": 2019,
+   "v": 98107.7,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3276",
+   "y": 2019,
+   "v": 70964.04,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3200",
+   "y": 2018,
+   "v": 1960627.65,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3271",
+   "y": 2018,
+   "v": 42261.02,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3273",
+   "y": 2018,
+   "v": 264393.08,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3275",
+   "y": 2018,
+   "v": 90980.62,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3276",
+   "y": 2018,
+   "v": 64363.24,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3200",
+   "y": 2017,
+   "v": 1788117.36,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3271",
+   "y": 2017,
+   "v": 38478.47,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3273",
+   "y": 2017,
+   "v": 240109.63,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3275",
+   "y": 2017,
+   "v": 83327.64,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3276",
+   "y": 2017,
+   "v": 58408.78,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3200",
+   "y": 2016,
+   "v": 1668546.03,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3271",
+   "y": 2016,
+   "v": 35400.81,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3273",
+   "y": 2016,
+   "v": 216863.64,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3275",
+   "y": 2016,
+   "v": 76908.86,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3276",
+   "y": 2016,
+   "v": 53331.05,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3200",
+   "y": 2015,
+   "v": 1535011.47,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3271",
+   "y": 2015,
+   "v": 32364.9,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3273",
+   "y": 2015,
+   "v": 195774.38,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3275",
+   "y": 2015,
+   "v": 70765.23,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_adhb",
+   "r": "3276",
+   "y": 2015,
+   "v": 48532.65,
+   "s": "api-3200-110"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3200",
+   "y": 2025,
+   "v": 36354,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3271",
+   "y": 2025,
+   "v": 37911,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3273",
+   "y": 2025,
+   "v": 96278,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3275",
+   "y": 2025,
+   "v": 32333,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3276",
+   "y": 2025,
+   "v": 28342,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3200",
+   "y": 2024,
+   "v": 34802,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3271",
+   "y": 2024,
+   "v": 36134,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3273",
+   "y": 2024,
+   "v": 92183,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3275",
+   "y": 2024,
+   "v": 30730,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3276",
+   "y": 2024,
+   "v": 26919,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3200",
+   "y": 2023,
+   "v": 33482,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3271",
+   "y": 2023,
+   "v": 34608,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3273",
+   "y": 2023,
+   "v": 88554,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3275",
+   "y": 2023,
+   "v": 29401,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3276",
+   "y": 2023,
+   "v": 25740,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3200",
+   "y": 2022,
+   "v": 32247,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3271",
+   "y": 2022,
+   "v": 33234,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3273",
+   "y": 2022,
+   "v": 85039,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3275",
+   "y": 2022,
+   "v": 28198,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3276",
+   "y": 2022,
+   "v": 24870,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3200",
+   "y": 2021,
+   "v": 30935,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3271",
+   "y": 2021,
+   "v": 31755,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3273",
+   "y": 2021,
+   "v": 81422,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3275",
+   "y": 2021,
+   "v": 27179,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3276",
+   "y": 2021,
+   "v": 24000,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3200",
+   "y": 2020,
+   "v": 30181,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3271",
+   "y": 2020,
+   "v": 30893,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3273",
+   "y": 2020,
+   "v": 79032,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3275",
+   "y": 2020,
+   "v": 26629,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3276",
+   "y": 2020,
+   "v": 23497,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3200",
+   "y": 2019,
+   "v": 30413,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3271",
+   "y": 2019,
+   "v": 29643,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3273",
+   "y": 2019,
+   "v": 77545,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3275",
+   "y": 2019,
+   "v": 23580,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3276",
+   "y": 2019,
+   "v": 20802,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3200",
+   "y": 2018,
+   "v": 29160,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3271",
+   "y": 2018,
+   "v": 27729,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3273",
+   "y": 2018,
+   "v": 73924,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3275",
+   "y": 2018,
+   "v": 22458,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3276",
+   "y": 2018,
+   "v": 19731,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3200",
+   "y": 2017,
+   "v": 27971,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3271",
+   "y": 2017,
+   "v": 26508,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3273",
+   "y": 2017,
+   "v": 69198,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3275",
+   "y": 2017,
+   "v": 21752,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3276",
+   "y": 2017,
+   "v": 19065,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3200",
+   "y": 2016,
+   "v": 26924,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3271",
+   "y": 2016,
+   "v": 25362,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3273",
+   "y": 2016,
+   "v": 64734,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3275",
+   "y": 2016,
+   "v": 21108,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3276",
+   "y": 2016,
+   "v": 18471,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3200",
+   "y": 2015,
+   "v": 25846,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3271",
+   "y": 2015,
+   "v": 24142,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3273",
+   "y": 2015,
+   "v": 60279,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3275",
+   "y": 2015,
+   "v": 20427,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "pdrb_kapita_adhk",
+   "r": "3276",
+   "y": 2015,
+   "v": 17819,
+   "s": "api-3200-709"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3200",
+   "y": 2024,
+   "v": 74.43,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3271",
+   "y": 2024,
+   "v": 78.52,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3273",
+   "y": 2024,
+   "v": 83.52,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3275",
+   "y": 2024,
+   "v": 83.54,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3276",
+   "y": 2024,
+   "v": 82.91,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3200",
+   "y": 2023,
+   "v": 73.74,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3271",
+   "y": 2023,
+   "v": 77.85,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3273",
+   "y": 2023,
+   "v": 83.04,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3275",
+   "y": 2023,
+   "v": 83.03,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3276",
+   "y": 2023,
+   "v": 82.38,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3200",
+   "y": 2022,
+   "v": 73.12,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3271",
+   "y": 2022,
+   "v": 77.17,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3273",
+   "y": 2022,
+   "v": 82.5,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3275",
+   "y": 2022,
+   "v": 82.46,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3276",
+   "y": 2022,
+   "v": 81.86,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3200",
+   "y": 2021,
+   "v": 72.45,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3271",
+   "y": 2021,
+   "v": 76.59,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3273",
+   "y": 2021,
+   "v": 81.96,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3275",
+   "y": 2021,
+   "v": 81.95,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3276",
+   "y": 2021,
+   "v": 81.37,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3200",
+   "y": 2020,
+   "v": 72.09,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3271",
+   "y": 2020,
+   "v": 76.11,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3273",
+   "y": 2020,
+   "v": 81.51,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3275",
+   "y": 2020,
+   "v": 81.5,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3276",
+   "y": 2020,
+   "v": 80.97,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3200",
+   "y": 2019,
+   "v": 72.03,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3271",
+   "y": 2019,
+   "v": 76.23,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3273",
+   "y": 2019,
+   "v": 81.62,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3275",
+   "y": 2019,
+   "v": 81.59,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3276",
+   "y": 2019,
+   "v": 80.82,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3200",
+   "y": 2018,
+   "v": 71.3,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3271",
+   "y": 2018,
+   "v": 75.66,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3273",
+   "y": 2018,
+   "v": 81.06,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3275",
+   "y": 2018,
+   "v": 81.04,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3276",
+   "y": 2018,
+   "v": 80.29,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3200",
+   "y": 2017,
+   "v": 70.69,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3271",
+   "y": 2017,
+   "v": 75.16,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3273",
+   "y": 2017,
+   "v": 80.31,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3275",
+   "y": 2017,
+   "v": 80.3,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3276",
+   "y": 2017,
+   "v": 79.83,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3200",
+   "y": 2016,
+   "v": 70.05,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3271",
+   "y": 2016,
+   "v": 74.5,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3273",
+   "y": 2016,
+   "v": 80.13,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3275",
+   "y": 2016,
+   "v": 79.95,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3276",
+   "y": 2016,
+   "v": 79.6,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3200",
+   "y": 2015,
+   "v": 69.5,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3271",
+   "y": 2015,
+   "v": 73.65,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3273",
+   "y": 2015,
+   "v": 79.67,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3275",
+   "y": 2015,
+   "v": 79.63,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm_sp2010",
+   "r": "3276",
+   "y": 2015,
+   "v": 79.11,
+   "s": "api-3200-123"
+  },
+  {
+   "i": "ipm",
+   "r": "3200",
    "y": 2026,
    "v": 76.62,
-   "s": "api-3276-52"
+   "s": "api-3200-918"
   },
   {
-   "i": "hls",
-   "r": "3276",
+   "i": "ipm",
+   "r": "3271",
    "y": 2026,
-   "v": 14.22,
-   "s": "api-3276-52"
+   "v": 80.44,
+   "s": "api-3200-918"
   },
   {
-   "i": "rls",
-   "r": "3276",
+   "i": "ipm",
+   "r": "3273",
    "y": 2026,
-   "v": 12.16,
-   "s": "api-3276-52"
+   "v": 85.44,
+   "s": "api-3200-918"
   },
   {
-   "i": "pengeluaran",
+   "i": "ipm",
+   "r": "3275",
+   "y": 2026,
+   "v": 84.95,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
    "r": "3276",
    "y": 2026,
-   "v": 17764,
-   "s": "api-3276-52"
+   "v": 84.87,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3200",
+   "y": 2025,
+   "v": 75.9,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3271",
+   "y": 2025,
+   "v": 79.75,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3273",
+   "y": 2025,
+   "v": 84.66,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3275",
+   "y": 2025,
+   "v": 84.43,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3276",
+   "y": 2025,
+   "v": 84.04,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3200",
+   "y": 2024,
+   "v": 74.92,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3271",
+   "y": 2024,
+   "v": 79.03,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3273",
+   "y": 2024,
+   "v": 83.75,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3275",
+   "y": 2024,
+   "v": 83.55,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3276",
+   "y": 2024,
+   "v": 83.05,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3200",
+   "y": 2023,
+   "v": 74.24,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3271",
+   "y": 2023,
+   "v": 78.36,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3273",
+   "y": 2023,
+   "v": 83.29,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3275",
+   "y": 2023,
+   "v": 83.06,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3276",
+   "y": 2023,
+   "v": 82.53,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3200",
+   "y": 2022,
+   "v": 73.63,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3271",
+   "y": 2022,
+   "v": 77.68,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3273",
+   "y": 2022,
+   "v": 82.75,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3275",
+   "y": 2022,
+   "v": 82.52,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3276",
+   "y": 2022,
+   "v": 82.02,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3200",
+   "y": 2021,
+   "v": 72.96,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3271",
+   "y": 2021,
+   "v": 77.11,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3273",
+   "y": 2021,
+   "v": 82.23,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3275",
+   "y": 2021,
+   "v": 81.99,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3276",
+   "y": 2021,
+   "v": 81.54,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3200",
+   "y": 2020,
+   "v": 72.61,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3271",
+   "y": 2020,
+   "v": 76.63,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3273",
+   "y": 2020,
+   "v": 81.78,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3275",
+   "y": 2020,
+   "v": 81.5,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "ipm",
+   "r": "3276",
+   "y": 2020,
+   "v": 81.14,
+   "s": "api-3200-918"
+  },
+  {
+   "i": "uhh",
+   "r": "3200",
+   "y": 2025,
+   "v": 75.53,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3271",
+   "y": 2025,
+   "v": 76.25,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3273",
+   "y": 2025,
+   "v": 76.3,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3275",
+   "y": 2025,
+   "v": 76.61,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3200",
+   "y": 2024,
+   "v": 75.16,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3271",
+   "y": 2024,
+   "v": 75.8,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3273",
+   "y": 2024,
+   "v": 75.83,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3275",
+   "y": 2024,
+   "v": 76.14,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3200",
+   "y": 2023,
+   "v": 74.91,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3271",
+   "y": 2023,
+   "v": 75.52,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3273",
+   "y": 2023,
+   "v": 75.53,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3275",
+   "y": 2023,
+   "v": 75.86,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3200",
+   "y": 2022,
+   "v": 74.65,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3271",
+   "y": 2022,
+   "v": 75.21,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3273",
+   "y": 2022,
+   "v": 75.26,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3275",
+   "y": 2022,
+   "v": 75.6,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3200",
+   "y": 2021,
+   "v": 74.37,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3271",
+   "y": 2021,
+   "v": 74.92,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3273",
+   "y": 2021,
+   "v": 74.99,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3275",
+   "y": 2021,
+   "v": 75.27,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3200",
+   "y": 2020,
+   "v": 74.19,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3271",
+   "y": 2020,
+   "v": 74.72,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3273",
+   "y": 2020,
+   "v": 74.82,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "uhh",
+   "r": "3275",
+   "y": 2020,
+   "v": 75.01,
+   "s": "api-3200-875"
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2026,
+   "v": 99.57,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2026,
+   "v": 96.05,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2026,
+   "v": 75.89,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2026,
+   "v": 25.35,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2026,
+   "v": 99.98,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2026,
+   "v": 96.62,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2026,
+   "v": 82.09,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2026,
+   "v": 27.55,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2026,
+   "v": 99.54,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2026,
+   "v": 97.35,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2026,
+   "v": 86.16,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2026,
+   "v": 37.98,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2026,
+   "v": 99.67,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2026,
+   "v": 99.46,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2026,
+   "v": 84.29,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2026,
+   "v": 34.5,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2026,
+   "v": 99.56,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2026,
+   "v": 98.85,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2026,
+   "v": 80.26,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2026,
+   "v": 39.17,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2025,
+   "v": 99.5,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2025,
+   "v": 96.58,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2025,
+   "v": 75.8,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2025,
+   "v": 27.98,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2025,
+   "v": 99.99,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2025,
+   "v": 92.13,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2025,
+   "v": 80.23,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2025,
+   "v": 37.63,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2025,
+   "v": 99.21,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2025,
+   "v": 98.68,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2025,
+   "v": 83.49,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2025,
+   "v": 39.98,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2025,
+   "v": 98.91,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2025,
+   "v": 99.71,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2025,
+   "v": 72.08,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2025,
+   "v": 39.76,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2025,
+   "v": 99.11,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2025,
+   "v": 98.51,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2025,
+   "v": 84.72,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2025,
+   "v": 39.34,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2024,
+   "v": 99.46,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2024,
+   "v": 95.86,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2024,
+   "v": 71.15,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2024,
+   "v": 26.59,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2024,
+   "v": 99.21,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2024,
+   "v": 94.61,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2024,
+   "v": 69.48,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2024,
+   "v": 35.74,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2024,
+   "v": 99.28,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2024,
+   "v": 99.42,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2024,
+   "v": 74.87,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2024,
+   "v": 42.74,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2024,
+   "v": 99.68,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2024,
+   "v": 99.43,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2024,
+   "v": 83.45,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2024,
+   "v": 40.96,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2024,
+   "v": 98.96,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2024,
+   "v": 97.99,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2024,
+   "v": 81.53,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2024,
+   "v": 42.69,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2023,
+   "v": 99.4,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2023,
+   "v": 95.75,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2023,
+   "v": 68.58,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2023,
+   "v": 26.45,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2023,
+   "v": 99.9,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2023,
+   "v": 95.32,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2023,
+   "v": 63.5,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2023,
+   "v": 35.77,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2023,
+   "v": 99.11,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2023,
+   "v": 97.86,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2023,
+   "v": 69.66,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2023,
+   "v": 43.28,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2023,
+   "v": 99.8,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2023,
+   "v": 98.11,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2023,
+   "v": 82.82,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2023,
+   "v": 38.65,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2023,
+   "v": 99.69,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2023,
+   "v": 97.56,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2023,
+   "v": 78.52,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2023,
+   "v": 42.2,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2022,
+   "v": 99.39,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2022,
+   "v": 95.27,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2022,
+   "v": 68.66,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2022,
+   "v": 24.82,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2022,
+   "v": 99.95,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2022,
+   "v": 96.23,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2022,
+   "v": 64.79,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2022,
+   "v": 35.32,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2022,
+   "v": 99.37,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2022,
+   "v": 97.65,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2022,
+   "v": 75.06,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2022,
+   "v": 42.81,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2022,
+   "v": 99.97,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2022,
+   "v": 97.79,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2022,
+   "v": 86.92,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2022,
+   "v": 39.32,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2022,
+   "v": 98.54,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2022,
+   "v": 97.96,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2022,
+   "v": 81.25,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2022,
+   "v": 41.88,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2021,
+   "v": 99.5,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2021,
+   "v": 95.09,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2021,
+   "v": 67.8,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2021,
+   "v": 24.82,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2021,
+   "v": 99.63,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2021,
+   "v": 96.06,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2021,
+   "v": 68.09,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2021,
+   "v": 32.5,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2021,
+   "v": 99.29,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2021,
+   "v": 96.88,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2021,
+   "v": 79.7,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2021,
+   "v": 43.83,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2021,
+   "v": 99.52,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2021,
+   "v": 98.06,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2021,
+   "v": 83.76,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2021,
+   "v": 39.13,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2021,
+   "v": 99.15,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2021,
+   "v": 98.32,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2021,
+   "v": 82.1,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2021,
+   "v": 39.75,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2020,
+   "v": 99.66,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2020,
+   "v": 94.45,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2020,
+   "v": 67.74,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2020,
+   "v": 24.73,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2020,
+   "v": 99.91,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2020,
+   "v": 95.32,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2020,
+   "v": 68.17,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2020,
+   "v": 31.73,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2020,
+   "v": 99.68,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2020,
+   "v": 96.42,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2020,
+   "v": 80.25,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2020,
+   "v": 43.37,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2020,
+   "v": 99.55,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2020,
+   "v": 98.07,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2020,
+   "v": 84.17,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2020,
+   "v": 38.47,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2020,
+   "v": 99.26,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2020,
+   "v": 98.54,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2020,
+   "v": 82.53,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2020,
+   "v": 39.96,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2019,
+   "v": 99.53,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2019,
+   "v": 94.18,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2019,
+   "v": 67.29,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2019,
+   "v": 23.7,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2019,
+   "v": 99.53,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2019,
+   "v": 94.75,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2019,
+   "v": 67.46,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2019,
+   "v": 31.62,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2019,
+   "v": 99.8,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2019,
+   "v": 96.47,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2019,
+   "v": 80.38,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2019,
+   "v": 42.99,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2019,
+   "v": 99.77,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2019,
+   "v": 97.91,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2019,
+   "v": 83.94,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2019,
+   "v": 39.16,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2019,
+   "v": 99.45,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2019,
+   "v": 98.57,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2019,
+   "v": 81.78,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2019,
+   "v": 39.35,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2018,
+   "v": 99.52,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2018,
+   "v": 94.15,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2018,
+   "v": 67.17,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3200",
+   "y": 2018,
+   "v": 25.46,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2018,
+   "v": 99.75,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2018,
+   "v": 94.56,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2018,
+   "v": 65.33,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3271",
+   "y": 2018,
+   "v": 34.05,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2018,
+   "v": 99.89,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2018,
+   "v": 96.81,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2018,
+   "v": 78.04,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3273",
+   "y": 2018,
+   "v": 44.63,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2018,
+   "v": 100,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2018,
+   "v": 97.52,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2018,
+   "v": 84.33,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3275",
+   "y": 2018,
+   "v": 43.35,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2018,
+   "v": 99.45,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "7–12 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2018,
+   "v": 98.24,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "13–15 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2018,
+   "v": 82.2,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "16–18 tahun"
+   }
+  },
+  {
+   "i": "aps",
+   "r": "3276",
+   "y": 2018,
+   "v": 39.14,
+   "s": "api-3200-952",
+   "d": {
+    "umur": "19–23 tahun"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3200",
+   "y": 2025,
+   "v": 8.81,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3271",
+   "y": 2025,
+   "v": 10.37,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3273",
+   "y": 2025,
+   "v": 11.12,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3275",
+   "y": 2025,
+   "v": 12.11,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3276",
+   "y": 2025,
+   "v": 11.47,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3200",
+   "y": 2024,
+   "v": 8.55,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3271",
+   "y": 2024,
+   "v": 10.36,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3273",
+   "y": 2024,
+   "v": 10.78,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3275",
+   "y": 2024,
+   "v": 11.79,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3276",
+   "y": 2024,
+   "v": 11.29,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3200",
+   "y": 2023,
+   "v": 8.54,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3271",
+   "y": 2023,
+   "v": 10.24,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3273",
+   "y": 2023,
+   "v": 10.71,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3275",
+   "y": 2023,
+   "v": 11.66,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3276",
+   "y": 2023,
+   "v": 11.28,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3200",
+   "y": 2022,
+   "v": 8.48,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3271",
+   "y": 2022,
+   "v": 10.23,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3273",
+   "y": 2022,
+   "v": 10.66,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3275",
+   "y": 2022,
+   "v": 11.43,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3276",
+   "y": 2022,
+   "v": 11.15,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3200",
+   "y": 2021,
+   "v": 8.23,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3271",
+   "y": 2021,
+   "v": 10.12,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3273",
+   "y": 2021,
+   "v": 10.65,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3275",
+   "y": 2021,
+   "v": 11.11,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3276",
+   "y": 2021,
+   "v": 10.84,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3200",
+   "y": 2020,
+   "v": 8.11,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3271",
+   "y": 2020,
+   "v": 9.93,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3273",
+   "y": 2020,
+   "v": 10.4,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3275",
+   "y": 2020,
+   "v": 10.92,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3276",
+   "y": 2020,
+   "v": 10.7,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3200",
+   "y": 2019,
+   "v": 7.9,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3271",
+   "y": 2019,
+   "v": 9.91,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3273",
+   "y": 2019,
+   "v": 10.39,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3275",
+   "y": 2019,
+   "v": 10.87,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3276",
+   "y": 2019,
+   "v": 10.42,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3200",
+   "y": 2018,
+   "v": 7.71,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3271",
+   "y": 2018,
+   "v": 9.9,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3273",
+   "y": 2018,
+   "v": 10.34,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3275",
+   "y": 2018,
+   "v": 10.86,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3276",
+   "y": 2018,
+   "v": 10.39,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3200",
+   "y": 2017,
+   "v": 7.69,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3271",
+   "y": 2017,
+   "v": 9.89,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3273",
+   "y": 2017,
+   "v": 10.27,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3275",
+   "y": 2017,
+   "v": 10.62,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3276",
+   "y": 2017,
+   "v": 10.38,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3200",
+   "y": 2015,
+   "v": 7.35,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3271",
+   "y": 2015,
+   "v": 9.51,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3273",
+   "y": 2015,
+   "v": 10.19,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3275",
+   "y": 2015,
+   "v": 10.44,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "rls_jk",
+   "r": "3276",
+   "y": 2015,
+   "v": 10.16,
+   "s": "api-3200-189",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "tpt",
+   "r": "3674",
+   "y": 2026,
+   "v": 4.12,
+   "s": "api-3600-157",
+   "p": "Agustus 2026"
+  },
+  {
+   "i": "tpt",
+   "r": "3674",
+   "y": 2025,
+   "v": 4.13,
+   "s": "api-3600-157",
+   "p": "Agustus 2025"
+  },
+  {
+   "i": "tpt",
+   "r": "3674",
+   "y": 2024,
+   "v": 5.09,
+   "s": "api-3600-157",
+   "p": "Agustus 2024"
+  },
+  {
+   "i": "tpt",
+   "r": "3674",
+   "y": 2023,
+   "v": 5.81,
+   "s": "api-3600-157",
+   "p": "Agustus 2023"
+  },
+  {
+   "i": "tpt",
+   "r": "3674",
+   "y": 2022,
+   "v": 6.59,
+   "s": "api-3600-157",
+   "p": "Agustus 2022"
+  },
+  {
+   "i": "tpt",
+   "r": "3674",
+   "y": 2021,
+   "v": 8.6,
+   "s": "api-3600-157",
+   "p": "Agustus 2021"
+  },
+  {
+   "i": "tpt",
+   "r": "3674",
+   "y": 2020,
+   "v": 8.48,
+   "s": "api-3600-157",
+   "p": "Agustus 2020"
+  },
+  {
+   "i": "tpt",
+   "r": "3674",
+   "y": 2019,
+   "v": 4.78,
+   "s": "api-3600-157",
+   "p": "Agustus 2019"
+  },
+  {
+   "i": "tpt",
+   "r": "3674",
+   "y": 2018,
+   "v": 4.67,
+   "s": "api-3600-157",
+   "p": "Agustus 2018"
+  },
+  {
+   "i": "tpt",
+   "r": "3674",
+   "y": 2017,
+   "v": 6.83,
+   "s": "api-3600-157",
+   "p": "Agustus 2017"
+  },
+  {
+   "i": "tpt",
+   "r": "3674",
+   "y": 2015,
+   "v": 6.13,
+   "s": "api-3600-157",
+   "p": "Agustus 2015"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3674",
+   "y": 2026,
+   "v": 42.92,
+   "s": "api-3600-145",
+   "p": "Maret 2026"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3674",
+   "y": 2025,
+   "v": 44.61,
+   "s": "api-3600-145",
+   "p": "Maret 2025"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3674",
+   "y": 2024,
+   "v": 43.33,
+   "s": "api-3600-145",
+   "p": "Maret 2024"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3674",
+   "y": 2023,
+   "v": 46.31,
+   "s": "api-3600-145",
+   "p": "Maret 2023"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3674",
+   "y": 2022,
+   "v": 44.29,
+   "s": "api-3600-145",
+   "p": "Maret 2022"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3674",
+   "y": 2021,
+   "v": 44.57,
+   "s": "api-3600-145",
+   "p": "Maret 2021"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3674",
+   "y": 2020,
+   "v": 40.99,
+   "s": "api-3600-145",
+   "p": "Maret 2020"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3674",
+   "y": 2019,
+   "v": 29.16,
+   "s": "api-3600-145",
+   "p": "Maret 2019"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3674",
+   "y": 2018,
+   "v": 28.21,
+   "s": "api-3600-145",
+   "p": "Maret 2018"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3674",
+   "y": 2017,
+   "v": 28.73,
+   "s": "api-3600-145",
+   "p": "Maret 2017"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3674",
+   "y": 2016,
+   "v": 26.38,
+   "s": "api-3600-145",
+   "p": "Maret 2016"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3674",
+   "y": 2015,
+   "v": 25.89,
+   "s": "api-3600-145",
+   "p": "Maret 2015"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3674",
+   "y": 2026,
+   "v": 2.26,
+   "s": "api-0000-621",
+   "p": "Maret 2026"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3674",
+   "y": 2025,
+   "v": 2.39,
+   "s": "api-0000-621",
+   "p": "Maret 2025"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3674",
+   "y": 2024,
+   "v": 2.36,
+   "s": "api-0000-621",
+   "p": "Maret 2024"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3674",
+   "y": 2023,
+   "v": 2.57,
+   "s": "api-0000-621",
+   "p": "Maret 2023"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3674",
+   "y": 2022,
+   "v": 2.5,
+   "s": "api-0000-621",
+   "p": "Maret 2022"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3674",
+   "y": 2021,
+   "v": 2.57,
+   "s": "api-0000-621",
+   "p": "Maret 2021"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3674",
+   "y": 2020,
+   "v": 2.29,
+   "s": "api-0000-621",
+   "p": "Maret 2020"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3674",
+   "y": 2019,
+   "v": 1.68,
+   "s": "api-0000-621",
+   "p": "Maret 2019"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3674",
+   "y": 2018,
+   "v": 1.68,
+   "s": "api-0000-621",
+   "p": "Maret 2018"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3674",
+   "y": 2017,
+   "v": 1.76,
+   "s": "api-0000-621",
+   "p": "Maret 2017"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3674",
+   "y": 2016,
+   "v": 1.67,
+   "s": "api-0000-621",
+   "p": "Maret 2016"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3674",
+   "y": 2015,
+   "v": 1.69,
+   "s": "api-0000-621",
+   "p": "Maret 2015"
   }
  ]
 }
