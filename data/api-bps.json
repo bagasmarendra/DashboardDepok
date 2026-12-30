@@ -1,0 +1,5279 @@
+{
+ "status": {
+  "status": "sebagian",
+  "percobaanTerakhir": "2026-12-30T17:27:29.294Z",
+  "masalah": [
+   {
+    "sumber": "3276/33 miskin_persen, miskin_jumlah, garis_kemiskinan",
+    "pesan": "HTTP 429: Request rate limit exceeded. (list/model/data/domain/3276/var/33/th/116)"
+   },
+   {
+    "sumber": "3276/52 ipm, uhh, hls, rls, pengeluaran",
+    "pesan": "HTTP 429: Request rate limit exceeded. (list/model/data/domain/3276/var/52/th/126)"
+   },
+   {
+    "sumber": "3276/42 pdrb_adhb, pdrb_adhk",
+    "pesan": "Ada 15 tabel yang mirip, tentukan varId secara manual (45: Laju Indeks harga Implisit PDRB Menurut Lapangan Usaha; 59: Laju Indeks Implisit PDRB Kota Depok Menurut Lapangan Usaha; 83: PDRB Triwulanan Menurut Lapangan Usaha; 88: Distribusi PDRB Triwulanan Menurut Lapangan Usaha; 89: Laju Pertumbuhan (q-to-q) PDRB Triwulanan Menurut Lapangan Usaha)"
+   },
+   {
+    "sumber": "3276/165 nakes",
+    "pesan": "Tabel terbaca, tetapi tidak ada baris yang cocok dengan aturan di pipeline/sources.ts (baris: Sawangan, Bojongsari, Pancoran Mas, Cipayung, Sukmajaya, Cilodong; turunan: Dokter, Dokter Spesialis, Dokter Gigi, Dokter Gigi Spesialis, Perawat, Bidan; periode: Tahun)"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Sawangan / Jumlah / Tahun\" dan \"Bojongsari / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Bojongsari / Jumlah / Tahun\" dan \"Pancoran Mas / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Pancoran Mas / Jumlah / Tahun\" dan \"Cipayung / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Cipayung / Jumlah / Tahun\" dan \"Sukmajaya / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Sukmajaya / Jumlah / Tahun\" dan \"Cilodong / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Cilodong / Jumlah / Tahun\" dan \"Cimanggis / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Cimanggis / Jumlah / Tahun\" dan \"Tapos / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Tapos / Jumlah / Tahun\" dan \"Beji / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Beji / Jumlah / Tahun\" dan \"Limo / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Limo / Jumlah / Tahun\" dan \"Cinere / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Cinere / Jumlah / Tahun\" dan \"Kota Depok / Negeri / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Kota Depok / Negeri / Tahun\" dan \"Kota Depok / Swasta / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2024: lebih dari satu sel cocok (\"Kota Depok / Swasta / Tahun\" dan \"Kota Depok / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Sawangan / Jumlah / Tahun\" dan \"Bojongsari / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Bojongsari / Jumlah / Tahun\" dan \"Pancoran Mas / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Pancoran Mas / Jumlah / Tahun\" dan \"Cipayung / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Cipayung / Jumlah / Tahun\" dan \"Sukmajaya / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Sukmajaya / Jumlah / Tahun\" dan \"Cilodong / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Cilodong / Jumlah / Tahun\" dan \"Cimanggis / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Cimanggis / Jumlah / Tahun\" dan \"Tapos / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Tapos / Jumlah / Tahun\" dan \"Beji / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Beji / Jumlah / Tahun\" dan \"Limo / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Limo / Jumlah / Tahun\" dan \"Cinere / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Cinere / Jumlah / Tahun\" dan \"Kota Depok / Negeri / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Kota Depok / Negeri / Tahun\" dan \"Kota Depok / Swasta / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2023: lebih dari satu sel cocok (\"Kota Depok / Swasta / Tahun\" dan \"Kota Depok / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Sawangan / Jumlah / Tahun\" dan \"Bojongsari / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Bojongsari / Jumlah / Tahun\" dan \"Pancoran Mas / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Pancoran Mas / Jumlah / Tahun\" dan \"Cipayung / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Cipayung / Jumlah / Tahun\" dan \"Sukmajaya / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Sukmajaya / Jumlah / Tahun\" dan \"Cilodong / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Cilodong / Jumlah / Tahun\" dan \"Cimanggis / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Cimanggis / Jumlah / Tahun\" dan \"Tapos / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Tapos / Jumlah / Tahun\" dan \"Beji / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Beji / Jumlah / Tahun\" dan \"Limo / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Limo / Jumlah / Tahun\" dan \"Cinere / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Cinere / Jumlah / Tahun\" dan \"Kota Depok / Negeri / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Kota Depok / Negeri / Tahun\" dan \"Kota Depok / Swasta / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2022: lebih dari satu sel cocok (\"Kota Depok / Swasta / Tahun\" dan \"Kota Depok / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Sawangan / Jumlah / Tahun\" dan \"Bojongsari / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Bojongsari / Jumlah / Tahun\" dan \"Pancoran Mas / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Pancoran Mas / Jumlah / Tahun\" dan \"Cipayung / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Cipayung / Jumlah / Tahun\" dan \"Sukmajaya / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Sukmajaya / Jumlah / Tahun\" dan \"Cilodong / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Cilodong / Jumlah / Tahun\" dan \"Cimanggis / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Cimanggis / Jumlah / Tahun\" dan \"Tapos / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Tapos / Jumlah / Tahun\" dan \"Beji / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Beji / Jumlah / Tahun\" dan \"Limo / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Limo / Jumlah / Tahun\" dan \"Cinere / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Cinere / Jumlah / Tahun\" dan \"Kota Depok / Negeri / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Kota Depok / Negeri / Tahun\" dan \"Kota Depok / Swasta / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "sekolah 3276 2021: lebih dari satu sel cocok (\"Kota Depok / Swasta / Tahun\" dan \"Kota Depok / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/125 sekolah",
+    "pesan": "Tabel terbaca, tetapi tidak ada baris yang cocok dengan aturan di pipeline/sources.ts (baris: Sawangan, Bojongsari, Pancoran Mas, Cipayung, Sukmajaya, Cilodong; turunan: Negeri, Swasta, Jumlah; periode: Tahun)"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Sawangan / Jumlah / Tahun\" dan \"Bojongsari / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Bojongsari / Jumlah / Tahun\" dan \"Pancoran Mas / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Pancoran Mas / Jumlah / Tahun\" dan \"Cipayung / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Cipayung / Jumlah / Tahun\" dan \"Sukmajaya / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Sukmajaya / Jumlah / Tahun\" dan \"Cilodong / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Cilodong / Jumlah / Tahun\" dan \"Cimanggis / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Cimanggis / Jumlah / Tahun\" dan \"Tapos / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Tapos / Jumlah / Tahun\" dan \"Beji / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Beji / Jumlah / Tahun\" dan \"Limo / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Limo / Jumlah / Tahun\" dan \"Cinere / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Cinere / Jumlah / Tahun\" dan \"Kota Depok / Negeri / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Kota Depok / Negeri / Tahun\" dan \"Kota Depok / Swasta / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2024: lebih dari satu sel cocok (\"Kota Depok / Swasta / Tahun\" dan \"Kota Depok / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Sawangan / Jumlah / Tahun\" dan \"Bojongsari / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Bojongsari / Jumlah / Tahun\" dan \"Pancoran Mas / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Pancoran Mas / Jumlah / Tahun\" dan \"Cipayung / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Cipayung / Jumlah / Tahun\" dan \"Sukmajaya / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Sukmajaya / Jumlah / Tahun\" dan \"Cilodong / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Cilodong / Jumlah / Tahun\" dan \"Cimanggis / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Cimanggis / Jumlah / Tahun\" dan \"Tapos / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Tapos / Jumlah / Tahun\" dan \"Beji / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Beji / Jumlah / Tahun\" dan \"Limo / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Limo / Jumlah / Tahun\" dan \"Cinere / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Cinere / Jumlah / Tahun\" dan \"Kota Depok / Negeri / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Kota Depok / Negeri / Tahun\" dan \"Kota Depok / Swasta / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2023: lebih dari satu sel cocok (\"Kota Depok / Swasta / Tahun\" dan \"Kota Depok / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Sawangan / Jumlah / Tahun\" dan \"Bojongsari / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Bojongsari / Jumlah / Tahun\" dan \"Pancoran Mas / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Pancoran Mas / Jumlah / Tahun\" dan \"Cipayung / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Cipayung / Jumlah / Tahun\" dan \"Sukmajaya / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Sukmajaya / Jumlah / Tahun\" dan \"Cilodong / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Cilodong / Jumlah / Tahun\" dan \"Cimanggis / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Cimanggis / Jumlah / Tahun\" dan \"Tapos / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Tapos / Jumlah / Tahun\" dan \"Beji / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Beji / Jumlah / Tahun\" dan \"Limo / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Limo / Jumlah / Tahun\" dan \"Cinere / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Cinere / Jumlah / Tahun\" dan \"Kota Depok / Negeri / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Kota Depok / Negeri / Tahun\" dan \"Kota Depok / Swasta / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "murid 3276 2022: lebih dari satu sel cocok (\"Kota Depok / Swasta / Tahun\" dan \"Kota Depok / Jumlah / Tahun\"), tidak dipakai agar tidak salah pilih"
+   },
+   {
+    "sumber": "3276/139 murid",
+    "pesan": "Tabel terbaca, tetapi tidak ada baris yang cocok dengan aturan di pipeline/sources.ts (baris: Sawangan, Bojongsari, Pancoran Mas, Cipayung, Sukmajaya, Cilodong; turunan: Negeri, Swasta, Jumlah; periode: Tahun)"
+   },
+   {
+    "sumber": "3200/36 penduduk",
+    "pesan": "HTTP 429: Request rate limit exceeded. (list/model/var/domain/3200)"
+   },
+   {
+    "sumber": "3600/157 tpt",
+    "pesan": "HTTP 429: Request rate limit exceeded. (list/model/var/domain/3600)"
+   },
+   {
+    "sumber": "0000/621 miskin_persen",
+    "pesan": "HTTP 429: Request rate limit exceeded. (list/model/var/domain/0000)"
+   }
+  ],
+  "suksesTerakhir": "2026-12-30T17:27:29.294Z",
+  "pesan": "6 dari 32 tabel berhasil diambil"
+ },
+ "sumber": {
+  "api-3276-333": {
+   "id": "api-3276-333",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:27:29.294Z",
+   "judul": "Jumlah Penduduk Menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzMzIzI=/tabel.html",
+   "diperbarui": "2026-02-27 12:52:14"
+  },
+  "api-3276-336": {
+   "id": "api-3276-336",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:27:29.294Z",
+   "judul": "Kepadatan Penduduk Menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzM2IzI=/tabel.html",
+   "diperbarui": "2026-02-27 01:02:08"
+  },
+  "api-3276-34": {
+   "id": "api-3276-34",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:27:29.294Z",
+   "judul": "Jumlah Penduduk Menurut Kelompok Umur dan Jenis Kelamin di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzQjMg==/tabel.html",
+   "diperbarui": "2026-02-27 01:09:33"
+  },
+  "api-3276-33": {
+   "id": "api-3276-33",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:27:29.294Z",
+   "judul": "Angka Kemiskinan",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzMjMg==/tabel.html",
+   "diperbarui": "2023-12-20 04:01:22"
+  },
+  "api-3276-77": {
+   "id": "api-3276-77",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:27:29.294Z",
+   "judul": "Jumlah Rumah Sakit Umum menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/NzcjMg==/tabel.html",
+   "diperbarui": "2026-02-28 02:22:37"
+  },
+  "api-3276-166": {
+   "id": "api-3276-166",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:27:29.294Z",
+   "judul": "Jumlah Rumah Sakit Khusus Menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY2IzI=/tabel.html",
+   "diperbarui": "2026-02-28 02:26:10"
+  },
+  "api-3276-167": {
+   "id": "api-3276-167",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:27:29.294Z",
+   "judul": "Jumlah Puskesmas Menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY3IzI=/tabel.html",
+   "diperbarui": "2026-02-28 02:35:15"
+  },
+  "api-3276-165": {
+   "id": "api-3276-165",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:27:29.294Z",
+   "judul": "Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY1IzI=/tabel.html",
+   "diperbarui": "2026-02-28 02:21:06"
+  },
+  "api-3276-125": {
+   "id": "api-3276-125",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:27:29.294Z",
+   "judul": "Jumlah Sekolah, Sekolah Dasar (SD) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTI1IzI=/tabel.html",
+   "diperbarui": "2025-03-01 12:34:04"
+  },
+  "api-3276-139": {
+   "id": "api-3276-139",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:27:29.294Z",
+   "judul": "Jumlah Murid Sekolah Menengah Pertama (SMP) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTM5IzI=/tabel.html",
+   "diperbarui": "2025-03-01 12:50:47"
+  },
+  "api-3276-52": {
+   "id": "api-3276-52",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-30T17:21:27.791Z",
+   "judul": "Indeks Pembangunan Manusia (IPM) Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/NTIjMg==/tabel.html",
+   "diperbarui": "2026-11-05 14:06:53"
+  }
+ },
+ "observasi": [
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 206515,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Sawangan"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 151911,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Bojongsari"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 254370,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Pancoran Mas"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 190849,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Cipayung"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 253712,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Sukmajaya"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 187319,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Cilodong"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 247999,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Cimanggis"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 279577,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Tapos"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 168484,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Beji"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 127509,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Limo"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 99716,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Cinere"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 202456,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Sawangan"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 149829,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Bojongsari"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 254701,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Pancoran Mas"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 188488,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Cipayung"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 255723,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Sukmajaya"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 184950,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Cilodong"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 251002,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Cimanggis"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 278704,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Tapos"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 170627,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Beji"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 126167,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Limo"
+   }
+  },
+  {
+   "i": "penduduk_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 100988,
+   "s": "api-3276-333",
+   "d": {
+    "kecamatan": "Cinere"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 7922,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Sawangan"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 7826,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Bojongsari"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 14093,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Pancoran Mas"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 16785,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Cipayung"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 14606,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Sukmajaya"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 12179,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Cilodong"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 11387,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Cimanggis"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 8363,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Tapos"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 11516,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Beji"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 10724,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Limo"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2025,
+   "v": 9470,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Cinere"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 7766,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Sawangan"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 7719,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Bojongsari"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 14111,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Pancoran Mas"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 16578,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Cipayung"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 14722,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Sukmajaya"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 12025,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Cilodong"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 11524,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Cimanggis"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 8337,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Tapos"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 11663,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Beji"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 10611,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Limo"
+   }
+  },
+  {
+   "i": "kepadatan_kecamatan",
+   "r": "3276",
+   "y": 2024,
+   "v": 9591,
+   "s": "api-3276-336",
+   "d": {
+    "kecamatan": "Cinere"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 83738,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "0–4",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 80415,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "0–4",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 86026,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "5–9",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 81680,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "5–9",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 82939,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "10–14",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 80127,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "10–14",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 89503,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "15–19",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 83820,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "15–19",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 82168,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "20–24",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 78241,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "20–24",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 79349,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "25–29",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 76792,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "25–29",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 82630,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "30–34",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 84288,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "30–34",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 86895,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "35–39",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 89202,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "35–39",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 86060,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "40–44",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 85994,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "40–44",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 85407,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "45–49",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 83066,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "45–49",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 74404,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "50–54",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 72628,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "50–54",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 61255,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "55–59",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 60947,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "55–59",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 45661,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "60–64",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 47472,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "60–64",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 30670,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "65–69",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 33472,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "65–69",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 19377,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "70–74",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 22089,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "70–74",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 13748,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "75+",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2025,
+   "v": 17898,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "75+",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_jk",
+   "r": "3276",
+   "y": 2025,
+   "v": 1089830,
+   "s": "api-3276-34",
+   "d": {
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_jk",
+   "r": "3276",
+   "y": 2025,
+   "v": 1078131,
+   "s": "api-3276-34",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 85575,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "0–4",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 81966,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "0–4",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 84943,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "5–9",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 80925,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "5–9",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 84709,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "10–14",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 81290,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "10–14",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 90105,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "15–19",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 84130,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "15–19",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 82955,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "20–24",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 79390,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "20–24",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 81380,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "25–29",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 79780,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "25–29",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 85002,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "30–34",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 86772,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "30–34",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 87868,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "35–39",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 89734,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "35–39",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 86989,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "40–44",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 86206,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "40–44",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 84646,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "45–49",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 81953,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "45–49",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 72575,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "50–54",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 70743,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "50–54",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 59060,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "55–59",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 58731,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "55–59",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 43343,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "60–64",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 45010,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "60–64",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 29027,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "65–69",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 31536,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "65–69",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 18085,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "70–74",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 20473,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "70–74",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 12497,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "75+",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2024,
+   "v": 16237,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "75+",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_jk",
+   "r": "3276",
+   "y": 2024,
+   "v": 1088759,
+   "s": "api-3276-34",
+   "d": {
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_jk",
+   "r": "3276",
+   "y": 2024,
+   "v": 1074876,
+   "s": "api-3276-34",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 86501,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "0–4",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 82541,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "0–4",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 83968,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "5–9",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 80408,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "5–9",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 86585,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "10–14",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 82318,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "10–14",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 89555,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "15–19",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 83688,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "15–19",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 83100,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "20–24",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 79829,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "20–24",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 82433,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "25–29",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 81621,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "25–29",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 86289,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "30–34",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 88166,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "30–34",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 87893,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "35–39",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 89302,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "35–39",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 87510,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "40–44",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 86064,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "40–44",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 83018,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "45–49",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 80196,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "45–49",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 70565,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "50–54",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 68670,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "50–54",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 56627,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "55–59",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 56362,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "55–59",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 40940,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "60–64",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 42458,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "60–64",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 27527,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "65–69",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 29736,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "65–69",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 16633,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "70–74",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 18752,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "70–74",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 11397,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "75+",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2023,
+   "v": 14751,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "75+",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_jk",
+   "r": "3276",
+   "y": 2023,
+   "v": 1080541,
+   "s": "api-3276-34",
+   "d": {
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_jk",
+   "r": "3276",
+   "y": 2023,
+   "v": 1064859,
+   "s": "api-3276-34",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 87995,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "0–4",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 83443,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "0–4",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 83649,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "5–9",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 80328,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "5–9",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 89367,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "10–14",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 83330,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "10–14",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 86030,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "15–19",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 81314,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "15–19",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 82705,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "20–24",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 79463,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "20–24",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 84801,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "25–29",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 84902,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "25–29",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 88376,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "30–34",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 90258,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "30–34",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 89354,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "35–39",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 88939,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "35–39",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 89339,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "40–44",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 86128,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "40–44",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 80316,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "45–49",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 77681,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "45–49",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 67825,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "50–54",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 66225,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "50–54",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 52641,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "55–59",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 53235,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "55–59",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 37574,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "60–64",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 39425,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "60–64",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 25912,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "65–69",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 27664,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "65–69",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 14307,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "70–74",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 16042,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "70–74",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 10982,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "75+",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2022,
+   "v": 13799,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "75+",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_jk",
+   "r": "3276",
+   "y": 2022,
+   "v": 1071173,
+   "s": "api-3276-34",
+   "d": {
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_jk",
+   "r": "3276",
+   "y": 2022,
+   "v": 1052176,
+   "s": "api-3276-34",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 113507,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "0–4",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 107144,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "0–4",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 105500,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "5–9",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 101885,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "5–9",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 92691,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "10–14",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 88250,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "10–14",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 95481,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "15–19",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 99384,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "15–19",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 109340,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "20–24",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 110287,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "20–24",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 109699,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "25–29",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 113702,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "25–29",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 114708,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "30–34",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 112959,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "30–34",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 108353,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "35–39",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 107716,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "35–39",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 103382,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "40–44",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 99970,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "40–44",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 86874,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "45–49",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 85003,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "45–49",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 70482,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "50–54",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 69263,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "50–54",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 54152,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "55–59",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 53806,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "55–59",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 36684,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "60–64",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 35971,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "60–64",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 25291,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "65–69",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 22454,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "65–69",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 13093,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "70–74",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 12866,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "70–74",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 9881,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "75+",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2020,
+   "v": 14408,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "75+",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_jk",
+   "r": "3276",
+   "y": 2020,
+   "v": 1249118,
+   "s": "api-3276-34",
+   "d": {
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_jk",
+   "r": "3276",
+   "y": 2020,
+   "v": 1235068,
+   "s": "api-3276-34",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 111748,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "0–4",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 105472,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "0–4",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 103348,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "5–9",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 99409,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "5–9",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 89973,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "10–14",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 85809,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "10–14",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 93394,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "15–19",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 97379,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "15–19",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 106985,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "20–24",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 108033,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "20–24",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 106760,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "25–29",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 110477,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "25–29",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 111690,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "30–34",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 109919,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "30–34",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 106307,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "35–39",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 105833,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "35–39",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 100289,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "40–44",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 96398,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "40–44",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 83491,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "45–49",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 81369,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "45–49",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 66856,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "50–54",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 65634,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "50–54",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 51027,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "55–59",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 50554,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "55–59",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 34398,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "60–64",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 33463,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "60–64",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 23343,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "65–69",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 20620,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "65–69",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 12033,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "70–74",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 12089,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "70–74",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 9245,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "75+",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2019,
+   "v": 13481,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "75+",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_jk",
+   "r": "3276",
+   "y": 2019,
+   "v": 1210887,
+   "s": "api-3276-34",
+   "d": {
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_jk",
+   "r": "3276",
+   "y": 2019,
+   "v": 1195939,
+   "s": "api-3276-34",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 109966,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "0–4",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 103767,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "0–4",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 100697,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "5–9",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 96549,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "5–9",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 87696,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "10–14",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 83718,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "10–14",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 91501,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "15–19",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 95458,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "15–19",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 104312,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "20–24",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 105490,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "20–24",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 104054,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "25–29",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 107403,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "25–29",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 108808,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "30–34",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 107345,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "30–34",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 104003,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "35–39",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 103476,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "35–39",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 97303,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "40–44",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 92854,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "40–44",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 79966,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "45–49",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 77656,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "45–49",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 63256,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "50–54",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 62079,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "50–54",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 48152,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "55–59",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 47478,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "55–59",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 32132,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "60–64",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 30911,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "60–64",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 21436,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "65–69",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 19091,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "65–69",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 11192,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "70–74",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 11348,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "70–74",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 8628,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "75+",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2018,
+   "v": 12608,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "75+",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_jk",
+   "r": "3276",
+   "y": 2018,
+   "v": 1173102,
+   "s": "api-3276-34",
+   "d": {
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_jk",
+   "r": "3276",
+   "y": 2018,
+   "v": 1157231,
+   "s": "api-3276-34",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 108128,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "0–4",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 102027,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "0–4",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 97940,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "5–9",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 93534,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "5–9",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 85520,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "10–14",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 81803,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "10–14",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 89697,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "15–19",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 93563,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "15–19",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 101364,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "20–24",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 102720,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "20–24",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 101512,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "25–29",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 104525,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "25–29",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 106157,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "30–34",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 105024,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "30–34",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 101647,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "35–39",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 100806,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "35–39",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 94012,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "40–44",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 89260,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "40–44",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 76327,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "45–49",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 73919,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "45–49",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 59735,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "50–54",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 58636,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "50–54",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 45438,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "55–59",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 44497,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "55–59",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 29889,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "60–64",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 28425,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "60–64",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 19636,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "65–69",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 17795,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "65–69",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 10504,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "70–74",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 10654,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "70–74",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 8033,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "75+",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2017,
+   "v": 11786,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "75+",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_jk",
+   "r": "3276",
+   "y": 2017,
+   "v": 1135539,
+   "s": "api-3276-34",
+   "d": {
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_jk",
+   "r": "3276",
+   "y": 2017,
+   "v": 1118974,
+   "s": "api-3276-34",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 106258,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "0–4",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 100266,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "0–4",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 95138,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "5–9",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 90605,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "5–9",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 83552,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "10–14",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 79953,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "10–14",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 87813,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "15–19",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 91638,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "15–19",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 98317,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "20–24",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 99791,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "20–24",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 98953,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "25–29",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 101606,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "25–29",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 103697,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "30–34",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 102967,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "30–34",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 99150,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "35–39",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 97936,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "35–39",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 90670,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "40–44",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 85669,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "40–44",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 72649,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "45–49",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 70225,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "45–49",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 56397,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "50–54",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 55335,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "50–54",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 42798,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "55–59",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 41538,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "55–59",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 27689,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "60–64",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 26150,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "60–64",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 18040,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "65–69",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 16630,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "65–69",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 9883,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "70–74",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 10022,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "70–74",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 7469,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "75+",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2016,
+   "v": 11009,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "75+",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_jk",
+   "r": "3276",
+   "y": 2016,
+   "v": 1098473,
+   "s": "api-3276-34",
+   "d": {
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_jk",
+   "r": "3276",
+   "y": 2016,
+   "v": 1081340,
+   "s": "api-3276-34",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 104353,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "0–4",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 98478,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "0–4",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 92320,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "5–9",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 87579,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "5–9",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 81604,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "10–14",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 78192,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "10–14",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 85866,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "15–19",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 89744,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "15–19",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 95383,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "20–24",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 96824,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "20–24",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 96283,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "25–29",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 98720,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "25–29",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 101330,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "30–34",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 100883,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "30–34",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 96726,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "35–39",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 95061,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "35–39",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 87119,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "40–44",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 81976,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "40–44",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 68975,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "45–49",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 66600,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "45–49",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 53298,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "50–54",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 52182,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "50–54",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 40163,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "55–59",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 38543,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "55–59",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 25546,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "60–64",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 24177,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "60–64",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 16705,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "65–69",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 15528,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "65–69",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 9264,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "70–74",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 9457,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "70–74",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 6954,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "75+",
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_umur",
+   "r": "3276",
+   "y": 2015,
+   "v": 10269,
+   "s": "api-3276-34",
+   "d": {
+    "umur": "75+",
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "penduduk_jk",
+   "r": "3276",
+   "y": 2015,
+   "v": 1061889,
+   "s": "api-3276-34",
+   "d": {
+    "jk": "Laki-laki"
+   }
+  },
+  {
+   "i": "penduduk_jk",
+   "r": "3276",
+   "y": 2015,
+   "v": 1044213,
+   "s": "api-3276-34",
+   "d": {
+    "jk": "Perempuan"
+   }
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3276",
+   "y": 2023,
+   "v": 2.38,
+   "s": "api-3276-33",
+   "p": "Maret 2023"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3276",
+   "y": 2023,
+   "v": 61.95,
+   "s": "api-3276-33",
+   "p": "Maret 2023"
+  },
+  {
+   "i": "garis_kemiskinan",
+   "r": "3276",
+   "y": 2023,
+   "v": 804984,
+   "s": "api-3276-33",
+   "p": "Maret 2023"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3276",
+   "y": 2022,
+   "v": 2.53,
+   "s": "api-3276-33",
+   "p": "Maret 2022"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3276",
+   "y": 2022,
+   "v": 64.36,
+   "s": "api-3276-33",
+   "p": "Maret 2022"
+  },
+  {
+   "i": "garis_kemiskinan",
+   "r": "3276",
+   "y": 2022,
+   "v": 744771,
+   "s": "api-3276-33",
+   "p": "Maret 2022"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3276",
+   "y": 2021,
+   "v": 2.58,
+   "s": "api-3276-33",
+   "p": "Maret 2021"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3276",
+   "y": 2021,
+   "v": 63.86,
+   "s": "api-3276-33",
+   "p": "Maret 2021"
+  },
+  {
+   "i": "garis_kemiskinan",
+   "r": "3276",
+   "y": 2021,
+   "v": 705084,
+   "s": "api-3276-33",
+   "p": "Maret 2021"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3276",
+   "y": 2020,
+   "v": 2.45,
+   "s": "api-3276-33",
+   "p": "Maret 2020"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3276",
+   "y": 2020,
+   "v": 60.43,
+   "s": "api-3276-33",
+   "p": "Maret 2020"
+  },
+  {
+   "i": "garis_kemiskinan",
+   "r": "3276",
+   "y": 2020,
+   "v": 688194,
+   "s": "api-3276-33",
+   "p": "Maret 2020"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3276",
+   "y": 2019,
+   "v": 2.07,
+   "s": "api-3276-33",
+   "p": "Maret 2019"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3276",
+   "y": 2019,
+   "v": 49.35,
+   "s": "api-3276-33",
+   "p": "Maret 2019"
+  },
+  {
+   "i": "garis_kemiskinan",
+   "r": "3276",
+   "y": 2019,
+   "v": 644860,
+   "s": "api-3276-33",
+   "p": "Maret 2019"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3276",
+   "y": 2018,
+   "v": 2.14,
+   "s": "api-3276-33",
+   "p": "Maret 2018"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3276",
+   "y": 2018,
+   "v": 49.39,
+   "s": "api-3276-33",
+   "p": "Maret 2018"
+  },
+  {
+   "i": "garis_kemiskinan",
+   "r": "3276",
+   "y": 2018,
+   "v": 615255,
+   "s": "api-3276-33",
+   "p": "Maret 2018"
+  },
+  {
+   "i": "miskin_persen",
+   "r": "3276",
+   "y": 2017,
+   "v": 2.34,
+   "s": "api-3276-33",
+   "p": "Maret 2017"
+  },
+  {
+   "i": "miskin_jumlah",
+   "r": "3276",
+   "y": 2017,
+   "v": 52.34,
+   "s": "api-3276-33",
+   "p": "Maret 2017"
+  },
+  {
+   "i": "garis_kemiskinan",
+   "r": "3276",
+   "y": 2017,
+   "v": 556470,
+   "s": "api-3276-33",
+   "p": "Maret 2017"
+  },
+  {
+   "i": "rs_umum",
+   "r": "3276",
+   "y": 2025,
+   "v": 24,
+   "s": "api-3276-77"
+  },
+  {
+   "i": "rs_umum",
+   "r": "3276",
+   "y": 2024,
+   "v": 23,
+   "s": "api-3276-77"
+  },
+  {
+   "i": "rs_umum",
+   "r": "3276",
+   "y": 2023,
+   "v": 23,
+   "s": "api-3276-77"
+  },
+  {
+   "i": "rs_umum",
+   "r": "3276",
+   "y": 2022,
+   "v": 22,
+   "s": "api-3276-77"
+  },
+  {
+   "i": "rs_khusus",
+   "r": "3276",
+   "y": 2025,
+   "v": 4,
+   "s": "api-3276-166"
+  },
+  {
+   "i": "rs_khusus",
+   "r": "3276",
+   "y": 2025,
+   "v": 1,
+   "s": "api-3276-166",
+   "d": {
+    "kecamatan": "Pancoran Mas"
+   }
+  },
+  {
+   "i": "rs_khusus",
+   "r": "3276",
+   "y": 2025,
+   "v": 2,
+   "s": "api-3276-166",
+   "d": {
+    "kecamatan": "Cimanggis"
+   }
+  },
+  {
+   "i": "rs_khusus",
+   "r": "3276",
+   "y": 2025,
+   "v": 1,
+   "s": "api-3276-166",
+   "d": {
+    "kecamatan": "Cinere"
+   }
+  },
+  {
+   "i": "rs_khusus",
+   "r": "3276",
+   "y": 2024,
+   "v": 4,
+   "s": "api-3276-166"
+  },
+  {
+   "i": "rs_khusus",
+   "r": "3276",
+   "y": 2024,
+   "v": 1,
+   "s": "api-3276-166",
+   "d": {
+    "kecamatan": "Pancoran Mas"
+   }
+  },
+  {
+   "i": "rs_khusus",
+   "r": "3276",
+   "y": 2024,
+   "v": 2,
+   "s": "api-3276-166",
+   "d": {
+    "kecamatan": "Cimanggis"
+   }
+  },
+  {
+   "i": "rs_khusus",
+   "r": "3276",
+   "y": 2024,
+   "v": 1,
+   "s": "api-3276-166",
+   "d": {
+    "kecamatan": "Cinere"
+   }
+  },
+  {
+   "i": "rs_khusus",
+   "r": "3276",
+   "y": 2023,
+   "v": 4,
+   "s": "api-3276-166"
+  },
+  {
+   "i": "rs_khusus",
+   "r": "3276",
+   "y": 2023,
+   "v": 1,
+   "s": "api-3276-166",
+   "d": {
+    "kecamatan": "Pancoran Mas"
+   }
+  },
+  {
+   "i": "rs_khusus",
+   "r": "3276",
+   "y": 2023,
+   "v": 2,
+   "s": "api-3276-166",
+   "d": {
+    "kecamatan": "Cimanggis"
+   }
+  },
+  {
+   "i": "rs_khusus",
+   "r": "3276",
+   "y": 2023,
+   "v": 1,
+   "s": "api-3276-166",
+   "d": {
+    "kecamatan": "Cinere"
+   }
+  },
+  {
+   "i": "rs_khusus",
+   "r": "3276",
+   "y": 2022,
+   "v": 4,
+   "s": "api-3276-166"
+  },
+  {
+   "i": "rs_khusus",
+   "r": "3276",
+   "y": 2022,
+   "v": 1,
+   "s": "api-3276-166",
+   "d": {
+    "kecamatan": "Pancoran Mas"
+   }
+  },
+  {
+   "i": "rs_khusus",
+   "r": "3276",
+   "y": 2022,
+   "v": 2,
+   "s": "api-3276-166",
+   "d": {
+    "kecamatan": "Cimanggis"
+   }
+  },
+  {
+   "i": "rs_khusus",
+   "r": "3276",
+   "y": 2022,
+   "v": 1,
+   "s": "api-3276-166",
+   "d": {
+    "kecamatan": "Cinere"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2025,
+   "v": 38,
+   "s": "api-3276-167"
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2025,
+   "v": 5,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Sawangan"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2025,
+   "v": 2,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Bojongsari"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2025,
+   "v": 4,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Pancoran Mas"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2025,
+   "v": 2,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Cipayung"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2025,
+   "v": 4,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Sukmajaya"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2025,
+   "v": 3,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Cilodong"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2025,
+   "v": 6,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Cimanggis"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2025,
+   "v": 6,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Tapos"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2025,
+   "v": 4,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Beji"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2025,
+   "v": 1,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Limo"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2025,
+   "v": 1,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Cinere"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2024,
+   "v": 38,
+   "s": "api-3276-167"
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2024,
+   "v": 5,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Sawangan"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2024,
+   "v": 2,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Bojongsari"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2024,
+   "v": 4,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Pancoran Mas"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2024,
+   "v": 2,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Cipayung"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2024,
+   "v": 4,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Sukmajaya"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2024,
+   "v": 3,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Cilodong"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2024,
+   "v": 6,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Cimanggis"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2024,
+   "v": 6,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Tapos"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2024,
+   "v": 4,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Beji"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2024,
+   "v": 1,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Limo"
+   }
+  },
+  {
+   "i": "puskesmas",
+   "r": "3276",
+   "y": 2024,
+   "v": 1,
+   "s": "api-3276-167",
+   "d": {
+    "kecamatan": "Cinere"
+   }
+  },
+  {
+   "i": "uhh",
+   "r": "3276",
+   "y": 2026,
+   "v": 76.62,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "hls",
+   "r": "3276",
+   "y": 2026,
+   "v": 14.22,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "rls",
+   "r": "3276",
+   "y": 2026,
+   "v": 12.16,
+   "s": "api-3276-52"
+  },
+  {
+   "i": "pengeluaran",
+   "r": "3276",
+   "y": 2026,
+   "v": 17764,
+   "s": "api-3276-52"
+  }
+ ]
+}
