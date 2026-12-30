@@ -1,5 +1,6 @@
 /**
- * Klien WebAPI BPS (https://webapi.bps.go.id/v1/api).
+ * Klien WebAPI BPS (https://webapi.bps.go.id/v1/api), mengikuti https://webapi.bps.go.id/documentation/:
+ * parameter wajib berada di alamat, kunci di segmen terakhir, parameter opsional sebagai query string.
  * Hanya dipakai di sisi build/GitHub Actions. Jangan pernah diimpor dari src/ supaya
  * kunci API tidak ikut terkirim ke browser.
  */
@@ -65,14 +66,15 @@ export class BpsClient {
   }
 
   /** Permintaan dijalankan berurutan dengan jeda, agar tidak membebani server BPS. */
-  private get<T>(segmen: string): Promise<T> {
-    const jalan = this.antrean.then(() => this.ambil<T>(segmen));
+  private get<T>(segmen: string, query: Record<string, string | number> = {}): Promise<T> {
+    const jalan = this.antrean.then(() => this.ambil<T>(segmen, query));
     this.antrean = jalan.catch(() => undefined).then(() => tunggu(this.o.jedaMs));
     return jalan;
   }
 
-  private async ambil<T>(segmen: string): Promise<T> {
-    const url = `${BASE}/${segmen}/key/${encodeURIComponent(this.o.apiKey)}/`;
+  private async ambil<T>(segmen: string, query: Record<string, string | number>): Promise<T> {
+    const q = new URLSearchParams({ lang: 'ind', ...Object.fromEntries(Object.entries(query).map(([k, v]) => [k, String(v)])) });
+    const url = `${BASE}/${segmen}/key/${encodeURIComponent(this.o.apiKey)}?${q}`;
     let terakhir: BpsError | undefined;
     for (let ke = 1; ke <= this.o.percobaan; ke++) {
       try {
@@ -92,6 +94,8 @@ export class BpsClient {
           );
         }
         const pesan = String((isi as { message?: unknown }).message ?? '');
+        // Hasil kosong juga berstatus "Error"; pembedanya data-availability.
+        if ((isi as TabelDinamis)['data-availability'] === 'not-available') throw new BpsError('kosong', `Data tidak tersedia (${segmen})`);
         if ((isi as { status?: string }).status !== 'OK') {
           const soalKunci = res.status === 401 || /\bkey\b|token/i.test(pesan);
           throw new BpsError(soalKunci ? 'kunci' : 'ditolak', this.samarkan(`HTTP ${res.status}: ${pesan || 'status bukan OK'} (${segmen})`));
@@ -99,8 +103,8 @@ export class BpsClient {
         return isi as T;
       } catch (e) {
         terakhir = e instanceof BpsError ? e : new BpsError('jaringan', this.samarkan(`${(e as Error).message} (${segmen})`));
-        // Kunci salah tidak akan membaik dengan mencoba lagi.
-        if (terakhir.jenis === 'kunci') break;
+        // Kunci salah atau data kosong tidak akan berubah dengan mencoba lagi.
+        if (terakhir.jenis === 'kunci' || terakhir.jenis === 'kosong') break;
         if (ke < this.o.percobaan) await tunggu(1000 * 2 ** (ke - 1));
       }
     }
@@ -108,27 +112,32 @@ export class BpsClient {
   }
 
   /** Ambil semua halaman dari endpoint daftar. */
-  private async daftar<T>(segmen: string): Promise<T[]> {
+  private async daftar<T>(segmen: string, query: Record<string, string | number> = {}): Promise<T[]> {
     const hasil: T[] = [];
     for (let hal = 1, jumlah = 1; hal <= jumlah; hal++) {
-      const r = await this.get<{ data?: [{ pages?: number }, T[]] | '' }>(`${segmen}/page/${hal}`);
+      const r = await this.get<{ data?: [{ page?: number; pages?: number }, T[]] | '' }>(segmen, { ...query, page: hal }).catch((e) => {
+        if (e instanceof BpsError && e.jenis === 'kosong') return { data: '' as const };
+        throw e;
+      });
       if (!Array.isArray(r.data) || !Array.isArray(r.data[1])) break;
+      // Bila server mengabaikan nomor halaman, daftar akan berisi halaman pertama berulang-ulang.
+      if (r.data[0]?.page !== undefined && Number(r.data[0].page) !== hal) throw new BpsError('format', `Diminta halaman ${hal}, dijawab halaman ${r.data[0].page} (${segmen})`);
       hasil.push(...r.data[1]);
-      jumlah = Math.min(Number(r.data[0]?.pages ?? 1), 200);
+      jumlah = Math.min(Number(r.data[0]?.pages ?? 1), 1000);
     }
     return hasil;
   }
 
   variabel(domain: string): Promise<InfoVariabel[]> {
-    return this.daftar<InfoVariabel>(`list/model/var/lang/ind/domain/${domain}`);
+    return this.daftar<InfoVariabel>(`list/model/var/domain/${domain}`);
   }
 
   periode(domain: string, varId: number): Promise<{ th_id: number; th: string }[]> {
-    return this.daftar(`list/model/th/lang/ind/domain/${domain}/var/${varId}`);
+    return this.daftar(`list/model/th/domain/${domain}`, { var: varId });
   }
 
   async data(domain: string, varId: number, thId: number): Promise<TabelDinamis> {
-    const r = await this.get<TabelDinamis>(`list/model/data/lang/ind/domain/${domain}/var/${varId}/th/${thId}`);
+    const r = await this.get<TabelDinamis>(`list/model/data/domain/${domain}/var/${varId}/th/${thId}`);
     if (r['data-availability'] && r['data-availability'] !== 'available') {
       throw new BpsError('kosong', `Data tidak tersedia (domain ${domain}, var ${varId}, th ${thId})`);
     }

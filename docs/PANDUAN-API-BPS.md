@@ -1,6 +1,6 @@
 # Panduan API BPS
 
-> **Status:** integrasi sudah ditulis dan diuji dengan jawaban tiruan, tetapi **belum pernah dijalankan terhadap API BPS asli** karena kunci API belum tersedia saat pengembangan. Jalankan langkah di bawah, lalu periksa hasilnya di halaman **Tentang Data**.
+> **Status:** alamat dan bentuk jawaban sudah disesuaikan dengan [dokumentasi resmi BPS](https://webapi.bps.go.id/documentation/), dan server BPS sudah terbukti merespons (kunci salah dijawab "Invalid API KEY"). **Pengambilan data dengan kunci yang sah belum pernah dicoba.** Setelah memasang kunci, periksa hasilnya di halaman **Tentang Data**.
 
 ## Memasang kunci
 
@@ -32,7 +32,7 @@ Kedua berkas ini tidak berisi kunci dan aman di-commit.
 | Gejala | Kemungkinan penyebab | Tindakan |
 | --- | --- | --- |
 | Status "API BPS belum dihubungkan" | Secret belum ada, atau workflow belum dijalankan setelah secret dipasang | Pastikan namanya persis `BPS_API_KEY`, lalu jalankan workflow secara manual |
-| Pesan memuat "key" atau "token" | Kunci salah, belum aktif, atau tersalin dengan spasi | Salin ulang kunci dari situs BPS dan perbarui secret |
+| Pesan "Invalid API KEY" atau "key must be alphanumeric" | Kunci salah, belum aktif, atau tersalin dengan spasi | Salin ulang kunci dari situs BPS dan perbarui secret |
 | HTTP 403 atau batas waktu habis di GitHub Actions, tetapi berhasil di komputer sendiri | Server BPS menolak alamat IP GitHub | Jalankan `npm run data:fetch` di komputer sendiri, commit folder `data/`, lalu push. Situs akan terbit dengan data baru |
 | Sebagian tabel "tidak tersedia" | BPS belum mengisi tabel itu untuk tahun tersebut | Tidak perlu tindakan. Dashboard memakai data terakhir atau menulis "belum tersedia" |
 | "Tidak ada tabel berjudul…", "Ada beberapa tabel yang mirip", atau "tidak ada baris yang cocok" | BPS mengubah nomor atau nama tabel | Cari tabel yang benar di `data/katalog-variabel.json`, lalu perbarui `varId` atau `judul` di `pipeline/sources.ts` |

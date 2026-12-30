@@ -102,6 +102,33 @@ describe('klien dan pengambilan', () => {
     expect(k.message).not.toContain('RAHASIA');
   });
 
+  it('mengenali jawaban kunci salah yang asli dari BPS', async () => {
+    const e = await klien(balas(401, '{"status":"Error","code":"KEY_MISSING","message":"Invalid API KEY"}')).variabel('3276').catch((x) => x);
+    expect(e.jenis).toBe('kunci');
+  });
+
+  it('menyusun alamat sesuai dokumentasi dan membaca semua halaman', async () => {
+    const alamat: string[] = [];
+    const f = (async (u: string) => {
+      alamat.push(u);
+      const page = Number(new URL(u).searchParams.get('page'));
+      return new Response(JSON.stringify({ status: 'OK', 'data-availability': 'available', data: [{ page, pages: 2 }, [{ var_id: page, title: `T${page}` }]] }));
+    }) as unknown as typeof fetch;
+    expect((await klien(f).variabel('3276')).map((v) => v.var_id)).toEqual([1, 2]);
+    expect(alamat[1]).toBe('https://webapi.bps.go.id/v1/api/list/model/var/domain/3276/key/RAHASIA?lang=ind&page=2');
+  });
+
+  it('menolak daftar bila server mengabaikan nomor halaman', async () => {
+    const f = balas(200, JSON.stringify({ status: 'OK', data: [{ page: 1, pages: 3 }, [{ var_id: 1, title: 'T' }]] }));
+    expect((await klien(f).variabel('3276').catch((x) => x)).jenis).toBe('format');
+  });
+
+  it('hasil kosong (berstatus Error di BPS) bukan kegagalan', async () => {
+    const f = balas(404, '{"status":"Error","data-availability":"not-available","data":[{"page":1,"pages":0},[]]}');
+    expect(await klien(f).periode('3276', 1)).toEqual([]);
+    expect((await klien(f).data('3276', 1, 125).catch((x) => x)).jenis).toBe('kosong');
+  });
+
   it('mempertahankan data valid sebelumnya ketika API gagal', async () => {
     const lama = { status: { status: 'berhasil' as const, suksesTerakhir: '2026-01-01', masalah: [] }, sumber: { x: { id: 'x', judul: 'x', url: 'https://bps.go.id', penerbit: 'BPS', jenis: 'api' as const, diakses: '2026-01-01' } }, observasi: [{ i: 'tpt', r: '3276', y: 2025, v: 6.5, s: 'x' }] };
     const { cache } = await ambilSemua(klien(balas(503, 'down')), SUMBER_API, indikator, lama, '2026-02-01');
