@@ -2,10 +2,9 @@
 import { BpsClient, BpsError } from './bps-client.ts';
 const SEJARAH = ['100:102', '103:105', '106:108', '109:111', '112:114', '115:117', '118:120', '121:123', '124:126'];
 const PROYEKSI = ['118:120', '121:123', '124:126', '127:129', '130:132', '133:135'];
+const SEMUA = SEJARAH.slice(3);
 const DAFTAR: [string, number, string[]][] = [
-  ['3200', 101, SEJARAH], ['3200', 920, PROYEKSI], ['3200', 133, SEJARAH], ['3276', 30, SEJARAH.slice(0, 5)], ['3200', 30, SEJARAH.slice(3, 7)],
-  ['3200', 123, SEJARAH.slice(3)], ['3276', 33, SEJARAH.slice(0, 5)], ['3200', 136, SEJARAH.slice(0, 5)], ['3200', 709, SEJARAH.slice(3, 5)],
-  ['3200', 48, SEJARAH.slice(3, 5)], ['3200', 73, SEJARAH.slice(0, 6)], ['3276', 100, SEJARAH.slice(3)], ['3200', 967, PROYEKSI], ['3200', 921, PROYEKSI],
+  ['3200', 101, ['114']], ['3276', 48, SEMUA], ['3276', 83, SEMUA], ['3276', 99, SEMUA], ['3276', 726, ['115:117', '121:123', '124:126']], ['3276', 710, ['112:114', '124:126']], ['3276', 93, ['124:126']],
 ];
 const k = new BpsClient({ apiKey: process.env.BPS_API_KEY!.trim() });
 for (const [dom, v, daftar] of DAFTAR)
