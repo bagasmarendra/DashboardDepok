@@ -1,14 +1,14 @@
 {
  "status": {
   "status": "berhasil",
-  "percobaanTerakhir": "2026-12-31T01:09:35.880Z",
+  "percobaanTerakhir": "2026-12-31T06:06:59.342Z",
   "masalah": [
    {
     "sumber": "3276/165 nakes",
     "pesan": "nakes 2024 Perawat: total kota di tabel BPS tertulis 5, padahal jumlah kecamatannya 4685. Total ini tidak ditampilkan"
    }
   ],
-  "suksesTerakhir": "2026-12-31T01:09:35.880Z",
+  "suksesTerakhir": "2026-12-31T06:06:59.342Z",
   "pesan": "60 dari 60 tabel berhasil diambil"
  },
  "sumber": {
@@ -16,7 +16,7 @@
    "id": "api-3276-333",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Penduduk Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzMzIzI=/tabel.html",
    "diperbarui": "2026-02-27 12:52:14"
@@ -25,7 +25,7 @@
    "id": "api-3276-336",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Kepadatan Penduduk Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzM2IzI=/tabel.html",
    "diperbarui": "2026-02-27 01:02:08"
@@ -34,7 +34,7 @@
    "id": "api-3276-34",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Penduduk Menurut Kelompok Umur dan Jenis Kelamin di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzQjMg==/tabel.html",
    "diperbarui": "2026-02-27 01:09:33"
@@ -43,7 +43,7 @@
    "id": "api-3276-33",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Angka Kemiskinan",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzMjMg==/tabel.html",
    "diperbarui": "2023-12-20 04:01:22"
@@ -52,7 +52,7 @@
    "id": "api-3276-52",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Indeks Pembangunan Manusia (IPM) Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/NTIjMg==/tabel.html",
    "diperbarui": "2026-11-05 14:06:53"
@@ -61,7 +61,7 @@
    "id": "api-3276-77",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Rumah Sakit Umum menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/NzcjMg==/tabel.html",
    "diperbarui": "2026-02-28 02:22:37"
@@ -70,7 +70,7 @@
    "id": "api-3276-166",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Rumah Sakit Khusus Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY2IzI=/tabel.html",
    "diperbarui": "2026-02-28 02:26:10"
@@ -79,7 +79,7 @@
    "id": "api-3276-167",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Puskesmas Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY3IzI=/tabel.html",
    "diperbarui": "2026-02-28 02:35:15"
@@ -88,7 +88,7 @@
    "id": "api-3276-165",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY1IzI=/tabel.html",
    "diperbarui": "2026-02-28 02:21:06"
@@ -97,7 +97,7 @@
    "id": "api-3276-177",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Garis Kemiskinan, Jumlah, dan Persentase Penduduk Miskin di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTc3IzI=/tabel.html",
    "diperbarui": "2026-10-15 09:19:00"
@@ -106,7 +106,7 @@
    "id": "api-3276-132",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Angka Partisipasi Murni (APM) dan Angka Partisipasi Kasar (APK) Menurut Jenjang Pendidikan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTMyIzI=/tabel.html",
    "diperbarui": "2026-02-28 01:45:25"
@@ -115,7 +115,7 @@
    "id": "api-3276-701",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Penduduk Berumur 15 Tahun Ke atas Menurut Jenis Kegiatan Selama Seminggu Terakhir dan Jenis Kelamin di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/NzAxIzI=/tabel.html",
    "diperbarui": "2026-02-27 01:20:32"
@@ -124,7 +124,7 @@
    "id": "api-3276-211",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Laju Inflasi Tahun ke Tahun Menurut Kelompok Pengeluaran (2018=100) di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MjExIzI=/tabel.html",
    "diperbarui": "2025-10-28 11:10:23"
@@ -133,7 +133,7 @@
    "id": "api-3276-120",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Sekolah Taman Kanak-Kanak (TK) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTIwIzI=/tabel.html",
    "diperbarui": "2025-03-01 12:20:39"
@@ -142,7 +142,7 @@
    "id": "api-3276-121",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Guru Taman Kanak-Kanak (TK) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTIxIzI=/tabel.html",
    "diperbarui": "2025-03-01 12:25:05"
@@ -151,7 +151,7 @@
    "id": "api-3276-122",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Murid Taman Kanak-Kanak (TK) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTIyIzI=/tabel.html",
    "diperbarui": "2025-03-01 12:28:08"
@@ -160,7 +160,7 @@
    "id": "api-3276-125",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Sekolah, Sekolah Dasar (SD) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTI1IzI=/tabel.html",
    "diperbarui": "2025-03-01 12:34:04"
@@ -169,7 +169,7 @@
    "id": "api-3276-126",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Guru Sekolah Dasar (SD) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTI2IzI=/tabel.html",
    "diperbarui": "2025-03-01 12:36:06"
@@ -178,7 +178,7 @@
    "id": "api-3276-127",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Murid Sekolah Dasar (SD) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTI3IzI=/tabel.html",
    "diperbarui": "2025-03-01 12:38:19"
@@ -187,7 +187,7 @@
    "id": "api-3276-137",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Sekolah, Sekolah Menengah Pertama (SMP) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTM3IzI=/tabel.html",
    "diperbarui": "2025-01-28 10:02:50"
@@ -196,7 +196,7 @@
    "id": "api-3276-138",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Guru Sekolah Menengah Pertama (SMP) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTM4IzI=/tabel.html",
    "diperbarui": "2025-03-01 12:48:46"
@@ -205,7 +205,7 @@
    "id": "api-3276-139",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Murid Sekolah Menengah Pertama (SMP) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTM5IzI=/tabel.html",
    "diperbarui": "2025-03-01 12:50:47"
@@ -214,7 +214,7 @@
    "id": "api-3276-143",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Sekolah, Sekolah Menengah Atas (SMA) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTQzIzI=/tabel.html",
    "diperbarui": "2025-03-01 01:00:18"
@@ -223,7 +223,7 @@
    "id": "api-3276-144",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Guru Sekolah Menengah Atas (SMA) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTQ0IzI=/tabel.html",
    "diperbarui": "2025-03-01 01:01:27"
@@ -232,7 +232,7 @@
    "id": "api-3276-145",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Murid Sekolah Menengah Atas (SMA) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTQ1IzI=/tabel.html",
    "diperbarui": "2025-03-01 01:02:55"
@@ -241,7 +241,7 @@
    "id": "api-3276-146",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Sekolah, Sekolah Menengah Kejuruan (SMK) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTQ2IzI=/tabel.html",
    "diperbarui": "2025-03-01 01:06:24"
@@ -250,7 +250,7 @@
    "id": "api-3276-147",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Guru Sekolah Menengah Kejuruan (SMK) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTQ3IzI=/tabel.html",
    "diperbarui": "2025-03-01 01:06:49"
@@ -259,7 +259,7 @@
    "id": "api-3276-148",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Murid Sekolah Menengah Kejuruan (SMK) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTQ4IzI=/tabel.html",
    "diperbarui": "2025-03-01 01:07:11"
@@ -268,7 +268,7 @@
    "id": "api-3200-36",
    "jenis": "api",
    "penerbit": "BPS Provinsi Jawa Barat",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Penduduk Menurut Jenis Kelamin",
    "url": "https://jabar.bps.go.id/id/statistics-table/2/MzYjMg==/tabel.html",
    "diperbarui": "2024-01-10 01:25:52"
@@ -277,7 +277,7 @@
    "id": "api-3200-133",
    "jenis": "api",
    "penerbit": "BPS Provinsi Jawa Barat",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Penduduk Menurut Kabupaten/Kota",
    "url": "https://jabar.bps.go.id/id/statistics-table/2/MTMzIzI=/tabel.html"
   },
@@ -285,7 +285,7 @@
    "id": "api-3200-411",
    "jenis": "api",
    "penerbit": "BPS Provinsi Jawa Barat",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Garis Kemiskinan Menurut Kabupaten/Kota",
    "url": "https://jabar.bps.go.id/id/statistics-table/2/NDExIzI=/tabel.html",
    "diperbarui": "2026-10-19 10:51:03"
@@ -294,7 +294,7 @@
    "id": "api-3200-136",
    "jenis": "api",
    "penerbit": "BPS Provinsi Jawa Barat",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Laju Pertumbuhan Penduduk Menurut Kabupaten/Kota",
    "url": "https://jabar.bps.go.id/id/statistics-table/2/MTM2IzI=/tabel.html",
    "diperbarui": "2023-05-09 09:34:10"
@@ -303,7 +303,7 @@
    "id": "api-3200-245",
    "jenis": "api",
    "penerbit": "BPS Provinsi Jawa Barat",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Kepadatan Penduduk Menurut Kabupaten/Kota",
    "url": "https://jabar.bps.go.id/id/statistics-table/2/MjQ1IzI=/tabel.html",
    "diperbarui": "2023-05-17 12:05:08"
@@ -312,7 +312,7 @@
    "id": "api-3200-73",
    "jenis": "api",
    "penerbit": "BPS Provinsi Jawa Barat",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Tingkat Pengangguran Terbuka Kabupaten/Kota",
    "url": "https://jabar.bps.go.id/id/statistics-table/2/NzMjMg==/tabel.html",
    "diperbarui": "2026-11-05 15:38:14"
@@ -321,7 +321,7 @@
    "id": "api-3200-89",
    "jenis": "api",
    "penerbit": "BPS Provinsi Jawa Barat",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Tingkat Partisipasi Angkatan Kerja Menurut Kabupaten/Kota",
    "url": "https://jabar.bps.go.id/id/statistics-table/2/ODkjMg==/tabel.html",
    "diperbarui": "2026-11-05 15:27:09"
@@ -330,7 +330,7 @@
    "id": "api-3200-919",
    "jenis": "api",
    "penerbit": "BPS Provinsi Jawa Barat",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Persentase Penduduk Miskin Menurut Kabupaten/Kota di Jawa Barat",
    "url": "https://jabar.bps.go.id/id/statistics-table/2/OTE5IzI=/tabel.html",
    "diperbarui": "2026-10-19 11:17:19"
@@ -339,7 +339,7 @@
    "id": "api-3200-83",
    "jenis": "api",
    "penerbit": "BPS Provinsi Jawa Barat",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Penduduk Miskin Menurut Kabupaten/Kota",
    "url": "https://jabar.bps.go.id/id/statistics-table/2/ODMjMg==/tabel.html",
    "diperbarui": "2026-10-19 11:10:57"
@@ -348,7 +348,7 @@
    "id": "api-3200-48",
    "jenis": "api",
    "penerbit": "BPS Provinsi Jawa Barat",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "[Seri 2010] Laju Pertumbuhan PDRB Atas Dasar Harga Konstan Menurut Kabupaten/Kota Provinsi Jawa Barat",
    "url": "https://jabar.bps.go.id/id/statistics-table/2/NDgjMg==/tabel.html",
    "diperbarui": "2026-03-02 11:29:54"
@@ -357,7 +357,7 @@
    "id": "api-3200-101",
    "jenis": "api",
    "penerbit": "BPS Provinsi Jawa Barat",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "[Seri 2010] PDRB Atas Dasar Harga Konstan Menurut Kabupaten/Kota Provinsi Jawa Barat",
    "url": "https://jabar.bps.go.id/id/statistics-table/2/MTAxIzI=/tabel.html",
    "diperbarui": "2026-03-02 11:31:14"
@@ -366,7 +366,7 @@
    "id": "api-3200-110",
    "jenis": "api",
    "penerbit": "BPS Provinsi Jawa Barat",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "[Seri 2010] PDRB Atas Dasar Harga Berlaku Menurut Kabupaten/Kota Provinsi Jawa Barat",
    "url": "https://jabar.bps.go.id/id/statistics-table/2/MTEwIzI=/tabel.html",
    "diperbarui": "2026-03-02 11:31:52"
@@ -375,7 +375,7 @@
    "id": "api-3200-709",
    "jenis": "api",
    "penerbit": "BPS Provinsi Jawa Barat",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "[Seri 2010] PDRB per Kapita Atas Dasar Harga Konstan Menurut Kabupaten/Kota Provinsi Jawa Barat",
    "url": "https://jabar.bps.go.id/id/statistics-table/2/NzA5IzI=/tabel.html",
    "diperbarui": "2026-03-02 11:28:43"
@@ -384,7 +384,7 @@
    "id": "api-3200-123",
    "jenis": "api",
    "penerbit": "BPS Provinsi Jawa Barat",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Indeks Pembangunan Manusia (IPM) Menurut Kabupaten Kota (Umur Harapan Hidup/UHH Hasil SP2010*)",
    "url": "https://jabar.bps.go.id/id/statistics-table/2/MTIzIzI=/tabel.html",
    "diperbarui": "2025-01-16 15:21:06"
@@ -393,7 +393,7 @@
    "id": "api-3200-918",
    "jenis": "api",
    "penerbit": "BPS Provinsi Jawa Barat",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Indeks Pembangunan Manusia (IPM) Menurut Kabupaten Kota (Umur Harapan Hidup/UHH Hasil LF SP2020*)",
    "url": "https://jabar.bps.go.id/id/statistics-table/2/OTE4IzI=/tabel.html",
    "diperbarui": "2026-11-06 15:52:39"
@@ -402,7 +402,7 @@
    "id": "api-3200-875",
    "jenis": "api",
    "penerbit": "BPS Provinsi Jawa Barat",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Umur Harapan Hidup Saat Lahir (UHH) Hasil Long Form SP2020",
    "url": "https://jabar.bps.go.id/id/statistics-table/2/ODc1IzI=/tabel.html",
    "diperbarui": "2025-11-05 12:50:11"
@@ -411,7 +411,7 @@
    "id": "api-3200-952",
    "jenis": "api",
    "penerbit": "BPS Provinsi Jawa Barat",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Angka Partispasi Sekolah (APS) menurut Kabupaten/Kota",
    "url": "https://jabar.bps.go.id/id/statistics-table/2/OTUyIzI=/tabel.html",
    "diperbarui": "2026-12-25 15:13:35"
@@ -420,7 +420,7 @@
    "id": "api-3200-189",
    "jenis": "api",
    "penerbit": "BPS Provinsi Jawa Barat",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "[Komponen IPG] Rata-rata Lama Sekolah",
    "url": "https://jabar.bps.go.id/id/statistics-table/2/MTg5IzI=/tabel.html",
    "diperbarui": "2026-03-13 13:37:36"
@@ -429,7 +429,7 @@
    "id": "api-3600-157",
    "jenis": "api",
    "penerbit": "BPS Provinsi Banten",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Tingkat Pengangguran Terbuka (TPT) Menurut Kabupaten/Kota di Provinsi Banten",
    "url": "https://banten.bps.go.id/id/statistics-table/2/MTU3IzI=/tabel.html",
    "diperbarui": "2026-11-06 13:42:16"
@@ -438,7 +438,7 @@
    "id": "api-3600-145",
    "jenis": "api",
    "penerbit": "BPS Provinsi Banten",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Penduduk Miskin Menurut Kabupaten/Kota di Provinsi Banten",
    "url": "https://banten.bps.go.id/id/statistics-table/2/MTQ1IzI=/tabel.html",
    "diperbarui": "2026-10-14 02:05:05"
@@ -447,7 +447,7 @@
    "id": "api-3600-313",
    "jenis": "api",
    "penerbit": "BPS Provinsi Banten",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Laju Pertumbuhan PDRB ADHK Menurut Kab/Kota di Provinsi Banten",
    "url": "https://banten.bps.go.id/id/statistics-table/2/MzEzIzI=/tabel.html",
    "diperbarui": "2024-04-16 10:38:02"
@@ -456,7 +456,7 @@
    "id": "api-3600-311",
    "jenis": "api",
    "penerbit": "BPS Provinsi Banten",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "PDRB ADHB Menurut Kabupaten/Kota di Provinsi Banten",
    "url": "https://banten.bps.go.id/id/statistics-table/2/MzExIzI=/tabel.html",
    "diperbarui": "2025-07-28 10:09:18"
@@ -465,7 +465,7 @@
    "id": "api-3600-312",
    "jenis": "api",
    "penerbit": "BPS Provinsi Banten",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "PDRB ADHK Menurut Kabupaten/Kota di Provinsi Banten",
    "url": "https://banten.bps.go.id/id/statistics-table/2/MzEyIzI=/tabel.html",
    "diperbarui": "2025-07-28 10:04:50"
@@ -474,7 +474,7 @@
    "id": "api-3600-235",
    "jenis": "api",
    "penerbit": "BPS Provinsi Banten",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "PDRB Perkapita Atas Dasar Harga Konstan 2010 Menurut Kabupaten/Kota di Provinsi Banten",
    "url": "https://banten.bps.go.id/id/statistics-table/2/MjM1IzI=/tabel.html",
    "diperbarui": "2025-07-28 09:40:27"
@@ -483,7 +483,7 @@
    "id": "api-3600-156",
    "jenis": "api",
    "penerbit": "BPS Provinsi Banten",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Tingkat Partisipasi Angkatan Kerja (TPAK) Menurut Kabupaten/Kota di Provinsi Banten",
    "url": "https://banten.bps.go.id/id/statistics-table/2/MTU2IzI=/tabel.html",
    "diperbarui": "2026-11-10 11:10:54"
@@ -492,7 +492,7 @@
    "id": "api-3600-519",
    "jenis": "api",
    "penerbit": "BPS Provinsi Banten",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Indeks Pembangunan Manusia (IPM) Menurut Kabupaten/Kota di Provinsi Banten (Umur Harapan Hidup Hasil Long Form SP2020)",
    "url": "https://banten.bps.go.id/id/statistics-table/2/NTE5IzI=/tabel.html",
    "diperbarui": "2026-12-09 11:53:14"
@@ -501,7 +501,7 @@
    "id": "api-3600-520",
    "jenis": "api",
    "penerbit": "BPS Provinsi Banten",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Umur Harapan Hidup Saat Lahir (UHH) Hasil Long Form SP2020 Menurut Kabupaten/Kota di Provinsi Banten",
    "url": "https://banten.bps.go.id/id/statistics-table/2/NTIwIzI=/tabel.html",
    "diperbarui": "2026-11-05 14:34:15"
@@ -510,7 +510,7 @@
    "id": "api-3600-80",
    "jenis": "api",
    "penerbit": "BPS Provinsi Banten",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Angka Partisipasi Sekolah (APS) Menurut Kabupaten/Kota dan Kelompok Umur di Provinsi Banten",
    "url": "https://banten.bps.go.id/id/statistics-table/2/ODAjMg==/tabel.html",
    "diperbarui": "2024-05-31 03:14:03"
@@ -519,7 +519,7 @@
    "id": "api-3600-521",
    "jenis": "api",
    "penerbit": "BPS Provinsi Banten",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Jumlah Penduduk Menurut Kabupaten/Kota dan Jenis Kelamin di Provinsi Banten",
    "url": "https://banten.bps.go.id/id/statistics-table/2/NTIxIzI=/tabel.html",
    "diperbarui": "2026-02-10 11:10:15"
@@ -528,7 +528,7 @@
    "id": "api-3600-109",
    "jenis": "api",
    "penerbit": "BPS Provinsi Banten",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Kepadatan Penduduk Menurut Kabupaten/Kota di Provinsi Banten",
    "url": "https://banten.bps.go.id/id/statistics-table/2/MTA5IzI=/tabel.html",
    "diperbarui": "2026-04-13 11:48:19"
@@ -537,7 +537,7 @@
    "id": "api-3600-144",
    "jenis": "api",
    "penerbit": "BPS Provinsi Banten",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Laju Pertumbuhan Penduduk Menurut Kabupaten/Kota di Provinsi Banten",
    "url": "https://banten.bps.go.id/id/statistics-table/2/MTQ0IzI=/tabel.html",
    "diperbarui": "2026-11-11 11:39:05"
@@ -546,7 +546,7 @@
    "id": "api-0000-621",
    "jenis": "api",
    "penerbit": "BPS Republik Indonesia",
-   "diakses": "2026-12-31T01:09:35.880Z",
+   "diakses": "2026-12-31T06:06:59.342Z",
    "judul": "Persentase Penduduk Miskin (P0) Menurut Kabupaten/Kota",
    "url": "https://www.bps.go.id/id/statistics-table/2/NjIxIzI=/tabel.html",
    "diperbarui": "2026-11-30 09:12:22"
