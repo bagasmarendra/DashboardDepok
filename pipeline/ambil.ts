@@ -26,6 +26,8 @@ export async function ambilSemua(
   lama: CacheApi,
   sekarang: string,
   log: (s: string) => void = () => {},
+  /** Tahun paling awal yang diminta ke BPS. */
+  tahunAwal = TAHUN_AWAL,
 ): Promise<{ cache: CacheApi; katalog: Record<string, InfoVariabel[]> }> {
   const ind = new Map(indikator.map((i) => [i.id, i]));
   const masalah: StatusApi['masalah'] = [];
@@ -39,7 +41,7 @@ export async function ambilSemua(
   const tahunIni = Number(sekarang.slice(0, 4));
   // ID periode BPS adalah tahun dikurangi 1900. BPS melayani paling banyak tiga tahun per permintaan.
   const RENTANG: string[] = [];
-  for (let t = TAHUN_AWAL; t <= tahunIni; t += 3) RENTANG.push(`${t - 1900}:${Math.min(t + 2, tahunIni) - 1900}`);
+  for (let t = tahunAwal; t <= tahunIni; t += 3) RENTANG.push(`${t - 1900}:${Math.min(t + 2, tahunIni) - 1900}`);
 
   let rentangGagal = 0;
   /** Ambil seluruh tahun satu tabel; bila rentang tidak dilayani, ambil per tahun. */
@@ -64,7 +66,7 @@ export async function ambilSemua(
       }
     const hasil: TabelDinamis[] = [];
     for (const p of await klien.periode(domain, varId)) {
-      if (Number(String(p.th).slice(0, 4)) < TAHUN_AWAL) continue;
+      if (Number(String(p.th).slice(0, 4)) < tahunAwal) continue;
       try {
         hasil.push(await klien.data(domain, varId, Number(p.th_id)));
       } catch (e) {
@@ -124,7 +126,7 @@ export async function ambilSemua(
           ...(diperbarui ? { diperbarui } : {}),
         };
       if (dapat) sukses++;
-      else masalah.push({ sumber: nama, pesan: `Tabel terbaca, tetapi tidak ada baris yang cocok dengan aturan di pipeline/sources.ts (${bentuk ?? 'tanpa data sejak ' + TAHUN_AWAL})` });
+      else masalah.push({ sumber: nama, pesan: `Tabel terbaca, tetapi tidak ada baris yang cocok dengan aturan di pipeline/sources.ts (${bentuk ?? 'tanpa data sejak ' + tahunAwal})` });
       log(`${dapat ? 'ok    ' : 'kosong'} ${nama}: ${dapat} nilai dari var ${varId} "${judul}"\n      ${bentuk ?? 'tanpa data'}`);
     } catch (e) {
       const pesan = (e as Error).message;

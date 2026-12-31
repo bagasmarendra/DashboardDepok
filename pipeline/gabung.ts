@@ -123,6 +123,26 @@ export function gabungKecamatan(indikator: IndikatorKecamatan[], api: CacheApi, 
   };
 }
 
+/**
+ * Bahan Depok Analytics Lab. PDRB riil yang sudah ada di dashboard dipakai apa adanya, jadi kedua halaman
+ * tidak pernah menampilkan angka berbeda; tabel lab hanya melengkapi tahun yang belum ada dan triwulanan.
+ */
+export function gabungLab(dataset: Dataset, indikatorLab: Indikator[], api: CacheApi): Dataset {
+  const utama = dataset.observasi.filter((o) => o.i === 'pdrb_adhk' && o.r === KODE_DEPOK);
+  const ada = new Set(utama.map(kunciObs));
+  const observasi = [...utama, ...api.observasi.filter((o) => !ada.has(kunciObs(o)))].sort((a, b) => a.i.localeCompare(b.i) || a.y - b.y || (a.d?.triwulan ?? '').localeCompare(b.d?.triwulan ?? ''));
+  const terpakai = new Set(observasi.map((o) => o.s));
+  return {
+    versi: 1,
+    dibuat: dataset.dibuat,
+    api: { ...api.status, selisih: [] },
+    wilayah: { [KODE_DEPOK]: WILAYAH[KODE_DEPOK]! },
+    indikator: [...dataset.indikator.filter((i) => i.id === 'pdrb_adhk'), ...indikatorLab],
+    sumber: Object.fromEntries(Object.entries({ ...api.sumber, ...dataset.sumber }).filter(([id]) => terpakai.has(id))),
+    observasi,
+  };
+}
+
 /** Selain pemeriksaan umum: kode di peta dan di statistik harus sama persis, dan jumlah kecamatan cocok dengan total kota. */
 export function periksaKecamatan(d: DatasetKecamatan, peta: PetaBatas): string[] {
   const salah = periksa(d);

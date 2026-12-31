@@ -11,6 +11,9 @@ export const bacaIndikator = () => bacaJson<Indikator[]>('data/indikator.json');
 
 export const bacaIndikatorKecamatan = () => bacaJson<IndikatorKecamatan[]>('data/indikator-kecamatan.json');
 
+/** Indikator tambahan yang hanya dipakai Depok Analytics Lab. */
+export const bacaIndikatorLab = () => bacaJson<Indikator[]>('data/indikator-lab.json');
+
 export const CACHE_KOSONG: CacheApi = { status: { status: 'belum-dikonfigurasi', masalah: [] }, sumber: {}, observasi: [] };
 export const bacaCache = (p = 'data/api-bps.json'): CacheApi => (existsSync(jalur(p)) ? bacaJson<CacheApi>(p) : CACHE_KOSONG);
 export const bacaKatalog = (): Record<string, string[]> => (existsSync(jalur('data/katalog-variabel.json')) ? bacaJson('data/katalog-variabel.json') : {});

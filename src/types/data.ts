@@ -40,7 +40,7 @@ export interface Sumber {
   diperbarui?: string;
 }
 
-export type Dimensi = 'jk' | 'umur' | 'kecamatan' | 'sektor' | 'jenjang' | 'status' | 'profesi';
+export type Dimensi = 'jk' | 'umur' | 'kecamatan' | 'sektor' | 'jenjang' | 'status' | 'profesi' | 'triwulan';
 
 export interface Observasi {
   /** id indikator */

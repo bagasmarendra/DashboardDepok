@@ -88,7 +88,8 @@ export function transformasi(
           if (aturan.kolomPola && !aturan.kolomPola.test(label[1]!)) continue;
           if (aturan.wajib && !aturan.wajib.every((p) => label.some((l) => p.test(l)))) continue;
           if (aturan.tolak && label.some((l) => aturan.tolak!.test(l))) continue;
-          if (/semester|triwulan|februari/i.test(label[2]!)) continue;
+          const triwulan = /^triwulan\s+(I{1,3}|IV)$/i.exec(label[2]!)?.[1]?.toUpperCase();
+          if (aturan.triwulan ? !triwulan : /semester|triwulan|februari/i.test(label[2]!)) continue;
 
           const r = aturan.baris === 'kabkota' ? kodeWilayah(label[0]!) : aturan.baris === 'kecamatan' ? kodeKecamatan(ver) : domain;
           if (!r) {
@@ -107,7 +108,7 @@ export function transformasi(
             continue;
           }
 
-          const d: Observasi['d'] = { ...aturan.tetap };
+          const d: Observasi['d'] = { ...aturan.tetap, ...(aturan.triwulan && triwulan ? { triwulan } : {}) };
           for (const [dim, pola] of Object.entries(aturan.dimensi ?? {})) {
             const l = label.find((x) => pola.test(x))!;
             d[dim as keyof typeof d] = dim === 'umur' ? normalUmur(l, indikator.id) : dim === 'jk' ? (/^l/i.test(l) ? 'Laki-laki' : 'Perempuan') : judulKata(l);

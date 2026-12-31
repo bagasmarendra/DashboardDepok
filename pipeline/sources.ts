@@ -32,6 +32,8 @@ export interface AturanAmbil {
    * kemungkinannya tidak bisa tertukar.
    */
   satuanBisaKeliru?: boolean;
+  /** Hanya ambil sel Triwulan I–IV dan catat sebagai rincian `triwulan`. Tanpa ini, sel triwulanan selalu dibuang. */
+  triwulan?: boolean;
   /** Label periode, mis. "Agustus". */
   bulan?: string;
 }

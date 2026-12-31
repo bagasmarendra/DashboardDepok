@@ -1,0 +1,14 @@
+[
+ {
+  "id": "pdrb_adhk_triwulan",
+  "kategori": "ekonomi",
+  "nama": "Ukuran ekonomi per triwulan (harga tetap)",
+  "resmi": "PDRB Triwulanan Atas Dasar Harga Konstan 2010",
+  "definisi": "Nilai barang dan jasa yang dihasilkan dalam satu triwulan, dengan pengaruh kenaikan harga dihilangkan.",
+  "satuan": "miliar rupiah",
+  "desimal": 2,
+  "arah": "naik",
+  "sifat": "jumlah",
+  "wajar": [1000, 1000000]
+ }
+]

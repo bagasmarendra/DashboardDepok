@@ -1,8 +1,9 @@
 /** CLI: ambil data dari WebAPI BPS → data/api-bps.json. Dipanggil GitHub Actions atau `npm run data:fetch`. */
 import { ambilSemua } from './ambil.ts';
-import { bacaCache, bacaIndikator, bacaIndikatorKecamatan, bacaKatalog, tulisJson } from './berkas.ts';
+import { bacaCache, bacaIndikator, bacaIndikatorKecamatan, bacaIndikatorLab, bacaKatalog, tulisJson } from './berkas.ts';
 import { BpsClient } from './bps-client.ts';
 import { SUMBER_KECAMATAN } from './sources-kecamatan.ts';
+import { SUMBER_LAB, TAHUN_AWAL_LAB } from './sources-lab.ts';
 import { SUMBER_API } from './sources.ts';
 
 const apiKey = process.env.BPS_API_KEY?.trim();
@@ -19,6 +20,11 @@ if (Object.keys(katalog).length) {
   tulisJson('data/katalog-variabel.json', { ...bacaKatalog(), ...Object.fromEntries(Object.entries(katalog).map(([d, v]) => [d, v.map((x) => `${x.var_id} | ${x.title} | ${x.unit ?? ''}`)])) });
 }
 if (cache.status.status !== 'gagal') {
+  console.log('\nTabel Depok Analytics Lab');
+  const lab = await ambilSemua(klien, SUMBER_LAB, [...bacaIndikator(), ...bacaIndikatorLab()], bacaCache('data/api-lab.json'), new Date().toISOString(), console.log, TAHUN_AWAL_LAB);
+  tulisJson('data/api-lab.json', lab.cache);
+  console.log(`Analytics Lab: ${lab.cache.status.pesan}. ${lab.cache.observasi.length} nilai tersimpan.`);
+
   console.log('\nTabel per kecamatan');
   const kec = await ambilSemua(klien, SUMBER_KECAMATAN, bacaIndikatorKecamatan(), bacaCache('data/api-kecamatan.json'), new Date().toISOString(), console.log);
   tulisJson('data/api-kecamatan.json', kec.cache);
