@@ -1,14 +1,14 @@
 {
  "status": {
   "status": "berhasil",
-  "percobaanTerakhir": "2026-12-31T00:59:09.679Z",
+  "percobaanTerakhir": "2026-12-31T01:19:08.166Z",
   "masalah": [
    {
     "sumber": "3276/165 kec_nakes",
     "pesan": "kec_nakes 2024 Perawat: total kota di tabel BPS tertulis 5, padahal jumlah kecamatannya 4685. Total ini tidak ditampilkan"
    }
   ],
-  "suksesTerakhir": "2026-12-31T00:59:09.679Z",
+  "suksesTerakhir": "2026-12-31T01:19:08.166Z",
   "pesan": "33 dari 33 tabel berhasil diambil"
  },
  "sumber": {
@@ -16,7 +16,7 @@
    "id": "api-3276-333",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Penduduk Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzMzIzI=/tabel.html",
    "diperbarui": "2026-02-27 12:52:14"
@@ -25,7 +25,7 @@
    "id": "api-3276-30",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "2000-2020, Jumlah Penduduk Menurut Kecamatan dan Jenis Kelamin",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzAjMg==/tabel.html",
    "diperbarui": "2021-06-12 07:37:33"
@@ -34,7 +34,7 @@
    "id": "api-3276-336",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Kepadatan Penduduk Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzM2IzI=/tabel.html",
    "diperbarui": "2026-02-27 01:02:08"
@@ -43,7 +43,7 @@
    "id": "api-3276-335",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Laju Pertumbuhan Penduduk Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzM1IzI=/tabel.html",
    "diperbarui": "2026-02-27 12:53:41"
@@ -52,7 +52,7 @@
    "id": "api-3276-337",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Rasio Jenis Kelamin Penduduk Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MzM3IzI=/tabel.html",
    "diperbarui": "2026-02-27 01:04:06"
@@ -61,7 +61,7 @@
    "id": "api-3276-104",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Luas Daerah Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTA0IzI=/tabel.html",
    "diperbarui": "2025-02-28 07:08:53"
@@ -70,7 +70,7 @@
    "id": "api-3276-105",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Kelurahan Menurut Kecamatan",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTA1IzI=/tabel.html",
    "diperbarui": "2026-02-27 08:26:50"
@@ -79,7 +79,7 @@
    "id": "api-3276-76",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Kepala Keluarga Menurut Kecamatan dan Jenis Kelamin",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/NzYjMg==/tabel.html",
    "diperbarui": "2026-02-27 01:14:32"
@@ -88,7 +88,7 @@
    "id": "api-3276-170",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Peserta Keluarga Berencana (KB) Aktif Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTcwIzI=/tabel.html",
    "diperbarui": "2026-03-01 01:34:36"
@@ -97,7 +97,7 @@
    "id": "api-3276-120",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Sekolah Taman Kanak-Kanak (TK) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTIwIzI=/tabel.html",
    "diperbarui": "2025-03-01 12:20:39"
@@ -106,7 +106,7 @@
    "id": "api-3276-121",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Guru Taman Kanak-Kanak (TK) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTIxIzI=/tabel.html",
    "diperbarui": "2025-03-01 12:25:05"
@@ -115,7 +115,7 @@
    "id": "api-3276-122",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Murid Taman Kanak-Kanak (TK) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTIyIzI=/tabel.html",
    "diperbarui": "2025-03-01 12:28:08"
@@ -124,7 +124,7 @@
    "id": "api-3276-125",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Sekolah, Sekolah Dasar (SD) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTI1IzI=/tabel.html",
    "diperbarui": "2025-03-01 12:34:04"
@@ -133,7 +133,7 @@
    "id": "api-3276-126",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Guru Sekolah Dasar (SD) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTI2IzI=/tabel.html",
    "diperbarui": "2025-03-01 12:36:06"
@@ -142,7 +142,7 @@
    "id": "api-3276-127",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Murid Sekolah Dasar (SD) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTI3IzI=/tabel.html",
    "diperbarui": "2025-03-01 12:38:19"
@@ -151,7 +151,7 @@
    "id": "api-3276-129",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Sekolah, Sekolah Menengah Pertama (SMP) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTI5IzI=/tabel.html",
    "diperbarui": "2025-03-01 12:46:06"
@@ -160,7 +160,7 @@
    "id": "api-3276-137",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Sekolah, Sekolah Menengah Pertama (SMP) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTM3IzI=/tabel.html",
    "diperbarui": "2025-01-28 10:02:50"
@@ -169,7 +169,7 @@
    "id": "api-3276-138",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Guru Sekolah Menengah Pertama (SMP) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTM4IzI=/tabel.html",
    "diperbarui": "2025-03-01 12:48:46"
@@ -178,7 +178,7 @@
    "id": "api-3276-139",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Murid Sekolah Menengah Pertama (SMP) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTM5IzI=/tabel.html",
    "diperbarui": "2025-03-01 12:50:47"
@@ -187,7 +187,7 @@
    "id": "api-3276-143",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Sekolah, Sekolah Menengah Atas (SMA) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTQzIzI=/tabel.html",
    "diperbarui": "2025-03-01 01:00:18"
@@ -196,7 +196,7 @@
    "id": "api-3276-144",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Guru Sekolah Menengah Atas (SMA) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTQ0IzI=/tabel.html",
    "diperbarui": "2025-03-01 01:01:27"
@@ -205,7 +205,7 @@
    "id": "api-3276-145",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Murid Sekolah Menengah Atas (SMA) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTQ1IzI=/tabel.html",
    "diperbarui": "2025-03-01 01:02:55"
@@ -214,7 +214,7 @@
    "id": "api-3276-146",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Sekolah, Sekolah Menengah Kejuruan (SMK) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTQ2IzI=/tabel.html",
    "diperbarui": "2025-03-01 01:06:24"
@@ -223,7 +223,7 @@
    "id": "api-3276-147",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Guru Sekolah Menengah Kejuruan (SMK) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTQ3IzI=/tabel.html",
    "diperbarui": "2025-03-01 01:06:49"
@@ -232,7 +232,7 @@
    "id": "api-3276-148",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Murid Sekolah Menengah Kejuruan (SMK) di Bawah Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTQ4IzI=/tabel.html",
    "diperbarui": "2025-03-01 01:07:11"
@@ -241,7 +241,7 @@
    "id": "api-3276-165",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY1IzI=/tabel.html",
    "diperbarui": "2026-02-28 02:21:06"
@@ -250,7 +250,7 @@
    "id": "api-3276-167",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Puskesmas Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY3IzI=/tabel.html",
    "diperbarui": "2026-02-28 02:35:15"
@@ -259,7 +259,7 @@
    "id": "api-3276-168",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Klinik Pratama Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY4IzI=/tabel.html",
    "diperbarui": "2026-03-01 01:31:11"
@@ -268,7 +268,7 @@
    "id": "api-3276-169",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Posyandu Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY5IzI=/tabel.html",
    "diperbarui": "2026-03-01 01:31:46"
@@ -277,7 +277,7 @@
    "id": "api-3276-77",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Rumah Sakit Umum menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/NzcjMg==/tabel.html",
    "diperbarui": "2026-02-28 02:22:37"
@@ -286,7 +286,7 @@
    "id": "api-3276-166",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Rumah Sakit Khusus Menurut Kecamatan di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/MTY2IzI=/tabel.html",
    "diperbarui": "2026-02-28 02:26:10"
@@ -295,7 +295,7 @@
    "id": "api-3276-71",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Koperasi Aktif menurut Kecamatan",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/NzEjMg==/tabel.html",
    "diperbarui": "2026-03-01 03:25:32"
@@ -304,7 +304,7 @@
    "id": "api-3276-56",
    "jenis": "api",
    "penerbit": "BPS Kota Depok",
-   "diakses": "2026-12-31T00:59:09.679Z",
+   "diakses": "2026-12-31T01:19:08.166Z",
    "judul": "Jumlah Pencari Kerja Menurut Kecamatan dan Jenis Kelamin di Kota Depok",
    "url": "https://depokkota.bps.go.id/id/statistics-table/2/NTYjMg==/tabel.html",
    "diperbarui": "2026-02-27 01:33:40"
