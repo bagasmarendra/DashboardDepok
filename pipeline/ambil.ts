@@ -22,7 +22,7 @@ export function pilihVariabel(daftar: InfoVariabel[], s: SumberApi): InfoVariabe
 export async function ambilSemua(
   klien: Pick<BpsClient, 'variabel' | 'periode' | 'data'>,
   daftarSumber: SumberApi[],
-  indikator: Indikator[],
+  indikator: Pick<Indikator, 'id' | 'wajar' | 'sifat'>[],
   lama: CacheApi,
   sekarang: string,
   log: (s: string) => void = () => {},
@@ -32,6 +32,7 @@ export async function ambilSemua(
   const katalog: Record<string, InfoVariabel[]> = {};
   const gagalDomain = new Set<string>();
   const observasi = new Map<string, Observasi>();
+  const ditahan = new Set<string>();
   const sumber: Record<string, Sumber> = {};
   let sukses = 0;
 
@@ -105,6 +106,7 @@ export async function ambilSemua(
       for (const t of tabel)
         for (const a of s.aturan) {
           const h = transformasi(t, varId, a, ind.get(a.indikator)!, s.domain, id);
+          for (const o of h.ditahan) ditahan.add(kunciObs(o));
           for (const m of h.masalah) masalah.push({ sumber: nama, pesan: m });
           for (const o of h.observasi) {
             // Sumber yang ditulis lebih dulu di sources.ts diprioritaskan.
@@ -136,7 +138,7 @@ export async function ambilSemua(
   // Tabel yang gagal kali ini tetap memakai hasil valid sebelumnya, bukan dikosongkan.
   for (const o of lama.observasi) {
     const k = kunciObs(o);
-    if (!observasi.has(k) && lama.sumber[o.s]) {
+    if (!observasi.has(k) && !ditahan.has(k) && lama.sumber[o.s]) {
       observasi.set(k, o);
       sumber[o.s] ??= lama.sumber[o.s]!;
     }

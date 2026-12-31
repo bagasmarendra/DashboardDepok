@@ -47,3 +47,34 @@
   .tanpa-cetak { display: none !important; }
   .kartu { break-inside: avoid; }
 }
+
+/* Peta kecamatan (Leaflet) */
+.leaflet-container { font-family: var(--font-sans); }
+.leaflet-container .leaflet-interactive:focus { outline: none; }
+.leaflet-container .leaflet-interactive:focus-visible { stroke: var(--color-belimbing); stroke-width: 4px; }
+.leaflet-interactive.disorot { filter: brightness(1.08); stroke: var(--color-tinta); stroke-width: 2.5px; }
+.ubin-pucat { filter: grayscale(1) contrast(0.85) brightness(1.12); opacity: 0.5; }
+.leaflet-container .leaflet-control-attribution { font-size: 10.5px; color: var(--color-redup); background: rgb(255 255 255 / 0.85); }
+.leaflet-container .leaflet-control-attribution a { color: var(--color-biru-tua); }
+.leaflet-container .leaflet-bar { border: 1px solid var(--color-garis); border-radius: 8px; overflow: hidden; }
+.leaflet-container .leaflet-bar a { width: 36px; height: 36px; line-height: 36px; color: var(--color-tinta); }
+.tooltip-peta { padding: 9px 12px; border: 1px solid var(--color-garis); border-radius: 8px; box-shadow: 0 8px 20px rgb(7 26 51 / 0.16); white-space: normal; width: max-content; max-width: 230px; }
+.tooltip-peta > div { display: grid; }
+.tooltip-peta .nama { font-size: 14px; color: var(--color-tinta); }
+.tooltip-peta .indikator, .tooltip-peta .ket { font-size: 12px; color: var(--color-redup); }
+.tooltip-peta .nilai { font-size: 16px; font-weight: 800; color: var(--color-tinta); }
+.label-kecamatan > div { position: absolute; transform: translate(-50%, -50%); display: grid; text-align: center; white-space: nowrap; line-height: 1.25; pointer-events: none; }
+.label-kecamatan .nama { font-size: 11.5px; font-weight: 600; }
+.label-kecamatan .nilai { font-size: 13.5px; font-weight: 800; }
+.label-kecamatan .terang { color: var(--color-navy-950); }
+.label-kecamatan .gelap { color: #fff; }
+.peta-kecil .label-kecamatan .nama { font-size: 9.5px; }
+.peta-kecil .label-kecamatan .nilai { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .leaflet-interactive { transition: fill 420ms ease; }
+}
+/* Hanya area sentuh; titik dan pegangannya digambar sendiri di BilahWaktu. */
+.geser-tahun { appearance: none; background: transparent; cursor: pointer; margin: 0; }
+.geser-tahun::-webkit-slider-thumb { appearance: none; width: 20px; height: 20px; border-radius: 50%; background: transparent; }
+.geser-tahun::-moz-range-thumb { width: 20px; height: 20px; border: 0; border-radius: 50%; background: transparent; }
+.geser-tahun::-moz-range-track { background: transparent; }

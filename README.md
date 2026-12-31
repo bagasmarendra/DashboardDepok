@@ -17,6 +17,8 @@
 | Bandingkan Indikator | Dua sampai empat indikator sekaligus |
 | Tentang Data | Status API, daftar indikator, sumber, unduh semua data |
 
+**Peta Kecamatan (Depok Spatial Intelligence)** di `#/peta`: peta 11 kecamatan dengan pilihan 19 indikator, penggeser tahun, perbandingan dua kecamatan, dan insight yang dihitung dari data. Batas wilayah dari Badan Informasi Geospasial, statistik dari API BPS, dihubungkan lewat kode wilayah.
+
 ## Menjalankan di komputer
 
 Perlu Node.js 22.18 atau lebih baru.
@@ -55,6 +57,8 @@ Tabel dan rilis BPS ─(dikutip)──> data/kutipan-bps.json ──┘
 - Nilai dari API selalu menggantikan kutipan. Perbedaan keduanya dicatat di bagian `api.selisih` pada dataset.
 - Nilai di luar rentang wajar, tanpa sumber, atau ganda membuat build gagal.
 - Bila API gagal, data valid terakhir tetap dipakai dan statusnya tampil di halaman Tentang Data. Tidak ada angka pengganti yang dibuat.
+
+Data peta mengalir terpisah: API BPS → `data/api-kecamatan.json` → `public/data/kecamatan.json`, sedangkan batas wilayah ada di `public/geo/kecamatan-depok.geojson`. Batas hanya perlu diambil ulang bila BIG menerbitkan edisi baru: `npm run geo:fetch`.
 
 ## Struktur kode
 

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { pendek, teksNilai } from '../lib/format.ts';
 import { RAMP } from '../lib/warna.ts';
 import type { Indikator, Observasi } from '../types/data.ts';
@@ -37,7 +38,7 @@ export function PetaKecamatan({ indikator: i, data }: { indikator: Indikator; da
         {pendek(i, min)}
         <span className="flex h-2.5 w-32 overflow-hidden rounded-full">{RAMP.map((w) => <span key={w} className="flex-1" style={{ background: w }} />)}</span>
         {pendek(i, maks)}
-        <span className="ml-auto text-right">Peta skematik, bukan batas wilayah sebenarnya</span>
+        <span className="ml-auto text-right">Susunan skematik. <Link to="/peta" className="font-semibold text-biru-tua underline underline-offset-2">Buka peta sebenarnya</Link></span>
       </div>
     </div>
   );

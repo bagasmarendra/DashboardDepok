@@ -23,6 +23,7 @@ npm run data:fetch
 Hasilnya:
 
 - `data/api-bps.json`: nilai yang lolos pemeriksaan, status, dan daftar masalah.
+- `data/api-kecamatan.json`: hal yang sama untuk peta kecamatan.
 - `data/katalog-variabel.json`: semua variabel yang disediakan BPS untuk tiap daerah.
 
 Kedua berkas ini tidak berisi kunci dan aman di-commit.

@@ -9,6 +9,8 @@ export interface Deret {
   r: string;
   nama: string;
   data: Observasi[];
+  /** Bila kosong, memakai warna tetap wilayahnya. */
+  warna?: string;
 }
 
 interface Props {
@@ -28,7 +30,7 @@ export function GrafikTren({ indikator: i, seri, tahunAktif = null, onPilihTahun
   const baris = tahun.map((y) => ({ y, ...Object.fromEntries(garis.map((g) => [g.kunci, g.data.find((o) => o.y === y)?.v])) }));
   const sumbu = skala(i, terisi.flatMap((s) => s.data.map((o) => o.v)));
   const terputus = garis.length > terisi.length;
-  const warna = (s: Deret) => WARNA_WILAYAH[s.r]!;
+  const warna = (s: Deret) => s.warna ?? WARNA_WILAYAH[s.r]!;
   const tunggal = terisi.length === 1;
   const satuTitik = tahun.length === 1;
 

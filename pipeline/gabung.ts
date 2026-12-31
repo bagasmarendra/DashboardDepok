@@ -1,3 +1,5 @@
+import { KECAMATAN, KODE_DEPOK } from '../src/lib/kecamatan.ts';
+import type { DatasetKecamatan, IndikatorKecamatan, PetaBatas } from '../src/types/spasial.ts';
 import type { CacheApi, Dataset, Dimensi, Indikator, Observasi, StatusApi, Sumber } from '../src/types/data.ts';
 
 /** Format ringkas data/kutipan-bps.json. */
@@ -42,7 +44,7 @@ export const kunciObs = (o: Observasi) =>
 const kunciGrup = (o: Observasi) => `${o.i}|${o.r}|${o.y}|${Object.keys(o.d ?? {}).sort().join(',')}|${o.d?.jenjang ?? ''}`;
 
 /** Putuskan deret pada data pertama setelah dasar perhitungannya berubah. Masukan sudah urut tahun. */
-export function tandaiPutus(urut: Observasi[], indikator: Indikator[]): Observasi[] {
+export function tandaiPutus(urut: Observasi[], indikator: Pick<Indikator, 'id' | 'putus'>[]): Observasi[] {
   const ind = new Map(indikator.map((i) => [i.id, i]));
   const sebelum = new Map<string, number>();
   return urut.map((o) => {
@@ -87,7 +89,7 @@ export function gabung(
 }
 
 /** Pemeriksaan akhir. Mengembalikan daftar kesalahan; build digagalkan bila tidak kosong. */
-export function periksa(d: Dataset): string[] {
+export function periksa(d: Omit<Dataset, 'indikator'> & { indikator: Pick<Indikator, 'id' | 'wajar'>[] }): string[] {
   const salah: string[] = [];
   const ind = new Map(d.indikator.map((i) => [i.id, i]));
   const terlihat = new Set<string>();
@@ -104,5 +106,39 @@ export function periksa(d: Dataset): string[] {
     if (terlihat.has(nama)) salah.push(`${nama}: data ganda`);
     terlihat.add(nama);
   }
+  return salah;
+}
+
+/** Statistik per kecamatan. Hanya dari API BPS, tanpa kutipan, tanpa geometri. */
+export function gabungKecamatan(indikator: IndikatorKecamatan[], api: CacheApi, sekarang: string): DatasetKecamatan {
+  const urut = api.observasi.toSorted((a, b) => a.i.localeCompare(b.i) || a.r.localeCompare(b.r) || a.y - b.y);
+  return {
+    versi: 1,
+    dibuat: sekarang,
+    api: { ...api.status, selisih: [] },
+    wilayah: { [KODE_DEPOK]: 'Kota Depok', ...Object.fromEntries(KECAMATAN.map((k) => [k.kode, k.nama])) },
+    indikator,
+    sumber: api.sumber,
+    observasi: tandaiPutus(urut, indikator),
+  };
+}
+
+/** Selain pemeriksaan umum: kode di peta dan di statistik harus sama persis, dan jumlah kecamatan cocok dengan total kota. */
+export function periksaKecamatan(d: DatasetKecamatan, peta: PetaBatas): string[] {
+  const salah = periksa(d);
+  const kodePeta = peta.features.map((f) => f.properties.kode).sort().join();
+  if (kodePeta !== KECAMATAN.map((k) => k.kode).sort().join()) salah.push(`kode wilayah di peta tidak sama dengan daftar baku: ${kodePeta}`);
+  const jumlah = new Set(d.indikator.filter((i) => i.sifat === 'jumlah').map((i) => i.id));
+  const grup = new Map<string, { n: number; isi: number; kota?: number }>();
+  for (const o of d.observasi) {
+    if (!jumlah.has(o.i)) continue;
+    const k = kunciObs({ ...o, r: '' });
+    const g = grup.get(k) ?? { n: 0, isi: 0 };
+    if (o.r === KODE_DEPOK) g.kota = o.v;
+    else (g.n++, (g.isi += o.v));
+    grup.set(k, g);
+  }
+  // Luas dan kepadatan boleh berbeda sedikit karena pembulatan.
+  for (const [k, g] of grup) if (g.kota !== undefined && g.n === KECAMATAN.length && Math.abs(g.isi - g.kota) > Math.max(0.05, g.kota * 0.005)) salah.push(`${k}: jumlah kecamatan ${g.isi} tidak sama dengan total kota ${g.kota}`);
   return salah;
 }

@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { CircleAlert, CircleCheck, Download, ExternalLink, RefreshCw } from 'lucide-react';
 import { Bagian, JudulHalaman } from '../components/dasar.tsx';
 import { useDetail, useGudang, useKeadaanData } from '../context/DataContext.tsx';
@@ -66,6 +67,13 @@ export default function Tentang() {
             ['Tahun yang kosong dibiarkan kosong', 'Bila data suatu tahun belum tersedia, dashboard mengatakannya. Tidak ada angka yang diperkirakan atau diisi sendiri.'],
             ['Jumlah penduduk adalah proyeksi', 'Di antara dua sensus, BPS memperkirakan jumlah penduduk. Angkanya dapat berubah ketika BPS memperbarui dasar perhitungannya.'],
           ].map(([a, b]) => <div key={a}><h3 className="font-bold">{a}</h3><p className="mt-1 text-redup">{b}</p></div>)}
+        </div>
+      </Bagian>
+
+      <Bagian judul="Data untuk peta kecamatan">
+        <div className="max-w-3xl space-y-3 leading-relaxed text-redup">
+          <p>Angka di <Link to="/peta" className="font-semibold text-biru-tua underline underline-offset-2">Peta Kecamatan</Link> diambil dari tabel BPS Kota Depok yang memang dirinci per kecamatan. Garis batasnya dari Badan Informasi Geospasial. Keduanya dihubungkan lewat kode wilayah, dan tautan ke tabel aslinya ada di panel peta.</p>
+          <p>Kemiskinan, pengangguran, PDRB, dan angka partisipasi sekolah belum tersedia per kecamatan. Angka kotanya tidak dibagi-bagi ke kecamatan.</p>
         </div>
       </Bagian>
 

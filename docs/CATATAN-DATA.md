@@ -31,3 +31,15 @@ Kutipan yang punya padanan di API cocok semua, kecuali penduduk 2022 (versi proy
 
 - Total tenaga kesehatan. BPS hanya memberi angka per profesi, jadi dashboard tidak menjumlahkannya sendiri.
 - Penduduk 2021, karena tidak ada di tabel BPS yang dipakai.
+
+## Peta kecamatan
+
+- **Batas wilayah:** Badan Informasi Geospasial, layanan `BATAS_KECAMATAN_AR`, edisi Juni 2026. Disederhanakan menjadi 76 KB. Luas tiap poligon dicocokkan dengan luas BPS; selisih terbesar Limo, sekitar 4%.
+- **Penghubung:** kode wilayah BPS (`3276050` = Beji), dipetakan ke kode Kemendagri milik BIG di `src/lib/kecamatan.ts`. Baris tabel BPS ditolak bila nomor dan namanya tidak menunjuk kecamatan yang sama.
+- **Statistik:** 33 tabel API BPS Kota Depok, daftar di `pipeline/sources-kecamatan.ts`. Tidak ada sumber selain BPS. Estimasi IPM kecamatan dari Pemkot Depok sengaja tidak dipakai.
+- **Penduduk per kecamatan** tersedia 2015–2020 dan 2024–2025. Angka 2015–2019 proyeksi lama, 2020 hasil sensus, 2024–2025 proyeksi baru. Ketiganya tidak disambung.
+- **Dihitung dashboard:** murid per guru, persentase keluarga dikepalai perempuan, dan ukuran per 10.000 penduduk. Pembilang dan penyebut selalu dari tahun yang sama.
+- **Isian kosong** ditulis "Tidak ada isian", tidak diganti nol. Contohnya rumah sakit umum di Cipayung dan Limo sejak 2023, serta guru SD Pancoran Mas 2021–2022.
+- **Total yang salah ketik ditahan.** Total perawat 2024 di tabel BPS tertulis 5, padahal jumlah kecamatannya 4.685. Total kota yang lebih kecil daripada jumlah kecamatannya otomatis tidak ditampilkan.
+- **Lonjakan yang perlu dicek ke BPS:** perawat Beji 916 (2024) menjadi 421 (2025), dan peserta KB Sawangan 6.965 (2023) menjadi 18.888 (2024).
+- **Belum tersedia per kecamatan:** kemiskinan, pengangguran, PDRB, IPM, dan angka partisipasi sekolah.

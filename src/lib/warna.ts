@@ -16,3 +16,6 @@ export const DONAT = ['#1f6fd1', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#a
 export const RAMP = ['#cce3fd', '#9dc8f7', '#6aabf1', '#338ced', '#2370cd', '#1757ac'];
 export const SUMBU = { fontSize: 12, fill: '#55677d' };
 export const GARIS = '#e3ebf3';
+/** Kecamatan pertama dan kedua yang dipilih di peta; dipakai sama di garis batas, batang, dan garis tren. */
+export const WARNA_A = '#0a2342';
+export const WARNA_B = '#f47230';

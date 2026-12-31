@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Map as IkonPeta } from 'lucide-react';
 import { BelumTersedia, GridKpi, TandaPerubahan } from '../components/dasar.tsx';
 import { KartuTren } from '../components/Tren.tsx';
 import { ambilBanding } from '../components/Banding.tsx';
@@ -82,6 +82,14 @@ export default function Ringkasan() {
     <>
       <Sorotan tahun={tahun} />
       <div className="mt-4"><GridKpi ids={['miskin_persen', 'tpt', 'ipm', 'lpe', 'pdrb_adhb']} tahun={tahun} /></div>
+      <Link to="/peta" className="group mt-4 flex items-center gap-4 rounded-2xl border border-garis bg-langit-100 p-5 transition-colors hover:border-biru sm:px-6">
+        <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-navy-900 text-white"><IkonPeta size={21} aria-hidden /></span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-bold sm:text-lg">Jelajahi 11 kecamatan lewat peta</span>
+          <span className="block text-sm leading-relaxed text-redup">Lihat penduduk, sekolah, tenaga kesehatan, dan koperasi di tiap kecamatan, lalu bandingkan dari tahun ke tahun.</span>
+        </span>
+        <ArrowRight size={20} className="shrink-0 text-biru transition-transform group-hover:translate-x-1" aria-hidden />
+      </Link>
 
       <section className="mt-10">
         <h2 className="text-xl font-bold sm:text-2xl">Perkembangan dari tahun ke tahun</h2>

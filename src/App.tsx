@@ -4,6 +4,7 @@ import { PenyediaData } from './context/DataContext.tsx';
 import { TataLetak } from './components/TataLetak.tsx';
 
 const Ringkasan = lazy(() => import('./pages/Ringkasan.tsx'));
+const Peta = lazy(() => import('./pages/Peta.tsx'));
 const Demografi = lazy(() => import('./pages/Demografi.tsx'));
 const Ekonomi = lazy(() => import('./pages/Ekonomi.tsx'));
 const Sosial = lazy(() => import('./pages/Sosial.tsx'));
@@ -22,6 +23,7 @@ export function App() {
         <Routes>
           <Route element={<TataLetak />}>
             <Route index element={<Ringkasan />} />
+            <Route path="peta" element={<Peta />} />
             <Route path="demografi" element={<Demografi />} />
             <Route path="ekonomi" element={<Ekonomi />} />
             <Route path="sosial" element={<Sosial />} />

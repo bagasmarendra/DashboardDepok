@@ -1,5 +1,6 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import type { CacheApi, Indikator } from '../src/types/data.ts';
+import type { IndikatorKecamatan } from '../src/types/spasial.ts';
 
 const jalur = (p: string) => new URL(`../${p}`, import.meta.url);
 
@@ -8,6 +9,8 @@ export const tulisJson = (p: string, isi: unknown, rapat = false) => writeFileSy
 
 export const bacaIndikator = () => bacaJson<Indikator[]>('data/indikator.json');
 
+export const bacaIndikatorKecamatan = () => bacaJson<IndikatorKecamatan[]>('data/indikator-kecamatan.json');
+
 export const CACHE_KOSONG: CacheApi = { status: { status: 'belum-dikonfigurasi', masalah: [] }, sumber: {}, observasi: [] };
-export const bacaCache = (): CacheApi => (existsSync(jalur('data/api-bps.json')) ? bacaJson<CacheApi>('data/api-bps.json') : CACHE_KOSONG);
+export const bacaCache = (p = 'data/api-bps.json'): CacheApi => (existsSync(jalur(p)) ? bacaJson<CacheApi>(p) : CACHE_KOSONG);
 export const bacaKatalog = (): Record<string, string[]> => (existsSync(jalur('data/katalog-variabel.json')) ? bacaJson('data/katalog-variabel.json') : {});

@@ -1,7 +1,7 @@
 import { Suspense, useEffect, useRef, useState } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router-dom';
 import {
-  ArrowLeftRight, Briefcase, Building2, CircleAlert, GraduationCap, HandHeart, HeartPulse, Info, LayoutDashboard, LineChart, Menu, RefreshCw, Users, X,
+  ArrowLeftRight, Briefcase, Building2, CircleAlert, GraduationCap, HandHeart, HeartPulse, Info, LayoutDashboard, LineChart, Map as IkonPeta, Menu, RefreshCw, Users, X,
 } from 'lucide-react';
 import { useGudang, useKeadaanData, useTahun } from '../context/DataContext.tsx';
 import { tanggal } from '../lib/format.ts';
@@ -10,6 +10,7 @@ import { DialogDetail } from './DialogDetail.tsx';
 
 const MENU = [
   { ke: '/', nama: 'Ringkasan', ikon: LayoutDashboard },
+  { ke: '/peta', nama: 'Peta Kecamatan', ikon: IkonPeta },
   { ke: '/demografi', nama: 'Demografi', ikon: Users },
   { ke: '/ekonomi', nama: 'Ekonomi', ikon: Building2 },
   { ke: '/sosial', nama: 'Sosial', ikon: HandHeart },
@@ -36,7 +37,9 @@ function Merek() {
 }
 
 function Navigasi({ onPilih }: { onPilih?: () => void }) {
-  const { search } = useLocation();
+  // Hanya filter tahun yang dibawa antarhalaman; pengaturan peta tetap milik halaman peta.
+  const tahun = new URLSearchParams(useLocation().search).get('tahun');
+  const search = tahun ? `?tahun=${tahun}` : '';
   const tautan = ({ ke, nama, ikon: Ikon }: (typeof MENU)[number]) => (
     <li key={ke}>
       <NavLink
@@ -123,7 +126,9 @@ export function TataLetak() {
   const [laci, setLaci] = useState(false);
   const refLaci = useRef<HTMLDialogElement>(null);
   const { pathname } = useLocation();
-  const pakaiTahun = pathname !== '/tentang' && pathname !== '/jelajah';
+  /** Halaman peta memakai seluruh layar dan punya pemilih tahun sendiri. */
+  const penuh = pathname === '/peta';
+  const pakaiTahun = pathname !== '/tentang' && pathname !== '/jelajah' && !penuh;
 
   useEffect(() => {
     // Kurung kurawal wajib: di browser terbaru scrollTo mengembalikan Promise.
@@ -157,7 +162,7 @@ export function TataLetak() {
         </div>
       </dialog>
 
-      <header className="tanpa-cetak sticky top-0 z-30 flex h-16 items-center justify-between gap-4 border-b border-garis bg-latar/95 px-4 backdrop-blur sm:px-6 lg:px-10">
+      <header className={`tanpa-cetak sticky top-0 z-30 flex h-16 items-center justify-between gap-4 border-b border-garis bg-latar/95 px-4 backdrop-blur sm:px-6 lg:px-10 ${penuh ? 'lg:hidden' : ''}`}>
         <div className="flex items-center gap-2 lg:invisible">
           <button onClick={() => setLaci(true)} aria-label="Buka menu" className="-ml-2 p-2"><Menu size={22} /></button>
           <span className="hidden font-extrabold min-[400px]:inline">Depok Data Center</span>
@@ -165,7 +170,7 @@ export function TataLetak() {
         {keadaan.status === 'siap' && pakaiTahun && <FilterTahun />}
       </header>
 
-      <main id="isi" tabIndex={-1} className="mx-auto max-w-7xl px-4 pt-6 pb-16 outline-none sm:px-6 lg:px-10">
+      <main id="isi" tabIndex={-1} className={penuh ? 'outline-none' : 'mx-auto max-w-7xl px-4 pt-6 pb-16 outline-none sm:px-6 lg:px-10'}>
         {keadaan.status === 'gagal' && <Gagal pesan={keadaan.pesan} onUlang={muatUlang} />}
         {keadaan.status === 'memuat' && <Memuat />}
         {keadaan.status === 'siap' && (

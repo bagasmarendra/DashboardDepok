@@ -14,10 +14,12 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "data:fetch": "node --env-file-if-exists=.env pipeline/fetch.ts",
-    "data:build": "node pipeline/build-dataset.ts"
+    "data:build": "node pipeline/build-dataset.ts",
+    "geo:fetch": "node pipeline/ambil-batas.ts"
   },
   "dependencies": {
     "@fontsource-variable/plus-jakarta-sans": "^6.0.2",
+    "leaflet": "^1.9.4",
     "lucide-react": "^1.97.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -26,6 +28,7 @@
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
+    "@types/leaflet": "^1.9.23",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",

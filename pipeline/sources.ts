@@ -5,6 +5,7 @@
  * `judul` adalah pengaman: bila judul variabel dari API tidak cocok, tabel itu ditolak lalu dicari
  * lagi lewat daftar variabel. Dengan begitu ID yang berubah tidak pernah menghasilkan angka salah.
  */
+import { KECAMATAN } from '../src/lib/kecamatan.ts';
 import type { Dimensi } from '../src/types/data.ts';
 
 export interface AturanAmbil {
@@ -17,8 +18,8 @@ export interface AturanAmbil {
   kolomPola?: RegExp;
   /** Sel yang labelnya cocok dibuang. */
   tolak?: RegExp;
-  /** "kota": satu nilai untuk domain; "kabkota": baris adalah kabupaten/kota. */
-  baris: 'kota' | 'kabkota';
+  /** "kota": satu nilai untuk domain; "kabkota": baris adalah kabupaten/kota; "kecamatan": baris adalah kecamatan. */
+  baris: 'kota' | 'kabkota' | 'kecamatan';
   /** Rincian: dimensi diambil dari label yang cocok dengan pola. */
   dimensi?: Partial<Record<Dimensi, RegExp>>;
   /** Nilai rincian tetap, mis. jenjang = SD untuk tabel khusus SD. */
@@ -45,7 +46,7 @@ export interface SumberApi {
 const TOTAL = /^(jumlah|total|laki-laki\s*(\+|dan|&)\s*perempuan|kota depok)$/i;
 const JK = /^(laki\s*-\s*laki|perempuan)$/i;
 const UMUR = /^\d{1,2}\s*(-|–|\+)\s*\d{0,2}/;
-const KEC = /^(sawangan|bojongsari|pancoran mas|cipayung|sukmajaya|cilodong|cimanggis|tapos|beji|limo|cinere)$/i;
+const KEC = new RegExp(`^(${KECAMATAN.map((k) => k.nama).join('|')})$`, 'i');
 const RIBU_JIWA = [{ pola: /ribu/i, kali: 1000 }];
 const KE_RIBU = [{ pola: /^(?!.*ribu).*(jiwa|orang)/i, kali: 0.001 }];
 const KE_MILIAR = [
