@@ -100,7 +100,7 @@ function BelumPerKecamatan({ id }: { id: string }) {
   const o = g.pada(id, null);
   const rinci = o ? [] : g.rinci(id, ['umur'], null);
   return (
-    <div role="status" className="absolute inset-x-4 top-1/2 z-10 mx-auto max-w-md -translate-y-1/2 rounded-2xl border border-garis bg-white p-5 shadow-lg sm:p-6">
+    <div role="status" className="absolute inset-x-4 bottom-8 z-10 mx-auto max-w-md sm:top-1/2 sm:bottom-auto sm:-translate-y-1/2 rounded-2xl border border-garis bg-white p-5 shadow-lg sm:p-6">
       <p className="text-lg leading-snug font-bold">{i.nama} belum tersedia pada tingkat kecamatan</p>
       <p className="mt-2 text-sm leading-relaxed text-redup">BPS menerbitkannya untuk Kota Depok secara keseluruhan. Angka kota tidak dibagi ke kecamatan karena hasilnya hanya tebakan.</p>
       {(o || rinci.length > 0) && (
