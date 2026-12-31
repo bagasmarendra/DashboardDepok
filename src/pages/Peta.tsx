@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { ArrowDown, CircleAlert, Layers, RefreshCw, RotateCcw } from 'lucide-react';
 import { PetaDepok, type IsiWilayah } from '../charts/PetaDepok.tsx';
 import { BilahWaktu } from '../components/spasial/BilahWaktu.tsx';
@@ -9,6 +9,7 @@ import { useGudang } from '../context/DataContext.tsx';
 import { angka, periode, teksNilai } from '../lib/format.ts';
 import { KECAMATAN, namaKecamatan } from '../lib/kecamatan.ts';
 import { BIRU_KELAS, hitungKelas, nomorKelas, WARNA_KOSONG, type DataSpasial, type Kelas, type Lapisan } from '../lib/spasial.ts';
+import { usePilihan } from '../lib/usePilihan.ts';
 import { muatSpasial } from '../services/spasial.ts';
 
 const AWAL = 'kec_penduduk';
@@ -24,35 +25,6 @@ function useMedia(q: string) {
     return () => m.removeEventListener('change', ubah);
   }, [q]);
   return cocok;
-}
-
-/**
- * Pilihan pengguna, disimpan di komponen lalu disalin ke alamat halaman. Router memperbarui alamat sedikit
- * terlambat, jadi alamat tidak dipakai langsung sebagai sumber: tekan tombol cepat-cepat akan ada yang hilang.
- */
-function usePilihan() {
-  const [alamat, setAlamat] = useSearchParams();
-  const [p, setP] = useState(alamat);
-  useEffect(() => {
-    if (p.toString() !== alamat.toString()) setAlamat(p, { replace: true });
-    // Hanya bereaksi pada pilihan baru; alamat yang datang belakangan tidak boleh menimpanya.
-  }, [p]);
-  useEffect(() => {
-    // Terpicu hanya bila pengguna sendiri mengubah alamat, bukan saat halaman ini menulisnya.
-    const baca = () => {
-      const [jalur, isi = ''] = location.hash.slice(1).split('?');
-      if (jalur === '/peta') setP(new URLSearchParams(isi));
-    };
-    addEventListener('hashchange', baca);
-    return () => removeEventListener('hashchange', baca);
-  }, []);
-  const atur = useCallback((ubah: Record<string, string | null>) => setP((lama) => {
-    const n = new URLSearchParams(lama);
-    for (const [k, v] of Object.entries(ubah)) if (v === null) n.delete(k);
-    else n.set(k, v);
-    return n;
-  }), []);
-  return [p, atur] as const;
 }
 
 export default function Peta() {
@@ -116,7 +88,7 @@ function BelumPerKecamatan({ id }: { id: string }) {
 
 function Isi({ d }: { d: DataSpasial }) {
   const g = useGudang();
-  const [p, atur] = usePilihan();
+  const [p, atur] = usePilihan('/peta');
   const [memilihB, setMemilihB] = useState(false);
   const [petaDasar, setPetaDasar] = useState(true);
   const [dasarGagal, setDasarGagal] = useState(false);

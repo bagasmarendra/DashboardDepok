@@ -77,6 +77,12 @@ export default function Tentang() {
         </div>
       </Bagian>
 
+      <Bagian judul="Data untuk Depok Analytics Lab">
+        <div className="max-w-3xl space-y-3 leading-relaxed text-redup">
+          <p><Link to="/lab" className="font-semibold text-biru-tua underline underline-offset-2">Depok Analytics Lab</Link> memakai angka PDRB riil yang sama dengan halaman Ekonomi, dilengkapi tahun 2010–2014 dan angka triwulanan dari API BPS. Estimasi dan prediksinya adalah hitungan model, bukan angka resmi BPS.</p>
+        </div>
+      </Bagian>
+
       <Bagian judul="Daftar indikator">
         <input type="search" value={cari} onChange={(e) => setCari(e.target.value)} placeholder="Cari indikator, misalnya kemiskinan" aria-label="Cari indikator" className="mb-4 h-11 w-full max-w-md rounded-lg border border-garis bg-white px-4" />
         <div className="kartu overflow-x-auto" tabIndex={0} role="region" aria-label="Daftar indikator">

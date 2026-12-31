@@ -24,9 +24,10 @@ Hasilnya:
 
 - `data/api-bps.json`: nilai yang lolos pemeriksaan, status, dan daftar masalah.
 - `data/api-kecamatan.json`: hal yang sama untuk peta kecamatan.
+- `data/api-lab.json`: PDRB riil 2010–2014 dan triwulanan untuk Depok Analytics Lab.
 - `data/katalog-variabel.json`: semua variabel yang disediakan BPS untuk tiap daerah.
 
-Kedua berkas ini tidak berisi kunci dan aman di-commit.
+Semua berkas ini tidak berisi kunci dan aman di-commit.
 
 ## Bila ada masalah
 

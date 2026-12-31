@@ -43,3 +43,12 @@ Kutipan yang punya padanan di API cocok semua, kecuali penduduk 2022 (versi proy
 - **Total yang salah ketik ditahan.** Total perawat 2024 di tabel BPS tertulis 5, padahal jumlah kecamatannya 4.685. Total kota yang lebih kecil daripada jumlah kecamatannya otomatis tidak ditampilkan.
 - **Lonjakan yang perlu dicek ke BPS:** perawat Beji 916 (2024) menjadi 421 (2025), dan peserta KB Sawangan 6.965 (2023) menjadi 18.888 (2024).
 - **Belum tersedia per kecamatan:** kemiskinan, pengangguran, PDRB, IPM, dan angka partisipasi sekolah.
+
+## Depok Analytics Lab
+
+- **Analisis:** regresi kuadrat terkecil ln(PDRB riil) terhadap tahun, dengan patahan pada 2020 (garis boleh turun dan berganti kemiringan). Patahan dipakai hanya bila ada minimal tiga tahun data di setiap sisi.
+- **Data:** PDRB atas dasar harga konstan 2010 dari tabel BPS Jawa Barat (var 101). Tahun 2014 kosong di tabel itu, jadi diambil dari tabel BPS Kota Depok (var 48). Nilai kedua tabel sama untuk tahun-tahun lain.
+- **Data triwulanan** (var 83 dan 726) tidak masuk ke model. Dipakai hanya untuk menguji prediksi tahun berjalan.
+- **Mengapa bukan penduduk:** untuk 2020 BPS punya dua angka, 2.484.186 jiwa (proyeksi lama) dan 2.046.831 jiwa (dasar Sensus 2020). Regresi 2010–2020 memberi R² 0,9996, tetapi ramalannya untuk 2025 sekitar 31% di atas angka BPS.
+- **Angka sementara:** menurut catatan tabel BPS, tahun terakhir berstatus sangat sementara dan tahun sebelumnya sementara.
+- **Hasil model bukan angka resmi BPS**, dan selalu diberi label prediksi atau estimasi model, termasuk di berkas CSV.

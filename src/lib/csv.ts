@@ -4,7 +4,7 @@ import type { Gudang } from './gudang.ts';
 const KOLOM = ['Indikator', 'Istilah resmi', 'Kode wilayah', 'Wilayah', 'Rincian', 'Tahun', 'Periode', 'Nilai', 'Satuan', 'Sumber', 'Tautan sumber', 'Cara pengambilan', 'Tanggal diambil', 'Catatan'];
 
 /** Kutip sel dan cegah spreadsheet menjalankan teks sebagai rumus. */
-const sel = (v: string | number) => {
+export const sel = (v: string | number) => {
   if (typeof v === 'number') return String(v);
   const aman = /^[=+\-@\t]/.test(v) ? `'${v}` : v;
   return `"${aman.replaceAll('"', '""')}"`;
@@ -21,9 +21,11 @@ export function keCsv(g: Gudang, daftar: Observasi[]): string {
   return [KOLOM.map(sel).join(','), ...baris].join('\r\n');
 }
 
-export function unduhCsv(g: Gudang, daftar: Observasi[], nama: string) {
+export const unduhCsv = (g: Gudang, daftar: Observasi[], nama: string) => simpanCsv(keCsv(g, daftar), nama);
+
+export function simpanCsv(isi: string, nama: string) {
   // BOM membuat Excel membaca huruf dengan benar.
-  const url = URL.createObjectURL(new Blob(['\ufeff', keCsv(g, daftar)], { type: 'text/csv;charset=utf-8' }));
+  const url = URL.createObjectURL(new Blob(['\ufeff', isi], { type: 'text/csv;charset=utf-8' }));
   const a = document.createElement('a');
   a.href = url;
   a.download = `depok-data-center_${nama.replaceAll(/[^\w-]+/g, '-')}.csv`;

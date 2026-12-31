@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+import { ArrowRight, FlaskConical } from 'lucide-react';
 import { Bagian, GridKpi, JudulHalaman } from '../components/dasar.tsx';
 import { KartuBanding } from '../components/Banding.tsx';
 import { KartuGrafik } from '../components/KartuGrafik.tsx';
@@ -28,6 +30,15 @@ export default function Ekonomi() {
         <KartuTren id="lpe" jabar judul="Seberapa cepat perekonomian Kota Depok berkembang?" deskripsi="Pertumbuhan ekonomi dibandingkan tahun sebelumnya (laju pertumbuhan PDRB)." />
         <KartuBanding id="lpe" judul="Kota mana yang tumbuh paling cepat?" deskripsi="Pertumbuhan ekonomi kota-kota pembanding pada tahun yang sama." />
       </div>
+
+      <Link to="/lab" className="group mt-6 flex items-center gap-4 rounded-2xl bg-navy-950 p-5 text-white transition-colors hover:bg-navy-900 sm:px-6">
+        <FlaskConical size={24} className="shrink-0 text-belimbing" aria-hidden />
+        <span className="min-w-0 flex-1">
+          <span className="block font-bold sm:text-lg">Ke mana arah ekonomi Depok?</span>
+          <span className="block text-sm leading-relaxed text-langit-100">Depok Analytics Lab memakai regresi untuk membaca polanya sejak 2010 dan memprediksi tahun-tahun berikutnya.</span>
+        </span>
+        <ArrowRight size={20} className="shrink-0 transition-transform group-hover:translate-x-1" aria-hidden />
+      </Link>
 
       <Bagian judul="Ukuran dan penggerak ekonomi">
         <div className="grid gap-6 xl:grid-cols-2">

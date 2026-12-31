@@ -19,3 +19,5 @@ export const GARIS = '#e3ebf3';
 /** Kecamatan pertama dan kedua yang dipilih di peta; dipakai sama di garis batas, batang, dan garis tren. */
 export const WARNA_A = '#0a2342';
 export const WARNA_B = '#f47230';
+/** Depok Analytics Lab, di atas latar navy-950 (lolos validasi palet mode gelap). */
+export const LAB = { data: '#ffffff', model: '#4d94ea', prediksi: '#c98a0a', sumbu: '#a9c1dc', garis: '#17365f' };

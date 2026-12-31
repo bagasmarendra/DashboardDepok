@@ -19,6 +19,8 @@
 
 **Peta Kecamatan (Depok Spatial Intelligence)** di `#/peta`: peta 11 kecamatan dengan pilihan 19 indikator, penggeser tahun, perbandingan dua kecamatan, dan insight yang dihitung dari data. Batas wilayah dari Badan Informasi Geospasial, statistik dari API BPS, dihubungkan lewat kode wilayah.
 
+**Depok Analytics Lab** di `#/lab`: satu analisis statistik, yaitu regresi log-linear PDRB riil 2010–sekarang dengan patahan pada 2020, dan prediksi lima tahun ke depan. Rentang data dan tahun prediksi bisa diubah; semua hasil dan narasinya dihitung ulang di browser.
+
 ## Menjalankan di komputer
 
 Perlu Node.js 22.18 atau lebih baru.
@@ -59,6 +61,8 @@ Tabel dan rilis BPS ─(dikutip)──> data/kutipan-bps.json ──┘
 - Bila API gagal, data valid terakhir tetap dipakai dan statusnya tampil di halaman Tentang Data. Tidak ada angka pengganti yang dibuat.
 
 Data peta mengalir terpisah: API BPS → `data/api-kecamatan.json` → `public/data/kecamatan.json`, sedangkan batas wilayah ada di `public/geo/kecamatan-depok.geojson`. Batas hanya perlu diambil ulang bila BIG menerbitkan edisi baru: `npm run geo:fetch`.
+
+Data Analytics Lab: API BPS → `data/api-lab.json`, digabung dengan PDRB riil dari dataset utama → `public/data/lab.json`. Perhitungan ada di `src/lib/statistik.ts` dan `src/lib/regresi.ts`, dan dicocokkan dengan statsmodels dan SciPy di `tests/lab.test.ts`.
 
 ## Struktur kode
 

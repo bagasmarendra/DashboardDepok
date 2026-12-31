@@ -1,7 +1,7 @@
 import { Suspense, useEffect, useRef, useState } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router-dom';
 import {
-  ArrowLeftRight, Briefcase, Building2, CircleAlert, GraduationCap, HandHeart, HeartPulse, Info, LayoutDashboard, LineChart, Map as IkonPeta, Menu, RefreshCw, Users, X,
+  ArrowLeftRight, Briefcase, Building2, CircleAlert, FlaskConical, GraduationCap, HandHeart, HeartPulse, Info, LayoutDashboard, LineChart, Map as IkonPeta, Menu, RefreshCw, Users, X,
 } from 'lucide-react';
 import { useGudang, useKeadaanData, useTahun } from '../context/DataContext.tsx';
 import { tanggal } from '../lib/format.ts';
@@ -11,6 +11,7 @@ import { DialogDetail } from './DialogDetail.tsx';
 const MENU = [
   { ke: '/', nama: 'Ringkasan', ikon: LayoutDashboard },
   { ke: '/peta', nama: 'Peta Kecamatan', ikon: IkonPeta },
+  { ke: '/lab', nama: 'Depok Analytics Lab', ikon: FlaskConical },
   { ke: '/demografi', nama: 'Demografi', ikon: Users },
   { ke: '/ekonomi', nama: 'Ekonomi', ikon: Building2 },
   { ke: '/sosial', nama: 'Sosial', ikon: HandHeart },
@@ -126,8 +127,8 @@ export function TataLetak() {
   const [laci, setLaci] = useState(false);
   const refLaci = useRef<HTMLDialogElement>(null);
   const { pathname } = useLocation();
-  /** Halaman peta memakai seluruh layar dan punya pemilih tahun sendiri. */
-  const penuh = pathname === '/peta';
+  /** Peta dan Analytics Lab memakai seluruh layar dan punya pemilih tahun sendiri. */
+  const penuh = pathname === '/peta' || pathname === '/lab';
   const pakaiTahun = pathname !== '/tentang' && pathname !== '/jelajah' && !penuh;
 
   useEffect(() => {
