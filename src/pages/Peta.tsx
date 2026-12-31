@@ -201,7 +201,7 @@ function Isi({ d }: { d: DataSpasial }) {
               peta={d.peta} isi={isi} judul={i?.nama ?? g.indikator(id).nama} keterangan={lapisan ? `${tahun}, BPS Kota Depok${i!.turunan || lapisan.per ? ' (dihitung dashboard)' : ''}` : ''}
               a={a} b={b} onPilih={klikPeta} petaDasar={petaDasar} onPetaDasarGagal={gagalDasar} ulang={ulang} roda={lebar}
             />
-            <div className="absolute top-3 left-3 z-10 flex flex-wrap gap-2 pr-14">
+            <div className="pointer-events-none absolute top-3 left-3 z-10 flex flex-col items-start gap-2 pr-14 *:pointer-events-auto">
               <button onClick={reset} className={tombolPeta}><RotateCcw size={15} aria-hidden /> Reset peta</button>
               <button onClick={() => { setDasarGagal(false); setPetaDasar(!petaDasar); }} aria-pressed={petaDasar} className={tombolPeta}><Layers size={15} aria-hidden /> {petaDasar ? 'Sembunyikan jalan' : 'Tampilkan jalan'}</button>
               {dasarGagal && <p role="status" className="w-full max-w-72 rounded-lg bg-white px-3 py-2 text-[13px] shadow-sm">Latar jalan dari OpenStreetMap tidak bisa dimuat. Peta kecamatan tetap berfungsi.</p>}

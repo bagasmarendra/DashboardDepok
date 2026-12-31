@@ -283,9 +283,10 @@ export function PanelWilayah({ d, lapisan: l, tahun, kelas, a, b, memilihB, onPi
         </section>
       )}
       <details className="mt-3 border-t border-garis pt-4 text-[13px] leading-relaxed text-redup">
-        <summary className="font-bold text-tinta">Tentang batas wilayah di peta ini</summary>
+        <summary className="font-bold text-tinta">Tentang batas wilayah dan warna peta</summary>
         <p className="mt-2">Garis batas berasal dari <a href={d.peta.sumber.url} target="_blank" rel="noreferrer" className="font-semibold text-biru-tua underline underline-offset-2">{d.peta.sumber.penerbit}</a>, edisi {d.peta.sumber.edisi}, lalu disederhanakan agar ringan. Peta memakai edisi yang sama untuk semua tahun. Sejak 2015 data BPS sudah memuat 11 kecamatan dengan 63 kelurahan, tetapi pergeseran kecil garis batas di antara tahun-tahun itu tidak bisa dipastikan.</p>
         <p className="mt-2">Batas dan angka statistik dihubungkan lewat kode wilayah, bukan nama. Peta ini tidak bisa dipakai sebagai rujukan hukum batas wilayah.</p>
+        <p className="mt-2">Batas kelas warna dihitung dari semua tahun sekaligus (pembagian alami), sehingga warna yang sama berarti rentang nilai yang sama di setiap tahun.</p>
       </details>
     </div>
   );
