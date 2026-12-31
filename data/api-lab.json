@@ -1,0 +1,351 @@
+{
+ "status": {
+  "status": "berhasil",
+  "percobaanTerakhir": "2026-12-31T06:16:23.235Z",
+  "masalah": [],
+  "suksesTerakhir": "2026-12-31T06:16:23.235Z",
+  "pesan": "4 dari 4 tabel berhasil diambil"
+ },
+ "sumber": {
+  "api-3200-101": {
+   "id": "api-3200-101",
+   "jenis": "api",
+   "penerbit": "BPS Provinsi Jawa Barat",
+   "diakses": "2026-12-31T06:16:23.235Z",
+   "judul": "[Seri 2010] PDRB Atas Dasar Harga Konstan Menurut Kabupaten/Kota Provinsi Jawa Barat",
+   "url": "https://jabar.bps.go.id/id/statistics-table/2/MTAxIzI=/tabel.html",
+   "diperbarui": "2026-03-02 11:31:14"
+  },
+  "api-3276-48": {
+   "id": "api-3276-48",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-31T06:16:23.235Z",
+   "judul": "PDRB Seri 2010 menurut Pengeluaran",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/NDgjMg==/tabel.html",
+   "diperbarui": "2026-02-27 11:00:37"
+  },
+  "api-3276-83": {
+   "id": "api-3276-83",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-31T06:16:23.235Z",
+   "judul": "PDRB Triwulanan Menurut Lapangan Usaha",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/ODMjMg==/tabel.html",
+   "diperbarui": "2026-03-05 09:53:20"
+  },
+  "api-3276-726": {
+   "id": "api-3276-726",
+   "jenis": "api",
+   "penerbit": "BPS Kota Depok",
+   "diakses": "2026-12-31T06:16:23.235Z",
+   "judul": "Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 kategori Lapangan Usaha Kota Depok",
+   "url": "https://depokkota.bps.go.id/id/statistics-table/2/NzI2IzI=/tabel.html",
+   "diperbarui": "2026-12-07 20:16:10"
+  }
+ },
+ "observasi": [
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2010,
+   "v": 26601.85,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2011,
+   "v": 28412.63,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2012,
+   "v": 30703.25,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2013,
+   "v": 32805.89,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2015,
+   "v": 37529.48,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2016,
+   "v": 40263.23,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2017,
+   "v": 42981.28,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2018,
+   "v": 45978.89,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2019,
+   "v": 49076.58,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2020,
+   "v": 48135.93,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2021,
+   "v": 49947.24,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2022,
+   "v": 52564.98,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2023,
+   "v": 55221.82,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2024,
+   "v": 58241.86,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2025,
+   "v": 61444.52,
+   "s": "api-3200-101"
+  },
+  {
+   "i": "pdrb_adhk",
+   "r": "3276",
+   "y": 2014,
+   "v": 35192.76,
+   "s": "api-3276-48"
+  },
+  {
+   "i": "pdrb_adhk_triwulan",
+   "r": "3276",
+   "y": 2022,
+   "v": 12956.15,
+   "s": "api-3276-83",
+   "d": {
+    "triwulan": "I"
+   }
+  },
+  {
+   "i": "pdrb_adhk_triwulan",
+   "r": "3276",
+   "y": 2022,
+   "v": 13053.12,
+   "s": "api-3276-83",
+   "d": {
+    "triwulan": "II"
+   }
+  },
+  {
+   "i": "pdrb_adhk_triwulan",
+   "r": "3276",
+   "y": 2022,
+   "v": 13160.44,
+   "s": "api-3276-83",
+   "d": {
+    "triwulan": "III"
+   }
+  },
+  {
+   "i": "pdrb_adhk_triwulan",
+   "r": "3276",
+   "y": 2022,
+   "v": 13395.26,
+   "s": "api-3276-83",
+   "d": {
+    "triwulan": "IV"
+   }
+  },
+  {
+   "i": "pdrb_adhk_triwulan",
+   "r": "3276",
+   "y": 2023,
+   "v": 13417.4,
+   "s": "api-3276-83",
+   "d": {
+    "triwulan": "I"
+   }
+  },
+  {
+   "i": "pdrb_adhk_triwulan",
+   "r": "3276",
+   "y": 2023,
+   "v": 13697.14,
+   "s": "api-3276-83",
+   "d": {
+    "triwulan": "II"
+   }
+  },
+  {
+   "i": "pdrb_adhk_triwulan",
+   "r": "3276",
+   "y": 2023,
+   "v": 13861.59,
+   "s": "api-3276-83",
+   "d": {
+    "triwulan": "III"
+   }
+  },
+  {
+   "i": "pdrb_adhk_triwulan",
+   "r": "3276",
+   "y": 2023,
+   "v": 14245.69,
+   "s": "api-3276-83",
+   "d": {
+    "triwulan": "IV"
+   }
+  },
+  {
+   "i": "pdrb_adhk_triwulan",
+   "r": "3276",
+   "y": 2024,
+   "v": 14286.77,
+   "s": "api-3276-83",
+   "d": {
+    "triwulan": "I"
+   }
+  },
+  {
+   "i": "pdrb_adhk_triwulan",
+   "r": "3276",
+   "y": 2024,
+   "v": 14566.05,
+   "s": "api-3276-83",
+   "d": {
+    "triwulan": "II"
+   }
+  },
+  {
+   "i": "pdrb_adhk_triwulan",
+   "r": "3276",
+   "y": 2024,
+   "v": 14647.43,
+   "s": "api-3276-83",
+   "d": {
+    "triwulan": "III"
+   }
+  },
+  {
+   "i": "pdrb_adhk_triwulan",
+   "r": "3276",
+   "y": 2024,
+   "v": 14741.6,
+   "s": "api-3276-83",
+   "d": {
+    "triwulan": "IV"
+   }
+  },
+  {
+   "i": "pdrb_adhk_triwulan",
+   "r": "3276",
+   "y": 2025,
+   "v": 14880.18,
+   "s": "api-3276-83",
+   "d": {
+    "triwulan": "I"
+   }
+  },
+  {
+   "i": "pdrb_adhk_triwulan",
+   "r": "3276",
+   "y": 2025,
+   "v": 15390.48,
+   "s": "api-3276-83",
+   "d": {
+    "triwulan": "II"
+   }
+  },
+  {
+   "i": "pdrb_adhk_triwulan",
+   "r": "3276",
+   "y": 2025,
+   "v": 15447.89,
+   "s": "api-3276-83",
+   "d": {
+    "triwulan": "III"
+   }
+  },
+  {
+   "i": "pdrb_adhk_triwulan",
+   "r": "3276",
+   "y": 2025,
+   "v": 15725.95,
+   "s": "api-3276-83",
+   "d": {
+    "triwulan": "IV"
+   }
+  },
+  {
+   "i": "pdrb_adhk_triwulan",
+   "r": "3276",
+   "y": 2026,
+   "v": 15767.52,
+   "s": "api-3276-726",
+   "d": {
+    "triwulan": "I"
+   }
+  },
+  {
+   "i": "pdrb_adhk_triwulan",
+   "r": "3276",
+   "y": 2026,
+   "v": 16266.33,
+   "s": "api-3276-726",
+   "d": {
+    "triwulan": "II"
+   }
+  },
+  {
+   "i": "pdrb_adhk_triwulan",
+   "r": "3276",
+   "y": 2026,
+   "v": 16380.41,
+   "s": "api-3276-726",
+   "d": {
+    "triwulan": "III"
+   }
+  }
+ ]
+}
