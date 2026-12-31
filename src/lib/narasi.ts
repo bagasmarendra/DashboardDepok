@@ -49,10 +49,10 @@ const simbol = (v: number, d: number) => `${v < 0 ? '−' : ''}${angka(Math.abs(
 
 export function koefisien(m: Model): { lambang: string; nilai: string; selang: string; p: string; arti: string }[] {
   return m.koef.map((k) => {
-    const isi = { a: [`a`, `Titik awal garis: PDRB riil ${m.awal} menurut model sekitar ${rp(Math.exp(k.nilai))}.`],
-      b: ['b', `Setiap tahun${pakaiPatahan(m) ? ` sebelum ${TAHUN_PATAH}` : ''}, ekonomi ${gerak(m.laju.utama.nilai)} ${besar(m.laju.utama.nilai)}.`],
-      c: ['c', `Lompatan pada ${TAHUN_PATAH}: ${besar(m.geser?.nilai ?? 0, 1)} ${(m.geser?.nilai ?? 0) < 0 ? 'di bawah' : 'di atas'} kelanjutan tren lama.`],
-      d: ['d', `Perubahan laju sejak ${TAHUN_PATAH}. Digabung dengan b, lajunya menjadi ${pct(m.laju.sejak?.nilai ?? 0)} per tahun.`] }[k.id];
+    const isi = { a: ['a', `Titik awal garis: PDRB riil ${m.awal} menurut model sekitar ${rp(Math.exp(k.nilai))}.`],
+      b: ['b × t', `Setiap tahun${pakaiPatahan(m) ? ` sebelum ${TAHUN_PATAH}` : ''}, ekonomi ${gerak(m.laju.utama.nilai)} ${besar(m.laju.utama.nilai)}.`],
+      c: ['c × D', `Lompatan pada ${TAHUN_PATAH}: ${besar(m.geser?.nilai ?? 0, 1)} ${(m.geser?.nilai ?? 0) < 0 ? 'di bawah' : 'di atas'} kelanjutan tren lama.`],
+      d: [`d × D (tahun − ${TAHUN_PATAH})`, `Perubahan laju sejak ${TAHUN_PATAH}. Digabung dengan b, lajunya menjadi ${pct(m.laju.sejak?.nilai ?? 0)} per tahun.`] }[k.id];
     return { lambang: isi[0]!, nilai: simbol(k.nilai, 4), selang: `${simbol(k.bawah, 4)} sampai ${simbol(k.atas, 4)}`, p: k.p < 0.001 ? '< 0,001' : angka(k.p, 3), arti: isi[1]! };
   });
 }

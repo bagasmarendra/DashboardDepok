@@ -211,7 +211,7 @@ function Tanya({ judul, children }: { judul: string; children: ReactNode }) {
 
 function DataBaru({ tw }: { tw: UjiTriwulan }) {
   const rentang = tw.n === 1 ? `Triwulan ${tw.sampai}` : `Triwulan I–${tw.sampai}`;
-  const posisi = { dalam: 'masih di dalam rentang 95%, ', atas: 'di atas rentang 95%, ', bawah: 'di bawah rentang 95%, ' }[tw.posisi];
+  const posisi = { dalam: `masih di dalam rentang 95% tetapi ${tw.laju > tw.lajuModel ? 'lebih tinggi' : 'lebih rendah'} dari prediksi tengah model`, atas: 'di atas rentang 95% model', bawah: 'di bawah rentang 95% model' }[tw.posisi];
   return (
     <section id="data-baru" className="grid gap-x-12 gap-y-4 py-10 lg:grid-cols-[minmax(0,17rem)_minmax(0,1fr)]">
       <h2 className="text-xl leading-snug font-extrabold tracking-tight">Diuji dengan data {tw.tahun} yang sudah terbit</h2>
@@ -220,7 +220,7 @@ function DataBaru({ tw }: { tw: UjiTriwulan }) {
           <div><dt className="text-sm font-semibold text-redup">{rentang} {tw.tahun} menurut BPS</dt><dd className="mt-1 text-3xl font-extrabold tracking-tight">{tw.laju >= 0 ? '+' : '−'}{pct(Math.abs(tw.laju))}</dd></div>
           <div><dt className="text-sm font-semibold text-redup">Setahun {tw.tahun} menurut model</dt><dd className="mt-1 text-3xl font-extrabold tracking-tight">{tw.lajuModel >= 0 ? '+' : '−'}{pct(Math.abs(tw.lajuModel))}</dd></div>
         </dl>
-        <p className="mt-4 max-w-[68ch]">Model tidak pernah melihat angka triwulanan ini. Jika laju itu bertahan sampai akhir tahun, PDRB riil {tw.tahun} sekitar {rp(tw.perkiraan)}, {posisi}{tw.laju > tw.lajuModel ? 'lebih tinggi' : 'lebih rendah'} dari prediksi tengah model. Pertumbuhan dihitung terhadap triwulan yang sama tahun sebelumnya.</p>
+        <p className="mt-4 max-w-[68ch]">Model tidak pernah melihat angka triwulanan ini. Jika laju itu bertahan sampai akhir tahun, PDRB riil {tw.tahun} sekitar {rp(tw.perkiraan)}, {posisi}. Pertumbuhan dihitung terhadap triwulan yang sama tahun sebelumnya.</p>
       </div>
     </section>
   );
@@ -233,7 +233,7 @@ function TabelKoefisien({ m }: { m: Model }) {
         <thead><tr className="border-b border-garis text-left text-sm text-redup">{['Koefisien', 'Nilai', 'Rentang 95%', 'Nilai p', 'Artinya'].map((x) => <th key={x} className="py-2 pr-5 font-semibold">{x}</th>)}</tr></thead>
         <tbody>{koefisien(m).map((k) => (
           <tr key={k.lambang} className="border-b border-garis align-top [&>td]:py-3 [&>td]:pr-5">
-            <td className="font-bold">{k.lambang}</td><td className="font-bold whitespace-nowrap tabular-nums">{k.nilai}</td><td className="whitespace-nowrap text-redup tabular-nums">{k.selang}</td><td className="whitespace-nowrap text-redup tabular-nums">{k.p}</td><td className="min-w-64">{k.arti}</td>
+            <td className="font-bold whitespace-nowrap">{k.lambang}</td><td className="font-bold whitespace-nowrap tabular-nums">{k.nilai}</td><td className="whitespace-nowrap text-redup tabular-nums">{k.selang}</td><td className="whitespace-nowrap text-redup tabular-nums">{k.p}</td><td className="min-w-64">{k.arti}</td>
           </tr>
         ))}</tbody>
       </table>

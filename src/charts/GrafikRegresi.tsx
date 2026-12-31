@@ -80,7 +80,7 @@ export function GrafikRegresi({ model: m, semua, batas, target, onPilih }: Props
             <Line dataKey="prediksi" stroke={LAB.prediksi} strokeWidth={2.5} strokeDasharray="6 4" dot={false} activeDot={{ r: 5, fill: LAB.prediksi, stroke: '#071a33', strokeWidth: 2 }} isAnimationActive={false} />
             <Line dataKey="luar" stroke="none" dot={{ r: 4.5, fill: '#071a33', stroke: LAB.data, strokeWidth: 1.5 }} activeDot={false} isAnimationActive={false} />
             <Line dataKey="dipakai" stroke="none" dot={{ r: 5, fill: LAB.data, stroke: '#071a33', strokeWidth: 2 }} activeDot={{ r: 7, fill: LAB.data, stroke: '#071a33', strokeWidth: 2 }} isAnimationActive={false} />
-            <ReferenceDot x={target} y={terpilih.nilai} r={6.5} fill={LAB.prediksi} stroke="#fff" strokeWidth={2} label={{ value: `Rp${angka(terpilih.nilai, 1)} T`, position: target === batas ? 'left' : 'top', fill: '#fff', fontSize: 15, fontWeight: 700, offset: 14 }} />
+            <ReferenceDot x={target} y={terpilih.nilai} r={6.5} fill={LAB.prediksi} stroke="#fff" strokeWidth={2} label={{ value: `Rp${angka(terpilih.nilai, 1)} T`, position: 'left', fill: '#fff', fontSize: 15, fontWeight: 700, offset: 14 }} />
           </ComposedChart>
         </ResponsiveContainer>
       </div>
